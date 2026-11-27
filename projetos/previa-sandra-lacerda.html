@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sandra Lacerda Advogados | Aposentadoria, INSS e Família em São Paulo</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Advocacia previdenciária e de família com unidades no Tatuapé, Barra Funda e Santo Amaro. Simule sua aposentadoria e fale com o escritório pelo WhatsApp.">
+<meta name="theme-color" content="#1C2A4A">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,600;1,7..72,500&display=swap" rel="stylesheet">
+<!-- Prévia feita pela YE Studios (ye-studios.com.br) -->
+<style>
+:root{
+  --azul:#1C2A4A; --azul-2:#26375E; --azul-3:#33477A;
+  --papel:#F4F5F7; --branco:#fff; --tinta:#1A1F2B; --cinza:#566079;
+  --carimbo:#3550C8; --marca:#F2D16B; --linha:#DCE0E8;
+  --serif:'Literata',Georgia,serif; --sans:'Atkinson Hyperlegible',system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{background:var(--papel);color:var(--tinta);font-family:var(--sans);font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--marca);outline-offset:3px;border-radius:4px}
+.wrap{width:min(100% - 40px,1180px);margin-inline:auto}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.12;letter-spacing:-.01em}
+h2{font-size:clamp(32px,4.2vw,48px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-weight:700;font-size:17px;padding:16px 24px;border-radius:999px;text-decoration:none;border:0;cursor:pointer;transition:background .2s,transform .2s}
+.btn svg{width:20px;height:20px;flex:none}
+.btn:active{transform:scale(.98)}
+.btn-wa{background:#1FAF5A;color:#fff}
+.btn-wa:hover{background:#179A4D}
+.btn-azul{background:var(--azul);color:#fff}
+.btn-azul:hover{background:var(--azul-2)}
+.btn-claro{background:transparent;color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.45)}
+.btn-claro:hover{background:rgba(255,255,255,.08)}
+
+/* topo */
+.topo{position:sticky;top:0;z-index:40;background:var(--azul);color:#fff;border-bottom:1px solid rgba(255,255,255,.1)}
+.topo .wrap{display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
+.marca{display:flex;align-items:center;gap:12px;text-decoration:none}
+.selo{width:44px;height:44px;border-radius:50%;border:1.5px solid rgba(255,255,255,.7);display:grid;place-items:center;font-family:var(--serif);font-size:17px;position:relative}
+.selo::after{content:'';position:absolute;inset:4px;border-radius:50%;border:1px dashed rgba(255,255,255,.4)}
+.marca b{display:block;font-family:var(--serif);font-weight:600;font-size:20px;line-height:1}
+.marca small{display:block;font-size:13px;opacity:.75;margin-top:4px}
+.topo nav{display:flex;gap:28px;font-size:16px}
+.topo nav a{text-decoration:none;opacity:.85}
+.topo nav a:hover{opacity:1;text-decoration:underline;text-underline-offset:5px}
+.topo .btn{padding:11px 18px;font-size:15px}
+@media(max-width:960px){.topo nav{display:none}}
+@media(max-width:480px){.marca small{display:none}.topo .btn span{display:none}.topo .btn{padding:11px}}
+
+/* hero */
+.hero{background:var(--azul);color:#fff;padding:64px 0 88px;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;right:-180px;top:-160px;width:620px;height:620px;border-radius:50%;border:1.5px dashed rgba(255,255,255,.09)}
+.hero::after{content:'';position:absolute;right:-110px;top:-90px;width:480px;height:480px;border-radius:50%;border:1px solid rgba(255,255,255,.07)}
+.hero .wrap{display:grid;grid-template-columns:1fr 470px;gap:64px;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(40px,5.4vw,66px)}
+.hero p.sub{font-size:20px;line-height:1.55;color:rgba(255,255,255,.82);max-width:30ch;margin:22px 0 32px}
+.hero .ctas{display:flex;gap:12px;flex-wrap:wrap}
+.provas{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:40px;font-size:16px;color:rgba(255,255,255,.75);list-style:none}
+.provas li{display:flex;align-items:center;gap:8px}
+.provas svg{width:18px;height:18px;color:var(--marca)}
+@media(max-width:980px){.hero .wrap{grid-template-columns:1fr;gap:44px}.hero{padding:40px 0 64px}}
+@media(max-width:480px){.hero .ctas .btn{width:100%}.hero .ctas .btn-claro{display:none}.provas{margin-top:24px}}
+
+/* simulador: o elemento-assinatura */
+.sim{background:var(--branco);color:var(--tinta);border-radius:20px;padding:28px;box-shadow:0 30px 60px -20px rgba(0,0,0,.45);position:relative}
+.sim::before{content:'';position:absolute;left:28px;right:28px;top:0;height:6px;border-radius:0 0 6px 6px;background:repeating-linear-gradient(90deg,var(--carimbo) 0 14px,transparent 14px 22px);opacity:.5}
+.sim h2{font-size:26px;margin-top:6px}
+.sim .ajuda{font-size:15px;color:var(--cinza);margin-top:6px}
+.seg{display:grid;grid-template-columns:1fr 1fr;background:var(--papel);border-radius:999px;padding:4px;margin:22px 0 6px}
+.seg button{border:0;background:transparent;padding:10px;border-radius:999px;font-weight:700;font-size:16px;cursor:pointer;color:var(--cinza)}
+.seg button[aria-pressed="true"]{background:var(--azul);color:#fff}
+.campo{margin-top:20px}
+.campo label{display:flex;justify-content:space-between;align-items:baseline;font-weight:700;font-size:16px}
+.campo output{font-family:var(--serif);font-size:26px;font-weight:600;color:var(--azul)}
+.campo output small{font-family:var(--sans);font-size:14px;font-weight:400;color:var(--cinza);margin-left:4px}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:36px;background:transparent;cursor:pointer}
+input[type=range]::-webkit-slider-runnable-track{height:8px;border-radius:8px;background:linear-gradient(var(--carimbo),var(--carimbo)) 0/var(--p,50%) 100% no-repeat,var(--linha)}
+input[type=range]::-moz-range-track{height:8px;border-radius:8px;background:var(--linha)}
+input[type=range]::-moz-range-progress{height:8px;border-radius:8px;background:var(--carimbo)}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:28px;height:28px;border-radius:50%;background:#fff;border:3px solid var(--carimbo);margin-top:-10px;box-shadow:0 2px 6px rgba(0,0,0,.2)}
+input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;background:#fff;border:3px solid var(--carimbo)}
+.linha{margin-top:22px;border-top:1px dashed var(--linha);padding-top:20px}
+.barras{display:grid;gap:14px}
+.barra span{display:flex;justify-content:space-between;font-size:14px;color:var(--cinza);margin-bottom:6px}
+.barra .t{position:relative;height:14px;border-radius:14px;background:var(--papel);overflow:visible}
+.barra .t i{position:absolute;left:0;top:0;bottom:0;border-radius:14px;background:var(--azul);width:0;transition:width .5s cubic-bezier(.22,1,.36,1)}
+.barra .t i.ok{background:#1FAF5A}
+.barra .t b{position:absolute;top:-5px;bottom:-5px;width:2px;background:var(--tinta)}
+.resultado{margin-top:18px;font-size:17px;line-height:1.5}
+.resultado mark{background:linear-gradient(transparent 55%,var(--marca) 55%);color:inherit;padding:0 2px;font-weight:700}
+.sim .btn{width:100%;margin-top:18px}
+.nota{font-size:13px;color:var(--cinza);margin-top:12px;text-align:center}
+
+/* aviso golpe */
+.aviso{background:#FFF7DB;border-bottom:1px solid #EFDFA6}
+.aviso .wrap{display:grid;grid-template-columns:auto 1fr auto;gap:20px;align-items:center;padding:22px 0}
+.aviso .stamp{width:84px;height:84px;border-radius:50%;border:2px solid #A6402F;color:#A6402F;display:grid;place-items:center;transform:rotate(-12deg);font-weight:700;font-size:10px;line-height:1.15;text-align:center;letter-spacing:.04em;box-shadow:inset 0 0 0 4px #FFF7DB,inset 0 0 0 5px #A6402F}
+.aviso h3{font-size:21px}
+.aviso p{font-size:16px;color:#4A4535}
+.aviso .btn{padding:12px 18px;font-size:15px}
+@media(max-width:760px){.aviso .wrap{grid-template-columns:auto 1fr}.aviso .btn{grid-column:1/-1}}
+
+/* áreas */
+.areas{padding:104px 0}
+.areas .cab{max-width:640px}
+.areas .cab p{color:var(--cinza);margin-top:14px;font-size:19px}
+.duas{display:grid;grid-template-columns:1.25fr 1fr;gap:28px;margin-top:48px}
+.area{background:var(--branco);border-radius:20px;padding:34px}
+.area.prev{background:var(--azul);color:#fff}
+.area h3{font-size:30px}
+.area > p{margin-top:10px;font-size:17px;color:var(--cinza)}
+.area.prev > p{color:rgba(255,255,255,.75)}
+.temas{list-style:none;margin-top:24px;display:grid;gap:8px}
+.area.prev .temas{grid-template-columns:1fr 1fr}
+.temas a{display:block;text-decoration:none;padding:14px 16px;border-radius:12px;background:var(--papel);font-weight:700;font-size:17px;transition:background .2s}
+.temas a small{display:block;font-weight:400;font-size:14px;color:var(--cinza);margin-top:2px}
+.temas a:hover{background:#E6E9F0}
+.area.prev .temas a{background:var(--azul-2)}
+.area.prev .temas a small{color:rgba(255,255,255,.65)}
+.area.prev .temas a:hover{background:var(--azul-3)}
+@media(max-width:900px){.duas{grid-template-columns:1fr}}
+@media(max-width:520px){.area{padding:24px}.area.prev .temas{grid-template-columns:1fr}}
+
+/* passos */
+.passos{background:var(--branco);padding:104px 0}
+.passos ol{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:48px;counter-reset:p}
+.passos li{counter-increment:p;position:relative;padding-top:64px}
+.passos li::before{content:counter(p);position:absolute;top:0;left:0;width:46px;height:46px;border-radius:50%;background:var(--papel);color:var(--azul);display:grid;place-items:center;font-family:var(--serif);font-size:22px;font-weight:600}
+.passos li:not(:last-child)::after{content:'';position:absolute;top:23px;left:58px;right:-16px;border-top:1.5px dashed var(--linha)}
+.passos h3{font-size:23px}
+.passos p{color:var(--cinza);margin-top:8px;font-size:17px}
+@media(max-width:820px){.passos ol{grid-template-columns:1fr}.passos li::after{display:none}}
+
+/* sobre */
+.sobre{padding:104px 0}
+.sobre .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:center}
+.foto{aspect-ratio:4/5;max-width:420px;width:100%;border-radius:200px 200px 20px 20px;background:linear-gradient(170deg,var(--azul-3),var(--azul));display:grid;place-items:center;color:rgba(255,255,255,.85);position:relative;overflow:hidden}
+.foto .selo{width:120px;height:120px;font-size:44px;border-width:2px}
+.foto .selo::after{inset:9px}
+.foto small{position:absolute;bottom:22px;left:0;right:0;text-align:center;font-size:14px;opacity:.7}
+.sobre p{font-size:19px;color:var(--cinza);margin-top:18px;max-width:52ch}
+.assin{margin-top:28px;font-family:var(--serif);font-size:22px;color:var(--azul)}
+.assin small{display:block;font-family:var(--sans);font-size:15px;color:var(--cinza)}
+@media(max-width:900px){.sobre .wrap{grid-template-columns:1fr;gap:40px}.foto{max-width:360px;aspect-ratio:1}}
+
+/* unidades */
+.unidades{background:var(--azul);color:#fff;padding:96px 0}
+.unidades .lista{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:40px}
+.unid{border:1px solid rgba(255,255,255,.18);border-radius:20px;padding:26px}
+.unid h3{font-size:26px}
+.unid p{color:rgba(255,255,255,.75);font-size:16px;margin:6px 0 18px}
+.unid a{font-weight:700;font-size:16px;color:var(--marca);text-underline-offset:4px}
+@media(max-width:820px){.unidades .lista{grid-template-columns:1fr}}
+
+/* dúvidas */
+.duvidas{padding:104px 0}
+.duvidas .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px}
+details{background:var(--branco);border-radius:16px;margin-bottom:10px}
+summary{list-style:none;cursor:pointer;padding:20px 22px;font-weight:700;font-size:18px;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:'+';font-size:26px;line-height:1;color:var(--carimbo)}
+details[open] summary::after{content:'–'}
+details p{padding:0 22px 22px;color:var(--cinza);font-size:17px}
+@media(max-width:860px){.duvidas .wrap{grid-template-columns:1fr;gap:28px}}
+
+/* final */
+.final{padding:0 0 104px}
+.final .caixa{background:var(--carimbo);color:#fff;border-radius:28px;padding:clamp(36px,6vw,64px);display:flex;justify-content:space-between;align-items:center;gap:28px;flex-wrap:wrap}
+.final h2{max-width:16ch}
+.final p{opacity:.85;margin-top:10px}
+footer{background:var(--tinta);color:rgba(255,255,255,.7);padding:40px 0;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+footer a{color:#fff}
+.flutua{position:fixed;right:18px;bottom:18px;z-index:50;width:60px;height:60px;border-radius:50%;background:#1FAF5A;color:#fff;display:grid;place-items:center;box-shadow:0 10px 24px rgba(0,0,0,.25)}
+.flutua svg{width:30px;height:30px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.8-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 2s.8 2.3 1 2.5c.1.2 1.6 2.5 4 3.5 1.5.6 2 .7 2.8.6.4-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.2-.3z"/></symbol>
+  <symbol id="ok" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+</svg>
+
+<header class="topo">
+  <div class="wrap">
+    <a href="#" class="marca" aria-label="Sandra Lacerda Advogados, início">
+      <span class="selo" aria-hidden="true">SL</span>
+      <span><b>Sandra Lacerda</b><small>Advogados</small></span>
+    </a>
+    <nav aria-label="Menu">
+      <a href="#simulador">Simular aposentadoria</a>
+      <a href="#areas">Como ajudamos</a>
+      <a href="#unidades">Unidades</a>
+      <a href="#duvidas">Dúvidas</a>
+    </nav>
+    <a href="#" class="btn btn-wa js-wa" data-msg="Olá! Gostaria de falar com o escritório Sandra Lacerda Advogados."><svg><use href="#wa"/></svg><span>Falar no WhatsApp</span></a>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <h1>Sua aposentadoria e seus direitos no INSS, sem complicação.</h1>
+      <p class="sub">A gente explica o seu caso em linguagem simples e cuida de tudo junto com você, do pedido ao recurso.</p>
+      <div class="ctas">
+        <a href="#" class="btn btn-wa js-wa" data-msg="Olá! Gostaria de agendar um atendimento com a Sandra Lacerda Advogados."><svg><use href="#wa"/></svg>Agendar atendimento</a>
+        <a href="#areas" class="btn btn-claro">Ver como ajudamos</a>
+      </div>
+      <ul class="provas">
+        <li><svg><use href="#ok"/></svg>Tatuapé, Barra Funda e Santo Amaro</li>
+        <li><svg><use href="#ok"/></svg>Atendimento presencial ou online</li>
+      </ul>
+    </div>
+
+    <form class="sim" id="simulador" aria-labelledby="simT" onsubmit="return false">
+      <h2 id="simT">Quanto falta pra você se aposentar?</h2>
+      <p class="ajuda">Mexa nos controles e veja uma estimativa na hora.</p>
+      <div class="seg" role="group" aria-label="Você é">
+        <button type="button" data-s="F" aria-pressed="true">Mulher</button>
+        <button type="button" data-s="M" aria-pressed="false">Homem</button>
+      </div>
+      <div class="campo">
+        <label for="idade">Sua idade <output id="oIdade">55<small>anos</small></output></label>
+        <input type="range" id="idade" min="30" max="80" value="55">
+      </div>
+      <div class="campo">
+        <label for="contrib">Tempo de contribuição <output id="oContrib">20<small>anos</small></output></label>
+        <input type="range" id="contrib" min="0" max="45" value="20">
+      </div>
+      <div class="linha">
+        <div class="barras" aria-hidden="true">
+          <div class="barra"><span><em>Idade</em><em id="lIdade">mínimo 62</em></span><div class="t"><i id="bIdade"></i><b id="mIdade"></b></div></div>
+          <div class="barra"><span><em>Contribuição</em><em>mínimo 15</em></span><div class="t"><i id="bContrib"></i><b id="mContrib"></b></div></div>
+        </div>
+        <p class="resultado" id="res" aria-live="polite"></p>
+      </div>
+      <a href="#" class="btn btn-wa" id="simWa"><svg><use href="#wa"/></svg>Enviar para análise</a>
+      <p class="nota">Estimativa pela regra geral da aposentadoria por idade. Não substitui a análise do seu extrato do INSS.</p>
+    </form>
+  </div>
+</section>
+
+<section class="aviso" aria-label="Aviso sobre golpe">
+  <div class="wrap">
+    <span class="stamp" aria-hidden="true">GOLPE<br>DO FALSO<br>ADVOGADO</span>
+    <div>
+      <h3>Recebeu mensagem pedindo pagamento pra liberar processo?</h3>
+      <p>É golpe. O escritório nunca pede isso. Na dúvida, confirme pelo número oficial (11) 96319-3829.</p>
+    </div>
+    <a href="#" class="btn btn-azul js-wa" data-msg="Olá! Recebi uma mensagem em nome do escritório e quero confirmar se é verdadeira.">Confirmar uma mensagem</a>
+  </div>
+</section>
+
+<section class="areas" id="areas">
+  <div class="wrap">
+    <div class="cab">
+      <h2>Como podemos ajudar</h2>
+      <p>Toque no assunto do seu caso e ele já chega pra gente no WhatsApp.</p>
+    </div>
+    <div class="duas">
+      <div class="area prev">
+        <h3>Previdenciário (INSS)</h3>
+        <p>Pra quem quer se aposentar, teve um benefício negado ou cortado, ou recebe menos do que deveria.</p>
+        <ul class="temas">
+          <li><a href="#" class="js-wa" data-msg="Olá! Quero saber mais sobre aposentadoria.">Aposentadoria<small>Por idade, tempo ou especial</small></a></li>
+          <li><a href="#" class="js-wa" data-msg="Olá! Quero saber mais sobre BPC/LOAS.">BPC/LOAS<small>Idosos e pessoas com deficiência</small></a></li>
+          <li><a href="#" class="js-wa" data-msg="Olá! Quero saber mais sobre auxílio por incapacidade.">Auxílio-doença<small>Afastamento por saúde</small></a></li>
+          <li><a href="#" class="js-wa" data-msg="Olá! Quero saber mais sobre pensão por morte.">Pensão por morte<small>Para a família do segurado</small></a></li>
+          <li><a href="#" class="js-wa" data-msg="Olá! Meu benefício foi negado e quero saber se cabe recurso.">Benefício negado<small>Recurso e ação judicial</small></a></li>
+          <li><a href="#" class="js-wa" data-msg="Olá! Quero saber se meu benefício pode ser revisado.">Revisão<small>Quando o valor veio menor</small></a></li>
+        </ul>
+      </div>
+      <div class="area">
+        <h3>Família</h3>
+        <p>Acompanhamento cuidadoso em momentos delicados, buscando o acordo sempre que possível.</p>
+        <ul class="temas">
+          <li><a href="#" class="js-wa" data-msg="Olá! Quero saber mais sobre divórcio.">Divórcio<small>Consensual ou litigioso</small></a></li>
+          <li><a href="#" class="js-wa" data-msg="Olá! Quero saber mais sobre pensão alimentícia.">Pensão alimentícia<small>Pedido, revisão ou cobrança</small></a></li>
+          <li><a href="#" class="js-wa" data-msg="Olá! Quero saber mais sobre guarda e convivência.">Guarda e convivência<small>O melhor para os filhos</small></a></li>
+          <li><a href="#" class="js-wa" data-msg="Olá! Quero saber mais sobre inventário.">Inventário<small>Divisão de bens da família</small></a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="passos">
+  <div class="wrap">
+    <h2>Do primeiro “oi” ao seu pedido</h2>
+    <ol>
+      <li><h3>Você conta o que aconteceu</h3><p>Pelo WhatsApp, do seu jeito. Pode mandar áudio.</p></li>
+      <li><h3>A gente olha seus documentos</h3><p>Carteira de trabalho, extrato do Meu INSS, laudos. Pedimos só o necessário.</p></li>
+      <li><h3>Você recebe o caminho</h3><p>Explicamos as opções, os prazos e os custos antes de qualquer decisão.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sobre">
+  <div class="wrap">
+    <div class="foto" role="img" aria-label="Espaço para foto da Dra. Sandra Lacerda">
+      <span class="selo">SL</span>
+      <small>Foto da Dra. Sandra ou da equipe</small>
+    </div>
+    <div>
+      <h2>Advocacia de perto, perto de você</h2>
+      <p>Atendemos pessoas, não processos. Cada cliente fala direto com a equipe responsável e acompanha o andamento do caso pelo WhatsApp, numa das nossas três unidades ou de casa.</p>
+      <p class="assin">Dra. Sandra Lacerda<small>OAB/SP [número] · Direito Previdenciário e de Família</small></p>
+    </div>
+  </div>
+</section>
+
+<section class="unidades" id="unidades">
+  <div class="wrap">
+    <h2>Escolha a unidade mais perto</h2>
+    <div class="lista">
+      <div class="unid"><h3>Tatuapé</h3><p>Rua Catiguá, 159<br>São Paulo, SP</p><a href="https://www.google.com/maps/search/?api=1&query=Sandra+Lacerda+Advogados+Rua+Catigu%C3%A1+159+Tatuap%C3%A9" target="_blank" rel="noopener">Como chegar</a></div>
+      <div class="unid"><h3>Barra Funda</h3><p>Zona Oeste<br>São Paulo, SP</p><a href="https://www.google.com/maps/search/?api=1&query=Sandra+Lacerda+Advogados+Barra+Funda" target="_blank" rel="noopener">Como chegar</a></div>
+      <div class="unid"><h3>Santo Amaro</h3><p>Zona Sul<br>São Paulo, SP</p><a href="https://www.google.com/maps/search/?api=1&query=Sandra+Lacerda+Advogados+Santo+Amaro" target="_blank" rel="noopener">Como chegar</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="duvidas" id="duvidas">
+  <div class="wrap">
+    <h2>Perguntas que a gente mais ouve</h2>
+    <div>
+      <details><summary>A primeira conversa tem custo?</summary><p>O primeiro contato pelo WhatsApp não tem custo. Se o caso precisar de uma consulta detalhada, informamos o valor antes de agendar.</p></details>
+      <details><summary>Meu benefício foi negado. Ainda dá pra fazer algo?</summary><p>Muitas vezes, sim. Dá pra entrar com recurso no próprio INSS ou com ação na Justiça. Vale analisar o motivo da negativa o quanto antes, porque existem prazos.</p></details>
+      <details><summary>Posso ser atendido sem sair de casa?</summary><p>Sim. Atendemos por videochamada e recebemos os documentos pelo WhatsApp.</p></details>
+      <details><summary>Quais documentos devo separar?</summary><p>Documento com foto, carteira de trabalho e o extrato do Meu INSS (CNIS). Para auxílio ou BPC, também laudos e atestados. Orientamos tudo na primeira conversa.</p></details>
+      <details><summary>Quanto tempo demora?</summary><p>Cada caso tem um prazo e ninguém pode garantir datas. O que garantimos é explicar cada etapa e avisar você a cada movimentação.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap">
+    <div class="caixa">
+      <div>
+        <h2>Vamos olhar o seu caso?</h2>
+        <p>Mande uma mensagem e conte o que está acontecendo.</p>
+      </div>
+      <a href="#" class="btn btn-wa js-wa" data-msg="Olá! Gostaria de falar com o escritório Sandra Lacerda Advogados."><svg><use href="#wa"/></svg>Chamar no WhatsApp</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Sandra Lacerda Advogados · OAB/SP [número]<br>Conteúdo informativo, conforme o Código de Ética da OAB e o Provimento 205/2021. Não há garantia de resultado.</span>
+    <span>Prévia feita por <a href="https://ye-studios.com.br">YE Studios</a></span>
+  </div>
+</footer>
+
+<a href="#" class="flutua js-wa" data-msg="Olá! Gostaria de falar com o escritório Sandra Lacerda Advogados." aria-label="Falar pelo WhatsApp"><svg><use href="#wa"/></svg></a>
+
+<script>
+const WHATSAPP='5511963193829';
+const wa=m=>'https://wa.me/'+WHATSAPP+'?text='+encodeURIComponent(m);
+document.querySelectorAll('.js-wa').forEach(a=>{a.href=wa(a.dataset.msg);a.target='_blank';a.rel='noopener'});
+
+(function(){
+  const $=id=>document.getElementById(id);
+  const idade=$('idade'),contrib=$('contrib');let sexo='F';
+  document.querySelectorAll('.seg button').forEach(b=>b.addEventListener('click',()=>{sexo=b.dataset.s;
+    document.querySelectorAll('.seg button').forEach(x=>x.setAttribute('aria-pressed',x===b));upd();}));
+  const fill=r=>r.style.setProperty('--p',((r.value-r.min)/(r.max-r.min)*100)+'%');
+  const anos=n=>n===1?'1 ano':n+' anos';
+  function upd(){
+    const i=+idade.value,c=+contrib.value,alvo=sexo==='F'?62:65,minC=15;
+    fill(idade);fill(contrib);
+    $('oIdade').innerHTML=i+'<small>anos</small>';$('oContrib').innerHTML=c+'<small>anos</small>';
+    $('lIdade').textContent='mínimo '+alvo;
+    const iMin=40,iMax=75; const pI=Math.min(100,Math.max(0,(i-iMin)/(iMax-iMin)*100));
+    $('bIdade').style.width=pI+'%';$('mIdade').style.left=((alvo-iMin)/(iMax-iMin)*100)+'%';
+    $('bIdade').classList.toggle('ok',i>=alvo);
+    $('bContrib').style.width=Math.min(100,c/40*100)+'%';$('mContrib').style.left=(minC/40*100)+'%';
+    $('bContrib').classList.toggle('ok',c>=minC);
+    const fI=Math.max(0,alvo-i),fC=Math.max(0,minC-c);let t;
+    if(!fI&&!fC) t='Pela regra geral, <mark>você pode já ter direito</mark> à aposentadoria por idade. Vale pedir uma análise antes de dar entrada.';
+    else{const p=[];if(fI)p.push(anos(fI)+' de idade');if(fC)p.push(anos(fC)+' de contribuição');
+      t='Pela regra geral, faltam cerca de <mark>'+p.join(' e ')+'</mark>.';
+      const longo=sexo==='F'?28:33;
+      t+= c>=longo?' Com esse tempo de contribuição, as regras de transição podem antecipar sua aposentadoria.':' Algumas regras de transição podem mudar esse cálculo.';}
+    $('res').innerHTML=t;
+    $('simWa').href=wa(`Olá! Fiz a simulação no site: sou ${sexo==='F'?'mulher':'homem'}, tenho ${i} anos e cerca de ${anos(c)} de contribuição. Gostaria de uma análise do meu caso.`);
+    $('simWa').target='_blank';$('simWa').rel='noopener';
+  }
+  idade.addEventListener('input',upd);contrib.addEventListener('input',upd);upd();
+})();
+</script>
+</body>
+</html>
