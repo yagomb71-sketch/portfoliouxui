@@ -3,213 +3,260 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Conta Leve Contabilidade | Exemplo de site para escritório de contabilidade</title>
+<title>Vértice Contábil | Exemplo de site para escritório de contabilidade</title>
 <meta name="robots" content="noindex">
 <meta name="description" content="Exemplo de site para escritório de contabilidade feito pela YE Studios.">
-<meta name="theme-color" content="#14213D">
+<meta name="theme-color" content="#090B16">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
-<!-- Prévia feita pela YE Studios (ye-studios.com.br) -->
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<!-- Exemplo feito pela YE Studios (ye-studios.com.br) -->
 <style>
-:root{--cream:#FFF7EE;--cream-2:#FCEBDD;--tomato:#F2552C;--tomato-d:#D9431D;--navy:#14213D;--navy-2:#22325A;--mint:#CDEFE2;--mint-d:#2E8B6A;--muted:#5E6476;--line:#EADBCB;
---head:'Bricolage Grotesque',system-ui,sans-serif;--sans:'Figtree',system-ui,sans-serif}
+:root{--bg:#090B16;--glass:rgba(255,255,255,.045);--glass2:rgba(255,255,255,.075);--bd:rgba(255,255,255,.09);--bd2:rgba(255,255,255,.16);--txt:#EEF0F7;--muted:#8D93A8;--lav:#A9B4FF;--glow:#C9D2FF;--ok:#3DDC97;--bad:#FF6B7A;
+--sans:'Geist',system-ui,sans-serif;--mono:'Geist Mono',ui-monospace,monospace}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{background:var(--cream);color:var(--navy);font-family:var(--sans);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+body{background:var(--bg);color:var(--txt);font-family:var(--sans);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body::before{content:'';position:fixed;inset:0;z-index:-1;background:
+ radial-gradient(900px 600px at 75% -10%,rgba(120,110,255,.28),transparent 60%),
+ radial-gradient(700px 500px at 0% 30%,rgba(60,90,200,.16),transparent 60%),
+ radial-gradient(1px 1px at 12% 22%,#fff8,transparent),radial-gradient(1px 1px at 82% 64%,#fff6,transparent),radial-gradient(1px 1px at 46% 84%,#fff5,transparent),radial-gradient(1px 1px at 66% 12%,#fff7,transparent),radial-gradient(1px 1px at 28% 58%,#fff4,transparent),var(--bg)}
 a{color:inherit;text-decoration:none}
-.wrap{width:min(100% - 36px,1140px);margin-inline:auto}
-h1,h2,h3{font-family:var(--head);font-weight:800;line-height:1;letter-spacing:-.03em}
-.pill{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:13px;font-weight:600}
-.pill i{width:8px;height:8px;border-radius:50%;background:var(--mint-d);box-shadow:0 0 0 4px var(--mint)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font:600 15px var(--sans);padding:15px 24px;border-radius:14px;border:0;cursor:pointer;transition:.2s}
-.btn svg{width:18px;height:18px}
-.btn-t{background:var(--tomato);color:#fff;box-shadow:0 8px 0 -2px var(--tomato-d)}
-.btn-t:hover{transform:translateY(-2px)}
-.btn-n{background:var(--navy);color:#fff}
-.btn-w{background:#fff;color:var(--navy);border:1px solid var(--line)}
+.wrap{width:min(100% - 40px,1200px);margin-inline:auto}
+.glass{background:var(--glass);border:1px solid var(--bd);border-radius:18px;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:inset 0 1px 0 rgba(255,255,255,.06)}
+h1,h2,h3{font-weight:600;letter-spacing:-.03em;line-height:1.05}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font:500 15px var(--sans);padding:13px 20px;border-radius:12px;border:1px solid var(--bd2);background:var(--glass2);color:var(--txt);cursor:pointer;transition:.2s}
+.btn:hover{background:rgba(255,255,255,.12)}
+.btn svg{width:17px;height:17px}
+.btn-w{background:#fff;color:#0B0E1C;border-color:#fff}
+.btn-w:hover{background:var(--glow)}
+.pill{display:inline-flex;align-items:center;gap:8px;font-size:13px;color:var(--muted);border:1px solid var(--bd);border-radius:999px;padding:6px 12px;background:var(--glass)}
+.pill i{width:7px;height:7px;border-radius:50%;background:var(--ok);box-shadow:0 0 10px var(--ok)}
 
-nav.top{position:sticky;top:0;z-index:40;background:rgba(255,247,238,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-nav.top .wrap{display:flex;align-items:center;justify-content:space-between;height:70px}
-.brand{display:flex;align-items:center;gap:10px;font-family:var(--head);font-weight:800;font-size:22px;letter-spacing:-.03em}
-.brand span{display:grid;place-items:center;width:40px;height:40px;border-radius:12px;background:var(--navy);color:var(--cream);font-size:17px}
-.brand small{font-family:var(--sans);font-weight:500;font-size:13px;color:var(--muted);letter-spacing:0}
-nav.top .links{display:flex;gap:26px;font-weight:500;font-size:15px}
-nav.top .btn{padding:11px 16px;font-size:14px}
-@media(max-width:820px){nav.top .links{display:none}.brand small{display:none}}
+nav{position:sticky;top:0;z-index:40;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);background:rgba(9,11,22,.6);border-bottom:1px solid var(--bd)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:600;font-size:19px}
+.brand span{width:34px;height:34px;border-radius:10px;background:linear-gradient(145deg,#fff,#B9C1E8);display:grid;place-items:center;color:#0B0E1C;font-size:15px;font-weight:700}
+nav ul{list-style:none;display:flex;gap:6px}
+nav ul a{display:block;padding:8px 14px;border-radius:10px;font-size:14px;color:var(--muted)}
+nav ul a:hover{color:var(--txt);background:var(--glass)}
+@media(max-width:860px){nav ul{display:none}}
 
-.hero{padding:64px 0 40px}
-.hero .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
-.hero h1{font-size:clamp(46px,7vw,96px);margin:22px 0 22px}
-.hero h1 mark{background:none;color:var(--tomato);position:relative;white-space:nowrap}
-.hero h1 mark::after{content:'';position:absolute;left:0;right:0;bottom:.02em;height:.14em;background:var(--mint);z-index:-1;border-radius:4px}
-.hero p{font-size:19px;color:var(--muted);max-width:520px}
-.hero .ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
-/* phone card */
-.phone{background:var(--navy);border-radius:34px;padding:16px;box-shadow:0 40px 80px -30px rgba(20,33,61,.55);max-width:380px;margin-inline:auto;rotate:2deg}
-.screen{background:var(--cream);border-radius:24px;padding:22px 18px;display:flex;flex-direction:column;gap:12px}
-.screen .hd{display:flex;justify-content:space-between;font-size:13px;color:var(--muted)}
-.msg{background:#fff;border:1px solid var(--line);border-radius:16px 16px 16px 4px;padding:12px 14px;font-size:14px;max-width:88%}
-.msg.me{align-self:flex-end;background:var(--navy);color:#fff;border:0;border-radius:16px 16px 4px 16px}
-.status{background:#fff;border:1px solid var(--line);border-radius:18px;padding:14px}
-.status div{display:flex;justify-content:space-between;align-items:center;font-size:14px;padding:8px 0;border-bottom:1px dashed var(--line)}
-.status div:last-child{border:0}
-.status b{font-weight:600;color:var(--mint-d)}
-@media(max-width:900px){.hero .grid{grid-template-columns:1fr}.phone{rotate:0deg}}
+/* hero */
+.hero{padding:64px 0 40px;display:grid;grid-template-columns:.85fr 1.15fr;gap:44px;align-items:center}
+.hero h1{font-size:clamp(42px,5.4vw,70px);margin:20px 0 18px}
+.hero h1 span{background:linear-gradient(90deg,#fff,var(--lav));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:var(--muted);font-size:18px;max-width:470px}
+.hero .ctas{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px}
+@media(max-width:1000px){.hero{grid-template-columns:1fr}}
 
-.strip{display:flex;gap:14px;flex-wrap:wrap;margin-top:44px}
-.strip div{flex:1;min-width:160px;background:#fff;border:1px solid var(--line);border-radius:20px;padding:18px 20px}
-.strip b{display:block;font-family:var(--head);font-size:34px;font-weight:800;letter-spacing:-.03em}
-.strip span{font-size:14px;color:var(--muted)}
+/* dashboard */
+.dash{padding:18px;display:grid;gap:12px}
+.dtop{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.dtop b{font-size:18px}
+.seg{display:flex;border:1px solid var(--bd);border-radius:10px;overflow:hidden}
+.seg button{background:none;border:0;color:var(--muted);font:500 13px var(--sans);padding:7px 12px;cursor:pointer;border-right:1px solid var(--bd)}
+.seg button:last-child{border-right:0}
+.seg button.on{background:var(--glass2);color:var(--txt)}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.kpi{padding:14px 16px}
+.kpi small{color:var(--muted);font-size:12px}
+.kpi div{display:flex;justify-content:space-between;align-items:flex-end;margin-top:6px}
+.kpi b{font-size:24px;font-weight:600;letter-spacing:-.02em}
+.tr{font:500 11px var(--mono);padding:3px 6px;border-radius:6px;border:1px solid var(--bd)}
+.tr.up{color:var(--ok)}.tr.dn{color:var(--bad)}
+.mid{display:grid;grid-template-columns:1.1fr 1fr;gap:12px}
+.rev{padding:16px}
+.rev small{color:var(--muted);font-size:12px}
+.rev b{display:block;font-size:34px;letter-spacing:-.03em;margin:4px 0 12px}
+.bar{height:8px;border-radius:8px;background:rgba(255,255,255,.08);overflow:hidden}
+.bar i{display:block;height:100%;width:72%;border-radius:8px;background:linear-gradient(90deg,#7E8CFF,#fff);box-shadow:0 0 14px rgba(201,210,255,.8);transition:width .5s}
+.rev p{font-size:12px;color:var(--muted);margin-top:8px}
+.chart{padding:16px;display:flex;flex-direction:column}
+.chart small{color:var(--muted);font-size:12px}
+.cols{flex:1;display:flex;align-items:flex-end;gap:10px;min-height:120px;margin-top:10px}
+.cols i{flex:1;border-radius:6px 6px 3px 3px;background:linear-gradient(180deg,#fff 0 6px,rgba(201,210,255,.55) 6px,rgba(120,130,255,.18));box-shadow:0 -4px 16px rgba(201,210,255,.35);transition:height .5s}
+.tbl{padding:6px 16px 10px}
+.row{display:grid;grid-template-columns:1.3fr 1fr .9fr;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid var(--bd);font-size:14px}
+.row:last-child{border-bottom:0}
+.row.h{font-size:12px;color:var(--muted)}
+.row span:nth-child(2){color:var(--muted);font-family:var(--mono);font-size:13px}
+.st{justify-self:start;font-size:12px;padding:3px 8px;border-radius:999px;border:1px solid var(--bd)}
+.st.ok{color:var(--ok)}.st.wait{color:#F6C65B}
+@media(max-width:620px){.kpis{grid-template-columns:1fr}.mid{grid-template-columns:1fr}}
+.dnote{font-size:12px;color:var(--muted);text-align:center}
 
-.sec{padding:80px 0}
-.sec h2{font-size:clamp(36px,5vw,62px);max-width:760px}
-.sec .sub{color:var(--muted);font-size:18px;margin-top:14px;max-width:560px}
-.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:40px}
-.card{border-radius:24px;padding:26px 22px;display:flex;flex-direction:column;gap:10px;min-height:250px;transition:transform .2s}
-.card:hover{transform:translateY(-4px) rotate(-.5deg)}
-.card .ic{font-size:30px}
-.card h3{font-size:26px}
-.card p{font-size:15px;opacity:.85}
-.card .go{margin-top:auto;font-weight:600;font-size:14px}
-.c1{background:var(--tomato);color:#fff}.c2{background:var(--mint)}.c3{background:var(--navy);color:#fff}.c4{background:#fff;border:1px solid var(--line)}
-@media(max-width:980px){.cards{grid-template-columns:1fr 1fr}}
-@media(max-width:560px){.cards{grid-template-columns:1fr}}
+/* seções */
+.sec{padding:84px 0}
+.sh{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:34px}
+.sh h2{font-size:clamp(32px,4vw,50px);max-width:640px}
+.sh p{color:var(--muted);max-width:380px}
+.svc{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.sv{padding:24px;display:flex;flex-direction:column;gap:10px;transition:.25s}
+.sv:hover{background:var(--glass2);border-color:var(--bd2);transform:translateY(-3px)}
+.sv .ic{width:44px;height:44px;border-radius:12px;border:1px solid var(--bd2);display:grid;place-items:center;background:var(--glass2)}
+.sv .ic svg{width:22px;height:22px;color:var(--glow)}
+.sv h3{font-size:19px;margin-top:6px}
+.sv p{color:var(--muted);font-size:14px}
+.sv a{margin-top:auto;font-size:14px;color:var(--lav)}
+@media(max-width:1000px){.svc{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.svc{grid-template-columns:1fr}}
 
-/* checklist MEI */
-.mei{background:var(--navy);color:#fff;border-radius:36px;padding:clamp(28px,5vw,60px);display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
-.mei h2{color:#fff}
-.mei .sub{color:rgba(255,255,255,.7)}
-.qs{display:flex;flex-direction:column;gap:10px}
-.q{display:flex;justify-content:space-between;align-items:center;gap:14px;background:var(--navy-2);border-radius:16px;padding:14px 16px;font-size:15px;cursor:pointer;user-select:none}
-.q .sw{flex:none;width:48px;height:28px;border-radius:999px;background:rgba(255,255,255,.2);position:relative;transition:.2s}
-.q .sw::after{content:'';position:absolute;top:3px;left:3px;width:22px;height:22px;border-radius:50%;background:#fff;transition:.2s}
-.q.on .sw{background:var(--tomato)}
-.q.on .sw::after{left:23px}
-.meter{margin-top:22px;background:var(--navy-2);border-radius:20px;padding:20px}
-.meter .bar{height:12px;border-radius:12px;background:rgba(255,255,255,.15);overflow:hidden}
-.meter .bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--mint),#F6C65B,var(--tomato));transition:width .4s}
-.meter p{margin-top:12px;font-size:17px}
-.meter p b{font-family:var(--head);font-size:22px}
-.mei .btn{margin-top:16px;width:100%}
+.mei{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.mei .l{padding:30px}
+.mei .l h2{font-size:clamp(30px,3.6vw,44px)}
+.mei .l p{color:var(--muted);margin:12px 0 22px}
+.score{font:600 64px var(--sans);letter-spacing:-.04em}
+.score small{font-size:18px;color:var(--muted);font-weight:400}
+.lv{display:flex;gap:4px;margin:14px 0 8px}
+.lv i{flex:1;height:22px;border-radius:4px;background:rgba(255,255,255,.08);transition:.3s}
+.lv i.on{background:linear-gradient(180deg,#fff,#9AA6FF);box-shadow:0 0 12px rgba(201,210,255,.6)}
+#mres{color:var(--muted);font-size:15px;min-height:48px}
+.mei .r{padding:10px 22px}
+.tg{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:16px 0;border-bottom:1px solid var(--bd);cursor:pointer;user-select:none;font-size:15px}
+.tg:last-child{border-bottom:0}
+.tg .sw{flex:none;width:44px;height:26px;border-radius:999px;background:rgba(255,255,255,.12);position:relative;transition:.2s}
+.tg .sw::after{content:'';position:absolute;top:3px;left:3px;width:20px;height:20px;border-radius:50%;background:#fff;transition:.2s}
+.tg.on .sw{background:#7E8CFF;box-shadow:0 0 12px rgba(126,140,255,.7)}
+.tg.on .sw::after{left:21px}
 @media(max-width:900px){.mei{grid-template-columns:1fr}}
 
-/* depoimentos chat */
-.chat{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
-.bubble{background:#fff;border:1px solid var(--line);border-radius:24px 24px 24px 6px;padding:22px;font-size:17px}
-.bubble:nth-child(2){background:var(--mint);border:0;margin-top:30px}
-.bubble small{display:block;margin-top:12px;font-size:13px;color:var(--muted)}
-@media(max-width:860px){.chat{grid-template-columns:1fr}.bubble:nth-child(2){margin-top:0}}
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.q{padding:24px}
+.q p{font-size:16px;color:#C9CCDA}
+.q .who{display:flex;gap:10px;align-items:center;margin-top:18px;font-size:13px;color:var(--muted)}
+.q .av{width:34px;height:34px;border-radius:50%;border:1px dashed var(--bd2)}
+.q .who b{display:block;color:var(--txt);font-weight:500}
+.st5{color:#F6C65B;letter-spacing:2px;font-size:14px;margin-bottom:10px}
+@media(max-width:900px){.quotes{grid-template-columns:1fr}}
 
-.end{background:var(--tomato);color:#fff;border-radius:36px;padding:clamp(32px,6vw,64px);display:flex;justify-content:space-between;align-items:center;gap:28px;flex-wrap:wrap}
-.end h2{color:#fff;font-size:clamp(34px,4.6vw,56px);max-width:620px}
-.end p{margin-top:10px;opacity:.9}
-footer{padding:36px 0 44px;font-size:14px;color:var(--muted)}
-footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.cta{padding:44px;display:flex;justify-content:space-between;align-items:center;gap:28px;flex-wrap:wrap;background:radial-gradient(600px 240px at 85% 0%,rgba(140,150,255,.3),transparent 70%),var(--glass)}
+.cta h2{font-size:clamp(30px,4vw,48px)}
+.cta p{color:var(--muted);margin-top:8px}
+footer{padding:40px 0 50px;color:var(--muted);font-size:13px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid var(--bd);padding-top:24px}
 footer a{text-decoration:underline}
-.wa{position:fixed;right:20px;bottom:20px;z-index:60;width:58px;height:58px;border-radius:50%;background:#25D366;color:#fff;display:grid;place-items:center;box-shadow:0 10px 30px -8px rgba(0,0,0,.35)}
+.demo{position:fixed;left:16px;bottom:16px;z-index:70;font:500 12px var(--sans);padding:8px 12px;border-radius:10px;background:rgba(255,255,255,.12);border:1px solid var(--bd2);backdrop-filter:blur(10px)}
+.wa{position:fixed;right:20px;bottom:20px;z-index:60;width:56px;height:56px;border-radius:50%;background:#25D366;color:#fff;display:grid;place-items:center;box-shadow:0 10px 30px -8px rgba(0,0,0,.6)}
 .wa svg{width:28px;height:28px}
-.demo{position:fixed;left:16px;bottom:16px;z-index:70;background:#111;color:#fff;font:600 12px system-ui,sans-serif;letter-spacing:.04em;padding:8px 12px;border-radius:999px;opacity:.85}
 </style>
 </head>
 <body>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.8-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 2s.8 2.3 1 2.5c.1.2 1.6 2.5 4 3.5 1.5.6 2 .7 2.8.6.4-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.2-.3z"/></symbol></svg>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.8-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 2s.8 2.3 1 2.5c.1.2 1.6 2.5 4 3.5 1.5.6 2 .7 2.8.6.4-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.2-.3z"/></symbol>
+<symbol id="rocket" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" d="M12 3c3 2 4.5 5 4.5 9l-2 3h-5l-2-3c0-4 1.5-7 4.5-9zM9.5 15L7 19l3-1M14.5 15L17 19l-3-1"/><circle cx="12" cy="9.5" r="1.6" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+<symbol id="chartic" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" d="M4 20V10M10 20V4M16 20v-7M21 20H3"/></symbol>
+<symbol id="users" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.6-3.4 3.2-5.5 6.5-5.5s5.9 2.1 6.5 5.5M16 4.8a3.5 3.5 0 0 1 0 6.4M18.5 14.8c1.7.8 2.8 2.6 3 5.2"/></g></symbol>
+<symbol id="doc" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 12h6M9 16h6"/></g></symbol>
+</svg>
 
-<nav class="top"><div class="wrap">
-  <a href="#" class="brand"><span>CL</span>Conta Leve <small>Contabilidade</small></a>
-  <div class="links"><a href="#servicos">Serviços</a><a href="#mei">Sair do MEI?</a><a href="#clientes">Clientes</a></div>
-  <a href="#" class="btn btn-n js-wa" data-msg="Oi! Vim pelo site e quero falar com vocês.">Falar com a gente</a>
+<nav><div class="wrap">
+  <a href="#" class="brand"><span>V</span>Vértice Contábil</a>
+  <ul><li><a href="#painel">Painel</a></li><li><a href="#servicos">Serviços</a></li><li><a href="#mei">Sair do MEI?</a></li><li><a href="#clientes">Clientes</a></li></ul>
+  <a href="#" class="btn btn-w js-wa" data-msg="Olá! Vim pelo site e quero falar com um contador.">Falar com contador</a>
 </div></nav>
 
-<main>
-<section class="hero"><div class="wrap">
-  <div class="grid">
-    <div>
-      <span class="pill"><i></i>Contabilidade · São Paulo</span>
-      <h1>Seu CNPJ <mark>sem enrolação</mark>.</h1>
-      <p>Abertura de empresa, MEI, Imposto de Renda e contabilidade do dia a dia, com uma equipe que responde no WhatsApp e explica tudo do jeito simples.</p>
-      <div class="ctas">
-        <a href="#" class="btn btn-t js-wa" data-msg="Oi! Quero abrir meu CNPJ."><svg><use href="#wa"/></svg>Quero abrir meu CNPJ</a>
-        <a href="#mei" class="btn btn-w">Já sou MEI</a>
-      </div>
+<main class="wrap">
+<section class="hero" id="painel">
+  <div>
+    <span class="pill"><i></i>Contabilidade digital · São Paulo</span>
+    <h1>Sua empresa em dia, <span>num painel só.</span></h1>
+    <p>Impostos, guias, folha e notas organizados e explicados. Você acompanha tudo e fala com o seu contador direto no WhatsApp.</p>
+    <div class="ctas">
+      <a href="#" class="btn btn-w js-wa" data-msg="Olá! Quero abrir minha empresa."><svg><use href="#wa"/></svg>Abrir minha empresa</a>
+      <a href="#" class="btn js-wa" data-msg="Olá! Quero trocar de contador.">Trocar de contador</a>
     </div>
-    <div class="phone" aria-hidden="true"><div class="screen">
-      <div class="hd"><b>Conta Leve</b><span>online</span></div>
-      <div class="msg me">Preciso abrir meu CNPJ com urgência 😬</div>
-      <div class="msg">Pode deixar! Me manda seus documentos que eu já começo hoje.</div>
-      <div class="status">
-        <div>Documentos <b>✓ recebidos</b></div>
-        <div>Registro do CNPJ <b>✓ aprovado</b></div>
-        <div>Inscrição municipal <b>✓ pronta</b></div>
-      </div>
-      <div class="msg me">Já?! Muito obrigado 🙌</div>
-    </div></div>
   </div>
-  <div class="strip">
-    <div><b>5,0 ★</b><span>aqui entra a sua nota no Google</span></div>
-    <div><b>100% online</b><span>atendimento pelo WhatsApp, sem sair de casa</span></div>
-    <div><b>MEI → ME</b><span>orientação na hora de crescer</span></div>
-  </div>
-</div></section>
 
-<section class="sec" id="servicos"><div class="wrap">
-  <h2>Tudo o que sua empresa precisa, num WhatsApp só.</h2>
-  <p class="sub">Escolha um serviço e já cai direto na conversa com a gente.</p>
-  <div class="cards">
-    <a href="#" class="card c1 js-wa" data-msg="Oi! Quero abrir uma empresa."><span class="ic">🚀</span><h3>Abrir CNPJ</h3><p>Do registro à inscrição municipal, com o regime de impostos certo desde o início.</p><span class="go">Começar →</span></a>
-    <a href="#" class="card c2 js-wa" data-msg="Oi! Sou MEI e preciso de ajuda."><span class="ic">🧾</span><h3>MEI em dia</h3><p>DAS, declaração anual e regularização de pendências.</p><span class="go">Regularizar →</span></a>
-    <a href="#" class="card c3 js-wa" data-msg="Oi! Quero declarar meu Imposto de Renda."><span class="ic">📊</span><h3>Imposto de Renda</h3><p>Declaração de pessoa física, inclusive os casos mais chatos.</p><span class="go">Declarar →</span></a>
-    <a href="#" class="card c4 js-wa" data-msg="Oi! Quero contabilidade mensal para minha empresa."><span class="ic">🗂️</span><h3>Contabilidade</h3><p>Rotina mensal, notas, guias e folha de pagamento.</p><span class="go">Saber mais →</span></a>
+  <div class="glass dash" aria-label="Exemplo de painel do cliente">
+    <div class="dtop"><b>Painel da empresa</b>
+      <div class="seg" id="seg"><button class="on" data-p="12">12 meses</button><button data-p="3">3 meses</button><button data-p="1">Este mês</button></div>
+    </div>
+    <div class="kpis">
+      <div class="glass kpi"><small>Faturamento</small><div><b id="k1">R$ 412 mil</b><span class="tr up" id="t1">↗ 18%</span></div></div>
+      <div class="glass kpi"><small>Impostos pagos</small><div><b id="k2">R$ 25,6 mil</b><span class="tr dn" id="t2">↘ 9%</span></div></div>
+      <div class="glass kpi"><small>Guias em dia</small><div><b id="k3">48/48</b><span class="tr up">100%</span></div></div>
+    </div>
+    <div class="mid">
+      <div class="glass rev"><small>Limite do regime atual</small><b id="k4">72% usado</b><div class="bar"><i id="bar"></i></div><p>Avisamos antes de você precisar mudar de regime.</p></div>
+      <div class="glass chart"><small>Impostos por mês</small><div class="cols" id="cols"></div></div>
+    </div>
+    <div class="glass tbl">
+      <div class="row h"><span>Obrigação</span><span>Vencimento</span><span>Status</span></div>
+      <div class="row"><span>DAS · Simples Nacional</span><span>20/12</span><span class="st ok">● Pago</span></div>
+      <div class="row"><span>FGTS · Folha</span><span>20/12</span><span class="st ok">● Pago</span></div>
+      <div class="row"><span>Pró-labore · INSS</span><span>20/12</span><span class="st wait">● Agendado</span></div>
+    </div>
+    <p class="dnote">Valores ilustrativos</p>
   </div>
-</div></section>
+</section>
 
-<section class="sec" id="mei" style="padding-top:20px"><div class="wrap">
+<section class="sec" id="servicos">
+  <div class="sh"><h2>Tudo o que a sua empresa precisa, sem burocracia.</h2><p>Toque num serviço e fale com a gente pelo WhatsApp.</p></div>
+  <div class="svc">
+    <a href="#" class="glass sv js-wa" data-msg="Olá! Quero abrir uma empresa."><span class="ic"><svg><use href="#rocket"/></svg></span><h3>Abertura de empresa</h3><p>CNPJ, alvará e o regime de impostos certo desde o primeiro dia.</p><span style="margin-top:auto;font-size:14px;color:var(--lav)">Começar →</span></a>
+    <a href="#" class="glass sv js-wa" data-msg="Olá! Quero pagar só o imposto certo."><span class="ic"><svg><use href="#chartic"/></svg></span><h3>Planejamento tributário</h3><p>Análise do regime pra você não pagar imposto a mais, dentro da lei.</p><span style="margin-top:auto;font-size:14px;color:var(--lav)">Analisar →</span></a>
+    <a href="#" class="glass sv js-wa" data-msg="Olá! Preciso de folha de pagamento."><span class="ic"><svg><use href="#users"/></svg></span><h3>Folha e pessoal</h3><p>Admissões, férias, rescisões e eSocial sem dor de cabeça.</p><span style="margin-top:auto;font-size:14px;color:var(--lav)">Saber mais →</span></a>
+    <a href="#" class="glass sv js-wa" data-msg="Olá! Preciso declarar Imposto de Renda."><span class="ic"><svg><use href="#doc"/></svg></span><h3>Imposto de Renda</h3><p>Declaração de pessoa física e jurídica, inclusive anos atrasados.</p><span style="margin-top:auto;font-size:14px;color:var(--lav)">Declarar →</span></a>
+  </div>
+</section>
+
+<section class="sec" id="mei" style="padding-top:20px">
   <div class="mei">
-    <div>
-      <h2>Será que é hora de sair do MEI?</h2>
-      <p class="sub">Marque o que vale pra você e veja na hora.</p>
-      <div class="meter"><div class="bar"><i id="mbar"></i></div><p id="mres"><b>Marque as opções ao lado</b></p></div>
-      <a href="#" class="btn btn-t" id="mwa"><svg><use href="#wa"/></svg>Conversar sobre o meu caso</a>
+    <div class="glass l">
+      <h2>Hora de sair do MEI?</h2>
+      <p>Marque o que vale pra você e veja na hora.</p>
+      <div class="score"><span id="sc">0</span><small>/5</small></div>
+      <div class="lv"><i></i><i></i><i></i><i></i><i></i></div>
+      <p id="mres">Marque as opções ao lado.</p>
+      <a href="#" class="btn btn-w" id="mwa"><svg><use href="#wa"/></svg>Conversar sobre o meu caso</a>
     </div>
-    <div class="qs" id="qs">
-      <div class="q" role="switch" aria-checked="false" tabindex="0">Meu faturamento está chegando perto do limite do MEI<span class="sw"></span></div>
-      <div class="q" role="switch" aria-checked="false" tabindex="0">Quero contratar mais de 1 funcionário<span class="sw"></span></div>
-      <div class="q" role="switch" aria-checked="false" tabindex="0">Quero ter um sócio<span class="sw"></span></div>
-      <div class="q" role="switch" aria-checked="false" tabindex="0">Comecei uma atividade que talvez não seja permitida no MEI<span class="sw"></span></div>
-      <div class="q" role="switch" aria-checked="false" tabindex="0">Quero abrir uma filial<span class="sw"></span></div>
+    <div class="glass r" id="tgs">
+      <div class="tg" role="switch" aria-checked="false" tabindex="0">Meu faturamento está chegando perto do limite do MEI<span class="sw"></span></div>
+      <div class="tg" role="switch" aria-checked="false" tabindex="0">Quero contratar mais de 1 funcionário<span class="sw"></span></div>
+      <div class="tg" role="switch" aria-checked="false" tabindex="0">Quero ter um sócio<span class="sw"></span></div>
+      <div class="tg" role="switch" aria-checked="false" tabindex="0">Minha atividade talvez não seja permitida no MEI<span class="sw"></span></div>
+      <div class="tg" role="switch" aria-checked="false" tabindex="0">Quero abrir uma filial<span class="sw"></span></div>
     </div>
   </div>
-</div></section>
+</section>
 
-<section class="sec" id="clientes" style="padding-top:20px"><div class="wrap">
-  <h2>Quem é cliente, recomenda.</h2><p class="sub">Aqui entram as avaliações reais do seu escritório no Google.</p>
-  <div class="chat">
-    <div class="bubble">Espaço para uma avaliação real do Google.<small>Seu cliente</small></div>
-    <div class="bubble">Espaço para outra avaliação, com o nome de quem atende.<small>Seu cliente</small></div>
-    <div class="bubble">Espaço para mais uma avaliação real.<small>Seu cliente</small></div>
+<section class="sec" id="clientes" style="padding-top:20px">
+  <div class="sh"><h2>Quem é cliente, recomenda.</h2><p>Aqui entram as avaliações reais do seu escritório no Google.</p></div>
+  <div class="quotes">
+    <div class="glass q"><div class="st5">★★★★★</div><p>Espaço para uma avaliação real do Google.</p><div class="who"><span class="av"></span><span><b>Nome do cliente</b>Avaliação no Google</span></div></div>
+    <div class="glass q"><div class="st5">★★★★★</div><p>Outra avaliação, de preferência citando quem atendeu.</p><div class="who"><span class="av"></span><span><b>Nome do cliente</b>Avaliação no Google</span></div></div>
+    <div class="glass q"><div class="st5">★★★★★</div><p>E mais uma, mostrando a agilidade do escritório.</p><div class="who"><span class="av"></span><span><b>Nome do cliente</b>Avaliação no Google</span></div></div>
   </div>
-</div></section>
+</section>
 
-<section class="sec" style="padding-top:20px"><div class="wrap">
-  <div class="end">
-    <div><h2>Bora deixar sua empresa em dia?</h2><p>Endereço do escritório · Bairro · Horário de atendimento</p></div>
-    <a href="#" class="btn btn-n js-wa" data-msg="Oi! Vim pelo site e quero falar com vocês."><svg><use href="#wa"/></svg>Chamar no WhatsApp</a>
+<section class="sec" style="padding-top:20px">
+  <div class="glass cta">
+    <div><h2>Bora deixar sua empresa em dia?</h2><p>Endereço do escritório · Bairro · Segunda a sexta, 8h às 18h</p></div>
+    <a href="#" class="btn btn-w js-wa" data-msg="Olá! Vim pelo site e quero falar com um contador."><svg><use href="#wa"/></svg>Chamar no WhatsApp</a>
   </div>
-</div></section>
+</section>
 </main>
 
-<footer><div class="wrap"><span>Conta Leve Contabilidade (exemplo) · CRC/SP nº 000000</span><span>Prévia por <a href="https://ye-studios.com.br">YE Studios</a></span></div></footer>
-<a href="#" class="wa js-wa" data-msg="Oi! Vim pelo site." aria-label="WhatsApp"><svg><use href="#wa"/></svg></a>
-
+<footer><div class="wrap"><span>Vértice Contábil (exemplo) · CRC/SP nº 000000</span><span>Exemplo de site criado pela <a href="https://ye-studios.com.br">YE Studios</a></span></div></footer>
 <div class="demo">Exemplo · YE Studios</div>
+<a href="#" class="wa js-wa" data-msg="Olá! Vim pelo site." aria-label="WhatsApp"><svg><use href="#wa"/></svg></a>
+
 <script>
 const waLink=m=>'https://wa.me/?text='+encodeURIComponent(m);
 document.querySelectorAll('.js-wa').forEach(a=>{a.href=waLink(a.dataset.msg);a.target='_blank';a.rel='noopener'});
-const qs=[...document.querySelectorAll('.q')],bar=document.getElementById('mbar'),res=document.getElementById('mres'),mwa=document.getElementById('mwa');
-function upd(){const on=qs.filter(q=>q.classList.contains('on'));const n=on.length;bar.style.width=(n/qs.length*100)+'%';
- res.innerHTML=n===0?'<b>Marque as opções ao lado</b>':n===1?'<b>Fique de olho.</b> Vale conversar antes que vire problema.':'<b>Hora de conversar!</b> Seu negócio pode já ter passado do MEI.';
- const lst=on.map(q=>'• '+q.firstChild.textContent.trim()).join('\n');mwa.href=waLink('Oi! Fiz o teste "sair do MEI" no site.'+(lst?'\n\n'+lst:'')+'\n\nPodem me ajudar?');mwa.target='_blank';}
-qs.forEach(q=>{const t=()=>{q.classList.toggle('on');q.setAttribute('aria-checked',q.classList.contains('on'));upd()};q.onclick=t;q.onkeydown=e=>{if(e.key===' '||e.key==='Enter'){e.preventDefault();t()}}});upd();
+const D={12:{k1:'R$ 412 mil',t1:'↗ 18%',k2:'R$ 25,6 mil',t2:'↘ 9%',k3:'48/48',k4:'72% usado',b:72,c:[40,55,48,70,62,85,58,74,66,90,78,82]},
+ 3:{k1:'R$ 118 mil',t1:'↗ 11%',k2:'R$ 7,1 mil',t2:'↘ 4%',k3:'12/12',k4:'72% usado',b:72,c:[66,90,78]},
+ 1:{k1:'R$ 41 mil',t1:'↗ 6%',k2:'R$ 2,4 mil',t2:'↘ 2%',k3:'4/4',k4:'72% usado',b:72,c:[30,45,38,52]}};
+const cols=document.getElementById('cols');
+function show(p){const d=D[p];['k1','t1','k2','t2','k3','k4'].forEach(k=>document.getElementById(k).textContent=d[k]);document.getElementById('bar').style.width=d.b+'%';
+ cols.innerHTML=d.c.map(h=>`<i style="height:${h}%"></i>`).join('');document.querySelectorAll('#seg button').forEach(b=>b.classList.toggle('on',+b.dataset.p===+p))}
+document.querySelectorAll('#seg button').forEach(b=>b.onclick=()=>show(b.dataset.p));show(12);
+const tg=[...document.querySelectorAll('.tg')],lv=[...document.querySelectorAll('.lv i')],mwa=document.getElementById('mwa');
+function upd(){const on=tg.filter(t=>t.classList.contains('on'));const n=on.length;document.getElementById('sc').textContent=n;lv.forEach((l,i)=>l.classList.toggle('on',i<n));
+ document.getElementById('mres').textContent=n===0?'Marque as opções ao lado.':n===1?'Fique de olho: vale conversar antes que vire problema.':'Hora de conversar! Seu negócio pode já ter passado do MEI.';
+ mwa.href=waLink('Olá! Fiz o teste "sair do MEI" no site.'+(n?'\n\n'+on.map(t=>'• '+t.firstChild.textContent.trim()).join('\n'):'')+'\n\nPodem me ajudar?');mwa.target='_blank'}
+tg.forEach(t=>{const f=()=>{t.classList.toggle('on');t.setAttribute('aria-checked',t.classList.contains('on'));upd()};t.onclick=f;t.onkeydown=e=>{if(e.key===' '||e.key==='Enter'){e.preventDefault();f()}}});upd();
 </script>
 </body>
 </html>
