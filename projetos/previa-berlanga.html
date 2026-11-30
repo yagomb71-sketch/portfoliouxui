@@ -175,6 +175,12 @@ footer a{text-decoration:underline}
 .rv{opacity:0;transform:translateY(18px);transition:opacity .7s,transform .7s cubic-bezier(.2,.7,.2,1)}
 .rv.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+.flag{display:inline-block;width:22px;height:15px;border-radius:3px;flex:none;box-shadow:0 0 0 1px rgba(0,0,0,.12);vertical-align:middle}
+.flag.es{background:linear-gradient(#AA151B 25%,#F1BF00 25% 75%,#AA151B 75%)}
+.flag.pt{background:linear-gradient(90deg,#046A38 40%,#DA291C 40%)}
+.flag.ie{background:linear-gradient(90deg,#169B62 33.3%,#fff 33.3% 66.6%,#FF883E 66.6%)}
+.flag.us{background:linear-gradient(#3C3B6E,#3C3B6E) 0 0/42% 54% no-repeat,repeating-linear-gradient(#B22234 0 7.69%,#fff 7.69% 15.38%)}
+.d .fl .flag{width:44px;height:30px;border-radius:5px}
 </style>
 </head>
 <body>
@@ -220,7 +226,7 @@ footer a{text-decoration:underline}
         <a href="#destinos" class="btn btn-ghost">Ver destinos</a>
       </div>
       <div class="flags" aria-label="Destinos atendidos">
-        <span>🇪🇸 Espanha</span><span>🇵🇹 Portugal</span><span>🇺🇸 Estados Unidos</span><span>🇮🇪 Irlanda</span>
+        <span><i class="flag es"></i> Espanha</span><span><i class="flag pt"></i> Portugal</span><span><i class="flag us"></i> Estados Unidos</span><span><i class="flag ie"></i> Irlanda</span>
       </div>
     </div>
 
@@ -233,10 +239,10 @@ footer a{text-decoration:underline}
       <fieldset class="qstep active" data-step="1">
         <legend>Pra onde você quer ir?</legend>
         <div class="opts" data-name="destino">
-          <button type="button" class="opt" data-v="Espanha"><span class="f">🇪🇸</span>Espanha</button>
-          <button type="button" class="opt" data-v="Portugal"><span class="f">🇵🇹</span>Portugal</button>
-          <button type="button" class="opt" data-v="Estados Unidos"><span class="f">🇺🇸</span>Estados Unidos</button>
-          <button type="button" class="opt" data-v="Irlanda"><span class="f">🇮🇪</span>Irlanda</button>
+          <button type="button" class="opt" data-v="Espanha"><span class="f"><i class="flag es"></i></span>Espanha</button>
+          <button type="button" class="opt" data-v="Portugal"><span class="f"><i class="flag pt"></i></span>Portugal</button>
+          <button type="button" class="opt" data-v="Estados Unidos"><span class="f"><i class="flag us"></i></span>Estados Unidos</button>
+          <button type="button" class="opt" data-v="Irlanda"><span class="f"><i class="flag ie"></i></span>Irlanda</button>
         </div>
       </fieldset>
       <fieldset class="qstep" data-step="2">
@@ -288,25 +294,25 @@ footer a{text-decoration:underline}
     </div>
     <div class="dest">
       <article class="d rv">
-        <span class="fl">🇪🇸</span><h3>Espanha</h3>
+        <span class="fl"><i class="flag es"></i></span><h3>Espanha</h3>
         <p>Pra quem quer estudar, trabalhar ou morar na Europa falando uma língua próxima do português.</p>
         <ul><li>Visto de estudante</li><li>Nômade digital</li><li>Residência não lucrativa</li></ul>
         <a href="#" class="more js-wa" data-msg="Olá! Tenho interesse em morar na Espanha. Pode me ajudar?">Quero ir pra Espanha →</a>
       </article>
       <article class="d rv">
-        <span class="fl">🇵🇹</span><h3>Portugal</h3>
+        <span class="fl"><i class="flag pt"></i></span><h3>Portugal</h3>
         <p>Mesma língua, porta de entrada pra Europa e vários caminhos de residência.</p>
         <ul><li>Visto de estudo</li><li>Visto D7 e nômade digital</li><li>Procura de trabalho</li></ul>
         <a href="#" class="more js-wa" data-msg="Olá! Tenho interesse em morar em Portugal. Pode me ajudar?">Quero ir pra Portugal →</a>
       </article>
       <article class="d rv">
-        <span class="fl">🇺🇸</span><h3>Estados Unidos</h3>
+        <span class="fl"><i class="flag us"></i></span><h3>Estados Unidos</h3>
         <p>Do visto de turismo ao de estudante, com preparação pra entrevista no consulado.</p>
         <ul><li>Visto de turismo (B1/B2)</li><li>Visto de estudante (F-1)</li><li>Preparação pra entrevista</li></ul>
         <a href="#" class="more js-wa" data-msg="Olá! Tenho interesse em ir para os Estados Unidos. Pode me ajudar?">Quero ir pros EUA →</a>
       </article>
       <article class="d rv">
-        <span class="fl">🇮🇪</span><h3>Irlanda</h3>
+        <span class="fl"><i class="flag ie"></i></span><h3>Irlanda</h3>
         <p>Intercâmbio em inglês com permissão pra trabalhar enquanto estuda.</p>
         <ul><li>Estudo + trabalho</li><li>Escolha da escola</li><li>Chegada e moradia</li></ul>
         <a href="#" class="more js-wa" data-msg="Olá! Tenho interesse em fazer intercâmbio na Irlanda. Pode me ajudar?">Quero ir pra Irlanda →</a>
