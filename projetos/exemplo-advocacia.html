@@ -3,266 +3,297 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Almeida &amp; Torres Advogados | Exemplo de site para escritório de advocacia</title>
+<title>Almeida & Torres Advocacia | Exemplo de site para escritório de advocacia</title>
 <meta name="robots" content="noindex">
 <meta name="description" content="Exemplo de site para escritório de advocacia feito pela YE Studios.">
-<meta name="theme-color" content="#0B0A09">
+<meta name="theme-color" content="#0C1422">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=Jost:wght@300;400;500&family=Pinyon+Script&display=swap" rel="stylesheet">
-<!-- Exemplo feito pela YE Studios (ye-studios.com.br) -->
+<link rel="preconnect" href="https://images.unsplash.com">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,400&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
+<!-- Exemplo feito pela YE Studios (ye-studios.com.br). Fotos: Unsplash (licença gratuita). -->
 <style>
-:root{--bg:#0B0A09;--bg2:#12100D;--card:#16130F;--gold:#C9A15B;--gold-l:#E2C389;--txt:#EDE6DA;--muted:#9C9284;--line:rgba(201,161,91,.18);--line2:rgba(255,255,255,.07);
---serif:'Playfair Display',Georgia,serif;--sans:'Jost',system-ui,sans-serif}
+:root{--navy:#0C1422;--navy2:#111C2E;--ink:#0A0F19;--gold:#C8A46B;--gold2:#E3C994;--cream:#EFE9DF;--txt:#F3EEE6;--muted:#A8AFBD;--dark:#18202D;
+--serif:'Newsreader',Georgia,serif;--sans:'Manrope',system-ui,sans-serif;--ease:cubic-bezier(.2,.7,.2,1)}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--txt);font-family:var(--sans);font-weight:300;font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased}
+body{background:var(--navy);color:var(--txt);font-family:var(--sans);font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body.lock{overflow:hidden}
 a{color:inherit;text-decoration:none}
-.wrap{width:min(100% - 48px,1180px);margin-inline:auto}
-.lbl{display:flex;align-items:center;gap:14px;font-size:11px;font-weight:500;letter-spacing:.28em;text-transform:uppercase;color:var(--gold)}
-.lbl::after{content:'';width:40px;height:1px;background:var(--gold);opacity:.6}
-h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.1}
-em{font-style:italic;color:var(--gold-l)}
-.btn{display:inline-flex;align-items:center;gap:12px;font:500 12px var(--sans);letter-spacing:.2em;text-transform:uppercase;padding:16px 26px;border:0;cursor:pointer;transition:.25s}
-.btn svg{width:16px;height:16px}
-.btn-g{background:linear-gradient(135deg,#D9B470,#B88B42);color:#14100A}
-.btn-g:hover{filter:brightness(1.1)}
-.btn-t{color:var(--txt);padding-inline:0}
-.btn-t:hover{color:var(--gold)}
-.btn-o{border:1px solid var(--line);color:var(--gold-l)}
-.btn-o:hover{background:rgba(201,161,91,.08)}
+img{display:block;max-width:100%}
+.wrap{width:min(100% - 48px,1220px);margin-inline:auto}
+.kick{font-size:11px;letter-spacing:.32em;text-transform:uppercase;color:var(--gold)}
+.serif{font-family:var(--serif);font-weight:400;letter-spacing:-.015em;line-height:1.04}
+.btn{display:inline-flex;align-items:center;gap:12px;font:500 14px var(--sans);padding:14px 22px;border-radius:999px;cursor:pointer;border:0;transition:.35s var(--ease)}
+.btn svg{width:16px;height:16px;transition:transform .35s var(--ease)}
+.btn:hover svg{transform:translateX(4px)}
+.btn-g{background:linear-gradient(135deg,var(--gold2),var(--gold) 60%,#A9844A);color:#151008;box-shadow:0 10px 30px -12px rgba(200,164,107,.8)}
+.btn-g:hover{box-shadow:0 16px 40px -10px rgba(200,164,107,.9);transform:translateY(-2px)}
+.btn-l{color:var(--txt);padding-left:0}
+.btn-l .pl{width:30px;height:30px;border:1px solid rgba(255,255,255,.35);border-radius:50%;display:grid;place-items:center}
+.btn-l .pl svg{width:11px;height:11px}
+/* marmore */
+.marble{background-color:#EEE8DE;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='900'%3E%3Cfilter id='m'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.0035 .009' numOctaves='6' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 .52 0 0 0 0 .48 0 0 0 0 .43 18 0 0 0 -8.6'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23m)' opacity='.55'/%3E%3C/svg%3E"),radial-gradient(1200px 500px at 20% 0%,#F7F3EC,transparent 70%);background-size:900px,auto}
+.marble-d{background-color:#0E1522;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='700' height='700'%3E%3Cfilter id='m'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.004 .011' numOctaves='6' seed='21'/%3E%3CfeColorMatrix values='0 0 0 0 .85 0 0 0 0 .82 0 0 0 0 .78 22 0 0 0 -10.6'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23m)' opacity='.35'/%3E%3C/svg%3E");background-size:700px}
+
+/* loader */
+#loader{position:fixed;inset:0;z-index:200;background:var(--ink);display:grid;place-items:center;transition:opacity .8s var(--ease),visibility .8s}
+#loader.out{opacity:0;visibility:hidden}
+.ld{display:flex;flex-direction:column;align-items:center;gap:22px}
+.ld svg{width:130px;height:auto;overflow:visible}
+.ld text{font:400 74px var(--serif);fill:transparent;stroke:var(--gold);stroke-width:.8;stroke-dasharray:420;stroke-dashoffset:420;animation:draw 1.6s var(--ease) forwards,fill .6s 1.2s forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes fill{to{fill:var(--gold)}}
+.ld .bar{width:170px;height:1px;background:rgba(200,164,107,.2);overflow:hidden}
+.ld .bar i{display:block;height:100%;width:0;background:var(--gold);animation:load 1.9s var(--ease) forwards}
+@keyframes load{to{width:100%}}
+.ld small{font-size:10px;letter-spacing:.4em;color:var(--muted);text-transform:uppercase;opacity:0;animation:up .8s .5s var(--ease) forwards}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(34px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.rv.in{opacity:1;transform:none}
+.d1{transition-delay:.1s}.d2{transition-delay:.2s}.d3{transition-delay:.3s}.d4{transition-delay:.4s}
+@keyframes up{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.go .h-in{animation:up 1.1s var(--ease) both}
 
 /* nav */
-nav.top{position:absolute;inset:0 0 auto;z-index:20}
-nav.top .wrap{display:flex;align-items:center;justify-content:space-between;height:84px}
-.mono{font-family:var(--serif);font-size:26px;color:var(--gold);letter-spacing:.02em}
-nav.top ul{list-style:none;display:flex;gap:34px;font-size:11px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:rgba(237,230,218,.75)}
-nav.top li a:hover,nav.top li a.on{color:var(--gold)}
-nav.top .btn{padding:11px 18px;font-size:11px}
-@media(max-width:900px){nav.top ul{display:none}}
+nav{position:fixed;inset:0 0 auto;z-index:50;transition:.4s var(--ease)}
+nav.sc{background:rgba(10,15,25,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 1px 0 rgba(200,164,107,.18)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:86px;transition:height .4s}
+nav.sc .wrap{height:70px}
+.brand{display:flex;align-items:center;gap:12px}
+.brand b{font:400 38px/1 var(--serif);color:var(--gold)}
+.brand span{font:500 15px/1.1 var(--serif);letter-spacing:.08em;text-transform:uppercase}
+.brand span small{display:block;font:400 9px var(--sans);letter-spacing:.3em;color:var(--muted);margin-top:4px}
+nav ul{list-style:none;display:flex;gap:30px;font-size:13.5px}
+nav ul a{position:relative;color:#D9D5CE}
+nav ul a::after{content:'';position:absolute;left:0;bottom:-6px;width:0;height:1px;background:var(--gold);transition:width .35s var(--ease)}
+nav ul a:hover::after{width:100%}
+@media(max-width:960px){nav ul{display:none}}
 
 /* hero */
-.hero{position:relative;min-height:100vh;max-height:860px;display:flex;align-items:center;overflow:hidden;border-bottom:1px solid var(--line2)}
-.hero::before{content:'';position:absolute;right:-6%;top:50%;transform:translateY(-50%);width:820px;height:820px;background:radial-gradient(circle at 50% 45%,rgba(201,161,91,.32),rgba(201,161,91,.08) 38%,transparent 62%);pointer-events:none}
-.hero .ring{position:absolute;right:10%;top:50%;transform:translateY(-52%);width:470px;height:470px;border-radius:50%;border:1px solid rgba(201,161,91,.35)}
-.portrait{position:absolute;right:9%;bottom:0;width:440px;height:88%;display:flex;align-items:flex-end;justify-content:center}
-.portrait .sil{width:100%;height:100%;background:radial-gradient(ellipse 30% 22% at 50% 26%,#2a2219 0 98%,transparent 100%),radial-gradient(ellipse 50% 40% at 50% 100%,#1d1811 0 98%,transparent 100%);opacity:.95}
-.portrait span{position:absolute;bottom:26px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.hero{position:relative;min-height:100vh;display:flex;align-items:center;overflow:hidden;padding:120px 0 150px}
+.hero .bg{position:absolute;inset:-6% 0 0 0;z-index:0}
+.hero .bg img{width:100%;height:100%;object-fit:cover;object-position:70% center;transform:scale(1.12);transition:transform 2.6s var(--ease)}
+.go .hero .bg img{transform:scale(1.02)}
+.hero::before{content:'';position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,var(--navy) 0%,rgba(12,20,34,.92) 34%,rgba(12,20,34,.35) 68%,rgba(12,20,34,.55) 100%),linear-gradient(0deg,var(--navy),transparent 35%)}
 .hero .wrap{position:relative;z-index:2}
-.hero .txt{max-width:600px;border-left:1px solid var(--line);padding-left:34px}
-.hero h1{font-size:clamp(52px,7vw,96px);margin:22px 0 14px;letter-spacing:-.01em}
-.tag{font-size:13px;letter-spacing:.32em;text-transform:uppercase;color:var(--txt)}
-.hero p{color:var(--muted);max-width:440px;margin:22px 0 34px;font-size:17px}
-.hero .ctas{display:flex;gap:28px;align-items:center;flex-wrap:wrap}
-@media(max-width:1000px){.portrait,.hero .ring{display:none}.hero::before{right:-40%}}
+.hero h1{font-size:clamp(54px,7.4vw,104px);margin:22px 0 26px;max-width:640px}
+.hero h1 em{color:var(--gold2);font-style:italic}
+.hero p{max-width:400px;color:#CFD3DA;font-size:17px}
+.hero .ctas{display:flex;gap:26px;align-items:center;margin-top:34px;flex-wrap:wrap}
+.hero .side{position:absolute;right:0;bottom:40px;z-index:2;font-size:10.5px;letter-spacing:.32em;line-height:2;text-transform:uppercase;color:#D9D5CE;text-align:left}
+.hero .side::after{content:'';display:block;width:36px;height:1px;background:var(--gold);margin-top:12px}
+.hero .vert{position:absolute;right:30%;top:26%;z-index:2;font:italic 400 15px/1.9 var(--serif);letter-spacing:.24em;text-transform:uppercase;color:rgba(227,201,148,.75);transform:rotate(-8deg)}
+@media(max-width:900px){.hero .side,.hero .vert{display:none}.hero::before{background:linear-gradient(0deg,var(--navy) 20%,rgba(12,20,34,.7))}}
 
-/* about */
-.row{border-bottom:1px solid var(--line2);padding:84px 0}
-.about{display:grid;grid-template-columns:1fr 1fr;gap:70px}
-.about .l{display:grid;grid-template-columns:120px 1fr;gap:20px}
-.about h2{font-size:clamp(32px,3.4vw,44px)}
-.about p{color:var(--muted);margin-top:22px}
-.sign{font-family:'Pinyon Script',cursive;font-size:38px;color:var(--gold);margin-top:22px;line-height:1}
-.pillars{display:flex;flex-direction:column}
-.pillars div{display:grid;grid-template-columns:40px 1fr;gap:18px;padding:20px 0;border-bottom:1px solid var(--line2)}
-.pillars div:first-child{padding-top:0}
-.pillars svg{width:26px;height:26px;color:var(--gold)}
-.pillars b{display:block;font-family:var(--serif);font-weight:400;font-size:19px;color:var(--gold-l)}
-.pillars span{font-size:15px;color:var(--muted)}
-@media(max-width:900px){.about{grid-template-columns:1fr}.about .l{grid-template-columns:1fr}}
+/* stats */
+.stats{position:relative;z-index:5;margin-top:-62px}
+.stats .box{display:grid;grid-template-columns:repeat(4,1fr);border-radius:16px;background:linear-gradient(180deg,rgba(40,52,72,.72),rgba(18,27,42,.82));backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.12);box-shadow:0 30px 60px -30px rgba(0,0,0,.7)}
+.st{display:flex;gap:16px;align-items:center;padding:26px 28px;border-right:1px solid rgba(255,255,255,.1)}
+.st:last-child{border-right:0}
+.st svg{width:30px;height:30px;color:var(--gold);flex:none}
+.st b{display:block;font:400 30px/1 var(--serif)}
+.st small{color:var(--muted);font-size:12.5px}
+@media(max-width:900px){.stats .box{grid-template-columns:1fr 1fr}.st:nth-child(2){border-right:0}.st:nth-child(-n+2){border-bottom:1px solid rgba(255,255,255,.1)}}
 
-/* áreas */
-.areas{display:grid;grid-template-columns:120px repeat(4,1fr);gap:0}
-.areas .lbl{align-self:start}
-.ar{padding:0 28px;border-left:1px solid var(--line2);display:flex;flex-direction:column;gap:12px}
-.ar svg{width:34px;height:34px;color:var(--gold)}
-.ar h3{font-family:var(--sans);font-weight:500;font-size:17px;margin-top:10px}
-.ar p{color:var(--muted);font-size:14px}
-.ar a{margin-top:auto;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
-@media(max-width:1000px){.areas{grid-template-columns:1fr 1fr;gap:34px 0}.areas .lbl{grid-column:1/-1}}
-@media(max-width:560px){.areas{grid-template-columns:1fr}}
+/* areas */
+.areas{color:#1A1F2A;padding:150px 0 0;margin-top:-90px}
+.ah{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap;margin-bottom:42px}
+.ah h2{font-size:clamp(38px,4.6vw,58px);color:#141A26}
+.ah h2 span{display:block}
+.ah .r{max-width:360px;font-size:15px;color:#4B4F58}
+.ah .r a{display:inline-flex;gap:8px;align-items:center;margin-top:14px;font-weight:600;color:#141A26}
+.ah .r a svg{width:15px;height:15px;transition:.3s}
+.ah .r a:hover svg{transform:translateX(4px)}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.card{position:relative;overflow:hidden;border-radius:12px;min-height:330px;padding:26px;display:flex;flex-direction:column;color:var(--txt);background:var(--navy2);isolation:isolate}
+.card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform 1.2s var(--ease),filter .6s;filter:saturate(.7) brightness(.75)}
+.card::before{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(160deg,rgba(10,16,28,.92) 25%,rgba(10,16,28,.35) 75%,rgba(10,16,28,.6))}
+.card:hover img{transform:scale(1.08);filter:saturate(.9) brightness(.85)}
+.card .ic{width:34px;height:34px;color:var(--gold)}
+.card h3{font:400 27px/1.1 var(--serif);margin:22px 0 8px}
+.card p{font-size:13.5px;color:#C9CDD4;max-width:200px}
+.card .ar{margin-top:auto;width:36px;height:36px;border:1px solid rgba(255,255,255,.5);border-radius:50%;display:grid;place-items:center;transition:.35s var(--ease)}
+.card .ar svg{width:14px;height:14px}
+.card:hover .ar{background:var(--gold);border-color:var(--gold);color:#151008;transform:translateX(6px)}
+@media(max-width:1000px){.cards{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.cards{grid-template-columns:1fr}}
 
-/* números */
-.nums{background:var(--bg2)}
-.nums .g{display:grid;grid-template-columns:120px repeat(4,1fr);align-items:center}
-.nums .n{text-align:center;border-left:1px solid var(--line2);padding:8px 0}
-.nums b{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(44px,5vw,64px);color:var(--gold-l);line-height:1}
-.nums span{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
-@media(max-width:900px){.nums .g{grid-template-columns:1fr 1fr;gap:30px 0}.nums .lbl{grid-column:1/-1}}
+/* why */
+.why{margin-top:14px;display:grid;grid-template-columns:1fr 1.05fr .8fr;min-height:420px}
+.why .ph{position:relative;overflow:hidden}
+.why .ph img{width:100%;height:100%;object-fit:cover;filter:brightness(.7) saturate(.8)}
+.why .ph::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(12,20,34,.25),rgba(12,20,34,.75))}
+.why .ph .lb{position:absolute;left:34px;top:38px;z-index:1;font-size:10.5px;letter-spacing:.32em;line-height:2.2;text-transform:uppercase}
+.why .ph .lb::after{content:'';display:block;width:36px;height:1px;background:var(--gold);margin-top:12px}
+.why .tx{background:var(--navy);padding:58px 52px;display:flex;flex-direction:column;justify-content:center}
+.why .tx h2{font-size:clamp(32px,3.2vw,42px);margin:16px 0 18px}
+.why .tx p{color:#BFC4CC;font-size:15px;margin-bottom:28px;max-width:380px}
+.why .q{padding:52px 40px;display:flex;flex-direction:column;justify-content:center;border-left:1px solid rgba(200,164,107,.25)}
+.why .q blockquote{font:italic 400 26px/1.35 var(--serif);color:#F1E8D8}
+.why .q cite{display:flex;gap:12px;align-items:center;margin-top:22px;font:normal 10.5px var(--sans);letter-spacing:.28em;text-transform:uppercase;color:var(--gold)}
+.why .q cite::before{content:'';width:28px;height:1px;background:var(--gold)}
+.why .q .dots{display:flex;gap:7px;margin-top:28px}
+.why .q .dots i{width:7px;height:7px;border-radius:50%;background:rgba(255,255,255,.25);cursor:pointer;transition:.3s}
+.why .q .dots i.on{background:var(--gold);width:22px;border-radius:4px}
+#qt{transition:opacity .5s}
+@media(max-width:1000px){.why{grid-template-columns:1fr}.why .ph{min-height:280px}}
 
-/* casos */
-.head{display:flex;justify-content:space-between;align-items:center;margin-bottom:30px}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.case{position:relative;aspect-ratio:4/3;overflow:hidden;border:1px solid var(--line2);display:flex;flex-direction:column;justify-content:flex-end;padding:22px;transition:.3s}
-.case:hover{border-color:var(--line)}
-.case .bg{position:absolute;inset:0;z-index:-1}
-.case:nth-child(1) .bg{background:radial-gradient(circle at 70% 30%,rgba(201,161,91,.35),transparent 55%),linear-gradient(160deg,#1c1813,#0b0a09)}
-.case:nth-child(2) .bg{background:repeating-radial-gradient(circle at 40% 40%,rgba(226,195,137,.18) 0 2px,transparent 3px 14px),linear-gradient(160deg,#18130d,#0b0a09)}
-.case:nth-child(3) .bg{background:conic-gradient(from 210deg at 60% 40%,rgba(201,161,91,.3),transparent 25%),linear-gradient(160deg,#151310,#0b0a09)}
-.case small{font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
-.case h3{font-family:var(--sans);font-weight:500;font-size:17px;margin:6px 0 2px}
-.case p{font-size:13px;color:var(--muted)}
-.case .ar2{position:absolute;right:22px;bottom:22px;color:var(--gold);font-size:18px}
-@media(max-width:900px){.cards{grid-template-columns:1fr}}
+/* cta */
+.cta{color:#141A26;padding:56px 0}
+.cta .wrap{display:grid;grid-template-columns:1.1fr 1.3fr 1fr;gap:40px;align-items:center}
+.cta h2{font-size:clamp(32px,3.4vw,44px)}
+.cta .mid{display:flex;gap:26px;align-items:center;border-left:1px solid rgba(20,26,38,.18);border-right:1px solid rgba(20,26,38,.18);padding:6px 34px;font-size:15px;color:#3F444E}
+.cta ul{list-style:none;display:grid;gap:12px;font-size:14px}
+.cta li{display:flex;gap:12px;align-items:flex-start}
+.cta li svg{width:17px;height:17px;flex:none;margin-top:3px}
+.cta li small{display:block;color:#6A6E77;font-size:12px}
+@media(max-width:1000px){.cta .wrap{grid-template-columns:1fr}.cta .mid{border:0;padding:0;flex-wrap:wrap}}
 
-/* depoimentos */
-.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.q{background:var(--card);border:1px solid var(--line2);padding:30px 28px}
-.q::before{content:'“';display:block;font-family:var(--serif);font-size:56px;line-height:.6;color:var(--gold);margin-bottom:14px}
-.q p{font-family:var(--serif);font-style:italic;font-size:18px;line-height:1.45;color:#D9D0C2}
-.q .who{display:flex;align-items:center;gap:12px;margin-top:24px}
-.q .av{width:38px;height:38px;border-radius:50%;border:1px dashed var(--line)}
-.q b{display:block;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);font-weight:500}
-.q span{font-size:13px;color:var(--muted)}
-@media(max-width:900px){.quotes{grid-template-columns:1fr}}
+footer{color:#141A26;padding:0 0 40px}
+footer .wrap{border-top:1px solid rgba(20,26,38,.15);padding-top:30px;display:flex;justify-content:space-between;align-items:center;gap:22px;flex-wrap:wrap;font-size:13px}
+footer nav,footer .soc{position:static;display:flex;gap:24px}
+footer .soc svg{width:17px;height:17px}
+footer .oab{width:100%;font-size:11.5px;color:#6A6E77;line-height:1.6}
+footer .brand span small{color:#6A6E77}
 
-/* contato */
-.contact{position:relative;overflow:hidden;background:linear-gradient(90deg,#17120c,#0e0c09 45%)}
-.contact::before{content:'';position:absolute;left:-120px;top:50%;transform:translateY(-50%);width:420px;height:420px;background:radial-gradient(circle,rgba(226,170,90,.4),transparent 60%)}
-.contact .g{position:relative;display:grid;grid-template-columns:1fr 1.1fr;gap:60px;align-items:center}
-.contact h2{font-size:clamp(36px,4vw,52px);margin:16px 0}
-.contact p{color:var(--muted)}
-form.f{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-form.f input,form.f select,form.f textarea{background:rgba(255,255,255,.02);border:1px solid var(--line2);color:var(--txt);font:300 15px var(--sans);padding:14px 16px;outline:none}
-form.f input:focus,form.f select:focus,form.f textarea:focus{border-color:var(--gold)}
-form.f select{color:var(--muted)}
-form.f textarea{grid-column:1/-1;min-height:110px;resize:vertical}
-form.f .btn{justify-self:start}
-@media(max-width:900px){.contact .g{grid-template-columns:1fr}}
-
-footer{padding:50px 0 40px;border-top:1px solid var(--line2)}
-footer .g{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:30px;font-size:14px;color:var(--muted)}
-footer .mono{font-size:40px}
-footer h4{font:500 11px var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-bottom:12px}
-footer ul{list-style:none;display:grid;gap:6px}
-footer .legal{margin-top:34px;font-size:12px;color:#6d655a}
-@media(max-width:800px){footer .g{grid-template-columns:1fr 1fr}}
-.demo{position:fixed;left:16px;bottom:16px;z-index:70;background:rgba(201,161,91,.95);color:#14100A;font:500 11px var(--sans);letter-spacing:.14em;text-transform:uppercase;padding:8px 12px}
-.wa{position:fixed;right:20px;bottom:20px;z-index:60;width:56px;height:56px;border-radius:50%;background:#25D366;color:#fff;display:grid;place-items:center;box-shadow:0 10px 30px -8px rgba(0,0,0,.6)}
+.demo{position:fixed;left:16px;bottom:16px;z-index:70;font:600 10.5px var(--sans);letter-spacing:.2em;text-transform:uppercase;padding:9px 13px;border-radius:999px;background:var(--gold);color:#151008}
+.wa{position:fixed;right:22px;bottom:22px;z-index:60;width:58px;height:58px;border-radius:50%;background:#25D366;color:#fff;display:grid;place-items:center;box-shadow:0 12px 30px -8px rgba(0,0,0,.55);transition:transform .3s}
+.wa::before{content:'';position:absolute;inset:0;border-radius:50%;border:2px solid #25D366;animation:ping 2.4s infinite}
+@keyframes ping{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.6);opacity:0}}
+.wa:hover{transform:scale(1.08)}
 .wa svg{width:28px;height:28px}
+@media(prefers-reduced-motion:reduce){*,*::before{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
 </style>
 </head>
-<body>
+<body class="lock">
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="arr" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M4 12h16M14 6l6 6-6 6"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" d="M7 4l13 8-13 8z"/></symbol>
 <symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.8-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 2s.8 2.3 1 2.5c.1.2 1.6 2.5 4 3.5 1.5.6 2 .7 2.8.6.4-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.2-.3z"/></symbol>
-<symbol id="arr" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.4" d="M7 17L17 7M9 7h8v8"/></symbol>
-<symbol id="scale" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="1.2"><path d="M16 5v22M9 27h14M6 10h20M6 10l-4 8h8zM26 10l-4 8h8z"/><circle cx="16" cy="5" r="1.5"/></g></symbol>
-<symbol id="fam" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="1.2"><circle cx="11" cy="10" r="3.5"/><circle cx="22" cy="12" r="2.8"/><path d="M4 26c.8-5 3.6-8 7-8s6.2 3 7 8M17 26c.6-3.6 2.4-6 5-6s4.4 2.4 5 6"/></g></symbol>
-<symbol id="work" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="1.2"><rect x="4" y="10" width="24" height="16" rx="1"/><path d="M12 10V7h8v3M4 17h24"/></g></symbol>
-<symbol id="shield" viewBox="0 0 32 32"><path fill="none" stroke="currentColor" stroke-width="1.2" d="M16 4l10 4v7c0 6-4.2 10.5-10 13-5.8-2.5-10-7-10-13V8z"/><path fill="none" stroke="currentColor" stroke-width="1.2" d="M11.5 16l3 3 6-6"/></symbol>
-<symbol id="house" viewBox="0 0 32 32"><path fill="none" stroke="currentColor" stroke-width="1.2" d="M4 15L16 5l12 10M7 13v14h18V13M13 27v-7h6v7"/></symbol>
-<symbol id="ear" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="1.2"><path d="M16 4l2.5 7.5H26l-6 4.5 2.3 7.5L16 19l-6.3 4.5L12 16 6 11.5h7.5z"/></g></symbol>
-<symbol id="clock" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="1.2"><circle cx="16" cy="16" r="11"/><path d="M16 9v7l5 3"/></g></symbol>
-<symbol id="chat" viewBox="0 0 32 32"><path fill="none" stroke="currentColor" stroke-width="1.2" d="M5 7h22v14H14l-6 5v-5H5z"/></symbol>
+<symbol id="users" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><circle cx="9" cy="8" r="3.3"/><path d="M2.5 20c.6-3.4 3.2-5.5 6.5-5.5s5.9 2.1 6.5 5.5M16 4.8a3.3 3.3 0 0 1 0 6.4M18.5 14.8c1.7.8 2.8 2.6 3 5.2"/></g></symbol>
+<symbol id="shield" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z"/><path d="M8.5 12l2.4 2.4 4.6-4.8"/></g></symbol>
+<symbol id="laurel" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><circle cx="12" cy="11" r="4"/><path d="M6 5c-2 3-2 8 1 11M18 5c2 3 2 8-1 11M8 20l4-3 4 3"/></g></symbol>
+<symbol id="globe" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.8 5.6 3.8 9s-1.2 6.4-3.8 9c-2.6-2.6-3.8-5.6-3.8-9S9.4 5.6 12 3z"/></g></symbol>
+<symbol id="family" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><circle cx="7" cy="6" r="2.4"/><circle cx="17" cy="6" r="2.4"/><circle cx="12" cy="12" r="1.8"/><path d="M3 20v-4.5C3 12.5 5 11 7 11s3 .7 3.6 1.7M21 20v-4.5c0-3-2-4.5-4-4.5s-3 .7-3.6 1.7M9.2 20v-2c0-1.8 1.2-3 2.8-3s2.8 1.2 2.8 3v2"/></g></symbol>
+<symbol id="brief" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="1.5"/><path d="M9 7V4.5h6V7M3 12.5h18M11 12v2h2v-2"/></g></symbol>
+<symbol id="cane" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M5 4h11l3 3v13H5z"/><path d="M9 10h7M9 13.5h7M9 17h4"/></g></symbol>
+<symbol id="home" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"><path d="M3.5 11L12 4l8.5 7M6 9.5V20h12V9.5"/><path d="M10 20v-5h4v5"/></g></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.4"/></g></symbol>
+<symbol id="tel" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" d="M5 3.5h3.5l1.8 4.5-2.3 1.4a11 11 0 0 0 6.6 6.6l1.4-2.3 4.5 1.8V19a2 2 0 0 1-2 2A16.5 16.5 0 0 1 3 5.5a2 2 0 0 1 2-2z"/></symbol>
+<symbol id="mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="5" width="18" height="14" rx="1.5"/><path d="M3.5 6l8.5 7 8.5-7"/></g></symbol>
+<symbol id="ig" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></g></symbol>
+<symbol id="in" viewBox="0 0 24 24"><path fill="currentColor" d="M4.5 3.5a2 2 0 1 1 0 4 2 2 0 0 1 0-4zM3 9h3v12H3zM9 9h2.9v1.7c.5-.9 1.7-2 3.6-2 3.6 0 4.5 2.3 4.5 5.4V21h-3v-6.2c0-1.5-.1-3.3-2.1-3.3S12 13 12 14.7V21H9z"/></symbol>
 </svg>
 
-<nav class="top"><div class="wrap">
-  <a href="#" class="mono">A&amp;T</a>
-  <ul><li><a href="#" class="on">Início</a></li><li><a href="#sobre">O escritório</a></li><li><a href="#areas">Áreas</a></li><li><a href="#casos">Atuação</a></li><li><a href="#contato">Contato</a></li></ul>
-  <a href="#" class="btn btn-o js-wa" data-msg="Olá! Gostaria de falar com o escritório.">Fale conosco <svg><use href="#arr"/></svg></a>
+<div id="loader" aria-hidden="true"><div class="ld">
+  <svg viewBox="0 0 160 90"><text x="80" y="68" text-anchor="middle">A&amp;T</text></svg>
+  <div class="bar"><i></i></div>
+  <small>Almeida &amp; Torres</small>
+</div></div>
+
+<nav id="nav"><div class="wrap">
+  <a href="#" class="brand"><b>A</b><span>Almeida &amp; Torres<small>Advocacia</small></span></a>
+  <ul><li><a href="#">Início</a></li><li><a href="#areas">Áreas de atuação</a></li><li><a href="#escritorio">O escritório</a></li><li><a href="#contato">Contato</a></li></ul>
+  <a href="#" class="btn btn-g js-wa" data-msg="Olá! Gostaria de agendar uma consulta.">Agendar consulta<svg><use href="#arr"/></svg></a>
 </div></nav>
 
 <header class="hero">
-  <div class="ring" aria-hidden="true"></div>
-  <div class="portrait" aria-hidden="true"><div class="sil"></div><span>Foto do advogado</span></div>
+  <div class="bg" id="hbg"><img src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=2000&q=75" alt="Estátua da Justiça" onerror="this.remove()"></div>
   <div class="wrap">
-    <div class="txt">
-      <span class="lbl">Advocacia em São Paulo</span>
-      <h1>Almeida <em>&amp; Torres</em></h1>
-      <div class="tag">Família · Trabalho · Previdência · Consumidor</div>
-      <p>Atendimento próximo, estratégia clara e acompanhamento em cada etapa do seu caso, do primeiro contato à decisão final.</p>
-      <div class="ctas">
-        <a href="#" class="btn btn-g js-wa" data-msg="Olá! Gostaria de agendar uma consulta.">Agendar consulta <svg><use href="#arr"/></svg></a>
-        <a href="#areas" class="btn btn-t">Áreas de atuação ↓</a>
+    <div class="kick h-in" style="animation-delay:.1s">Estratégia &nbsp;/&nbsp; Ética &nbsp;/&nbsp; Proximidade</div>
+    <h1 class="serif h-in" style="animation-delay:.25s">Orientação jurídica para o seu <em>próximo passo.</em></h1>
+    <p class="h-in" style="animation-delay:.45s">Atendimento próximo para pessoas, famílias e empresas, hoje e no que vier depois.</p>
+    <div class="ctas h-in" style="animation-delay:.6s">
+      <a href="#" class="btn btn-g js-wa" data-msg="Olá! Gostaria de agendar uma consulta.">Agendar consulta<svg><use href="#arr"/></svg></a>
+      <a href="#escritorio" class="btn btn-l"><span class="pl"><svg><use href="#play"/></svg></span>Como atuamos</a>
+    </div>
+  </div>
+  <div class="vert h-in" style="animation-delay:.9s">Pessoas<br>&nbsp;&nbsp;Perspectiva<br>&nbsp;&nbsp;&nbsp;&nbsp;Caminhos</div>
+  <div class="wrap" style="position:absolute;inset:auto 0 110px;left:0;right:0;z-index:2;pointer-events:none"><div class="side h-in" style="animation-delay:1s;right:0;bottom:0">Mais do que<br>orientação jurídica.<br>Um parceiro<br>para o futuro.</div></div>
+</header>
+
+<div class="wrap stats">
+  <div class="box rv">
+    <div class="st"><svg><use href="#users"/></svg><div><b><span class="cnt" data-to="800">0</span>+</b><small>Clientes atendidos</small></div></div>
+    <div class="st"><svg><use href="#shield"/></svg><div><b>24h</b><small>Para o primeiro retorno</small></div></div>
+    <div class="st"><svg><use href="#laurel"/></svg><div><b><span class="cnt" data-to="15">0</span>+</b><small>Anos de experiência</small></div></div>
+    <div class="st"><svg><use href="#globe"/></svg><div><b>Todo o Brasil</b><small>Atendimento online</small></div></div>
+  </div>
+</div>
+
+<section class="areas marble" id="areas">
+  <div class="wrap">
+    <div class="ah">
+      <div class="rv"><div class="kick" style="color:#9A7A45;margin-bottom:14px">Áreas de atuação</div><h2 class="serif"><span>Atuação focada.</span><span>Soluções reais.</span></h2></div>
+      <div class="r rv d2">Da família ao trabalho, da aposentadoria aos direitos do consumidor: orientação prática, com atenção a cada detalhe do seu caso.<br><a href="#" class="js-wa" data-msg="Olá! Queria saber em quais áreas vocês atuam.">Ver todas as áreas<svg><use href="#arr"/></svg></a></div>
+    </div>
+    <div class="cards">
+      <a href="#" class="card rv d1 js-wa" data-msg="Olá! Preciso de orientação em Direito de Família."><img loading="lazy" src="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=800&q=70" alt="" onerror="this.remove()"><svg class="ic"><use href="#family"/></svg><h3>Família</h3><p>Divórcio, guarda, pensão e inventário com cuidado.</p><span class="ar"><svg><use href="#arr"/></svg></span></a>
+      <a href="#" class="card rv d2 js-wa" data-msg="Olá! Preciso de orientação em Direito Trabalhista."><img loading="lazy" src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=70" alt="" onerror="this.remove()"><svg class="ic"><use href="#brief"/></svg><h3>Trabalhista</h3><p>Rescisões, horas extras e direitos do trabalhador.</p><span class="ar"><svg><use href="#arr"/></svg></span></a>
+      <a href="#" class="card rv d3 js-wa" data-msg="Olá! Preciso de orientação em Direito Previdenciário."><img loading="lazy" src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=800&q=70" alt="" onerror="this.remove()"><svg class="ic"><use href="#cane"/></svg><h3>Previdenciário</h3><p>Aposentadorias, benefícios e revisões no INSS.</p><span class="ar"><svg><use href="#arr"/></svg></span></a>
+      <a href="#" class="card rv d4 js-wa" data-msg="Olá! Preciso de orientação em Consumidor e Imóveis."><img loading="lazy" src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=800&q=70" alt="" onerror="this.remove()"><svg class="ic"><use href="#home"/></svg><h3>Consumidor e Imóveis</h3><p>Contratos, cobranças indevidas e compra do imóvel.</p><span class="ar"><svg><use href="#arr"/></svg></span></a>
+    </div>
+
+    <div class="why rv" id="escritorio">
+      <div class="ph"><img loading="lazy" src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1000&q=70" alt="" onerror="this.remove()"><div class="lb">Experiência<br>Ética<br>Proximidade</div></div>
+      <div class="tx">
+        <div class="kick">Por que nos escolher</div>
+        <h2 class="serif">Um escritório moderno, feito para pessoas.</h2>
+        <p>Unimos conhecimento técnico e atendimento próximo: explicamos cada etapa com clareza e mantemos você informado do começo ao fim.</p>
+        <a href="#" class="btn btn-g js-wa" style="align-self:flex-start" data-msg="Olá! Quero conhecer melhor o escritório.">Saiba mais<svg><use href="#arr"/></svg></a>
+      </div>
+      <div class="q marble-d">
+        <blockquote id="qt">“Espaço para uma avaliação real do Google, com as palavras do próprio cliente.”</blockquote>
+        <cite>Depoimento de cliente</cite>
+        <div class="dots" id="dots"><i class="on"></i><i></i><i></i></div>
       </div>
     </div>
   </div>
-</header>
 
-<section class="row" id="sobre"><div class="wrap about">
-  <div class="l">
-    <span class="lbl">Sobre</span>
-    <div>
-      <h2>Ouvimos antes de <em>orientar</em>.</h2>
-      <p>Aqui entra a história do escritório: quem são os sócios, há quanto tempo atuam e o que faz o atendimento de vocês ser diferente. Um texto curto, humano e direto, que passa confiança logo no primeiro contato.</p>
-      <div class="sign">Almeida &amp; Torres</div>
-    </div>
-  </div>
-  <div class="pillars">
-    <div><svg><use href="#ear"/></svg><p><b>Atendimento pessoal</b><span>Você fala direto com o advogado responsável pelo seu caso.</span></p></div>
-    <div><svg><use href="#scale"/></svg><p><b>Estratégia clara</b><span>Explicamos riscos, prazos e caminhos possíveis antes de qualquer decisão.</span></p></div>
-    <div><svg><use href="#chat"/></svg><p><b>Sempre informado</b><span>Atualizações do processo pelo WhatsApp, sem você precisar cobrar.</span></p></div>
-    <div><svg><use href="#clock"/></svg><p><b>Presencial e online</b><span>Reuniões no escritório ou por vídeo, como for melhor pra você.</span></p></div>
-  </div>
-</div></section>
+  <div class="cta" id="contato"><div class="wrap">
+    <h2 class="serif rv">Vamos construir o seu próximo passo.</h2>
+    <div class="mid rv d1"><span>Agende uma consulta e dê o primeiro passo com segurança.</span><a href="#" class="btn btn-g js-wa" style="flex:none" data-msg="Olá! Gostaria de agendar uma consulta.">Fale conosco<svg><use href="#arr"/></svg></a></div>
+    <ul class="rv d2">
+      <li><svg><use href="#pin"/></svg><span>São Paulo, SP<small>Atendimento presencial e online</small></span></li>
+      <li><svg><use href="#tel"/></svg><span>(11) 0000-0000</span></li>
+      <li><svg><use href="#mail"/></svg><span>contato@seuescritorio.com.br</span></li>
+    </ul>
+  </div></div>
 
-<section class="row" id="areas"><div class="wrap areas">
-  <span class="lbl">Áreas</span>
-  <div class="ar"><svg><use href="#fam"/></svg><h3>Direito de Família</h3><p>Divórcio, guarda, pensão alimentícia e inventário, com sensibilidade e sigilo.</p><a href="#" class="js-wa" data-msg="Olá! Tenho uma questão de família.">Saiba mais ↗</a></div>
-  <div class="ar"><svg><use href="#work"/></svg><h3>Trabalhista</h3><p>Rescisão, verbas não pagas, horas extras e acidentes de trabalho.</p><a href="#" class="js-wa" data-msg="Olá! Tenho uma questão trabalhista.">Saiba mais ↗</a></div>
-  <div class="ar"><svg><use href="#shield"/></svg><h3>Previdenciário</h3><p>Aposentadorias, BPC/LOAS, revisões e benefícios negados pelo INSS.</p><a href="#" class="js-wa" data-msg="Olá! Tenho uma questão com o INSS.">Saiba mais ↗</a></div>
-  <div class="ar"><svg><use href="#house"/></svg><h3>Consumidor e Imóveis</h3><p>Cobranças indevidas, contratos, compra e venda e locação.</p><a href="#" class="js-wa" data-msg="Olá! Tenho uma questão de consumidor ou imóvel.">Saiba mais ↗</a></div>
-</div></section>
-
-<section class="row nums"><div class="wrap g">
-  <span class="lbl">Números</span>
-  <div class="n"><b>15+</b><span>Anos de atuação</span></div>
-  <div class="n"><b>800+</b><span>Clientes atendidos</span></div>
-  <div class="n"><b>5,0</b><span>Nota no Google</span></div>
-  <div class="n"><b>24h</b><span>Retorno no WhatsApp</span></div>
-</div></section>
-
-<section class="row" id="casos"><div class="wrap">
-  <div class="head"><span class="lbl">Como atuamos</span><a href="#contato" class="btn btn-t" style="font-size:11px">Falar com o escritório →</a></div>
-  <div class="cards">
-    <a href="#" class="case js-wa" data-msg="Olá! Quero uma consulta."><span class="bg"></span><small>01 · Consulta</small><h3>Entendemos o seu caso</h3><p>Uma conversa franca, presencial ou online.</p><span class="ar2">↗</span></a>
-    <a href="#" class="case js-wa" data-msg="Olá! Quero entender a estratégia para o meu caso."><span class="bg"></span><small>02 · Estratégia</small><h3>Definimos o melhor caminho</h3><p>Acordo, ação ou orientação preventiva.</p><span class="ar2">↗</span></a>
-    <a href="#" class="case js-wa" data-msg="Olá! Quero saber como funciona o acompanhamento."><span class="bg"></span><small>03 · Acompanhamento</small><h3>Ao seu lado até o fim</h3><p>Cada movimentação explicada no WhatsApp.</p><span class="ar2">↗</span></a>
-  </div>
-</div></section>
-
-<section class="row"><div class="wrap">
-  <div class="head"><span class="lbl">O que dizem os clientes</span></div>
-  <div class="quotes">
-    <div class="q"><p>Aqui entra uma avaliação real do seu escritório no Google, escolhida a dedo.</p><div class="who"><span class="av"></span><div><b>Nome do cliente</b><span>Avaliação no Google</span></div></div></div>
-    <div class="q"><p>Espaço para outro depoimento, de preferência citando o nome de quem atendeu.</p><div class="who"><span class="av"></span><div><b>Nome do cliente</b><span>Avaliação no Google</span></div></div></div>
-    <div class="q"><p>E mais um, mostrando o cuidado do escritório com cada pessoa.</p><div class="who"><span class="av"></span><div><b>Nome do cliente</b><span>Avaliação no Google</span></div></div></div>
-  </div>
-</div></section>
-
-<section class="row contact" id="contato"><div class="wrap g">
-  <div>
-    <span class="lbl">Contato</span>
-    <h2>Vamos conversar sobre <em>o seu caso?</em></h2>
-    <p>Conte brevemente o que está acontecendo. Retornamos pelo WhatsApp.</p>
-  </div>
-  <form class="f" id="f">
-    <input type="text" id="fn" placeholder="Seu nome">
-    <input type="tel" id="ft" placeholder="WhatsApp">
-    <select id="fa"><option value="">Área do caso</option><option>Família</option><option>Trabalhista</option><option>Previdenciário</option><option>Consumidor / Imóveis</option><option>Outro</option></select>
-    <input type="text" id="fc" placeholder="Bairro ou cidade">
-    <textarea id="fm" placeholder="Conte um pouco sobre o seu caso..."></textarea>
-    <button class="btn btn-g" type="submit">Enviar pelo WhatsApp <svg><use href="#arr"/></svg></button>
-  </form>
-</div></section>
-
-<footer><div class="wrap">
-  <div class="g">
-    <div><span class="mono">A&amp;T</span><p style="margin-top:12px">Almeida &amp; Torres Advogados<br>OAB/SP nº 000.000</p></div>
-    <div><h4>Navegação</h4><ul><li><a href="#sobre">O escritório</a></li><li><a href="#areas">Áreas</a></li><li><a href="#contato">Contato</a></li></ul></div>
-    <div><h4>Áreas</h4><ul><li>Família</li><li>Trabalhista</li><li>Previdenciário</li><li>Consumidor</li></ul></div>
-    <div><h4>Fale conosco</h4><ul><li>(11) 90000-0000</li><li>contato@escritorio.com.br</li><li>Endereço · Bairro · São Paulo</li></ul></div>
-  </div>
-  <p class="legal">Conteúdo informativo, conforme o Provimento 205/2021 da OAB. Exemplo de site criado pela <a href="https://ye-studios.com.br" style="text-decoration:underline">YE Studios</a>.</p>
-</div></footer>
+  <footer><div class="wrap">
+    <a href="#" class="brand"><b>A</b><span>Almeida &amp; Torres<small>Advocacia</small></span></a>
+    <nav><a href="#">Início</a><a href="#areas">Áreas</a><a href="#escritorio">O escritório</a><a href="#contato">Contato</a></nav>
+    <div class="soc"><a href="#" aria-label="LinkedIn"><svg><use href="#in"/></svg></a><a href="#" aria-label="Instagram"><svg><use href="#ig"/></svg></a></div>
+    <p class="oab">Almeida &amp; Torres Advocacia (exemplo) · OAB/SP nº 00.000. Conteúdo informativo, conforme o Código de Ética e o Provimento 205/2021 da OAB. Fotos: Unsplash. Site de exemplo criado pela YE Studios.</p>
+  </div></footer>
+</section>
 
 <div class="demo">Exemplo · YE Studios</div>
-<a href="#" class="wa js-wa" data-msg="Olá! Gostaria de falar com o escritório." aria-label="WhatsApp"><svg><use href="#wa"/></svg></a>
+<a href="#" class="wa js-wa" data-msg="Olá! Vim pelo site." aria-label="WhatsApp"><svg><use href="#wa"/></svg></a>
+
 <script>
 const waLink=m=>'https://wa.me/?text='+encodeURIComponent(m);
 document.querySelectorAll('.js-wa').forEach(a=>{a.href=waLink(a.dataset.msg);a.target='_blank';a.rel='noopener'});
-document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();const v=id=>document.getElementById(id).value.trim();
- window.open(waLink(`Olá! Vim pelo site.\n\n*Nome:* ${v('fn')}\n*Área:* ${v('fa')}\n*Local:* ${v('fc')}\n\n${v('fm')}`),'_blank')});
+// loader
+let done=false;const start=Date.now();
+function reveal(){if(done)return;done=true;const w=Math.max(0,2100-(Date.now()-start));setTimeout(()=>{document.getElementById('loader').classList.add('out');document.body.classList.remove('lock');document.body.classList.add('go')},w)}
+window.addEventListener('load',reveal);setTimeout(reveal,3500);
+// nav
+const nav=document.getElementById('nav');addEventListener('scroll',()=>nav.classList.toggle('sc',scrollY>40),{passive:true});
+// parallax
+const hbg=document.getElementById('hbg');addEventListener('scroll',()=>{if(scrollY<innerHeight)hbg.style.transform=`translateY(${scrollY*.25}px)`},{passive:true});
+// reveal + counters
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');
+ e.target.querySelectorAll('.cnt').forEach(c=>{const to=+c.dataset.to,t0=performance.now();const f=t=>{const p=Math.min(1,(t-t0)/1600);c.textContent=Math.round(to*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)};requestAnimationFrame(f)});
+ io.unobserve(e.target)}),{threshold:.15});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+// depoimentos
+const Q=['“Espaço para uma avaliação real do Google, com as palavras do próprio cliente.”','“Aqui entra outra avaliação, de preferência citando o atendimento.”','“E mais uma, mostrando a clareza e a atenção do escritório.”'];
+const dots=[...document.querySelectorAll('#dots i')],qt=document.getElementById('qt');let qi=0;
+function sq(i){qi=i;qt.style.opacity=0;setTimeout(()=>{qt.textContent=Q[i];qt.style.opacity=1},400);dots.forEach((d,j)=>d.classList.toggle('on',j===i))}
+dots.forEach((d,i)=>d.onclick=()=>sq(i));setInterval(()=>sq((qi+1)%3),5500);
 </script>
 </body>
 </html>
