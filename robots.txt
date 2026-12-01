@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /projetos/previa-
+
+Sitemap: https://ye-studios.com.br/sitemap.xml
