@@ -57,6 +57,7 @@ nav .wrap{display:flex;justify-content:space-between;align-items:center;height:7
 nav ul{list-style:none;display:flex;gap:30px;font-size:14px;color:#CFCAC1}
 nav ul a:hover{color:#fff}
 @media(max-width:900px){nav ul{display:none}}
+@media(max-width:640px){nav .btn{display:none}}
 
 .hero{position:relative;min-height:100vh;display:flex;align-items:center;padding:130px 0 70px;overflow:hidden}
 .hero .big{position:absolute;right:-2vw;bottom:-6vw;font:400 clamp(220px,34vw,520px)/.8 var(--serif);color:transparent;-webkit-text-stroke:1px rgba(237,232,223,.1);letter-spacing:-.06em;pointer-events:none;user-select:none}
@@ -177,11 +178,11 @@ footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;
     </div>
     <div class="rv d2">
       <div class="opts" id="opts">
-        <button class="opt" type="button">Prisão em flagrante<span>Alguém da família foi detido agora</span><i></i></button>
-        <button class="opt" type="button">Audiência de custódia<span>Acompanhamento logo após a prisão</span><i></i></button>
-        <button class="opt" type="button">Intimação ou inquérito<span>Recebi um chamado da delegacia</span><i></i></button>
-        <button class="opt" type="button">Tribunal do Júri<span>Processo por crime contra a vida</span><i></i></button>
-        <button class="opt" type="button">Processo em andamento<span>Recursos, execução penal, revisão</span><i></i></button>
+        <button class="opt" type="button"><div>Prisão em flagrante<span>Alguém da família foi detido agora</span></div><i></i></button>
+        <button class="opt" type="button"><div>Audiência de custódia<span>Acompanhamento logo após a prisão</span></div><i></i></button>
+        <button class="opt" type="button"><div>Intimação ou inquérito<span>Recebi um chamado da delegacia</span></div><i></i></button>
+        <button class="opt" type="button"><div>Tribunal do Júri<span>Processo por crime contra a vida</span></div><i></i></button>
+        <button class="opt" type="button"><div>Processo em andamento<span>Recursos, execução penal, revisão</span></div><i></i></button>
       </div>
       <a href="#" class="btn btn-r" id="tgo"><svg><use href="#wa"/></svg>Enviar pro Dr. André</a>
       <p class="tnote">Conversa sigilosa, direto com o escritório.</p>
@@ -249,7 +250,7 @@ function count(el,to){const s=performance.now();const f=t=>{const p=Math.min(1,(
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');e.target.querySelectorAll('.cnt').forEach(c=>count(c,+c.dataset.to));io.unobserve(e.target)}),{threshold:.15});
 document.querySelectorAll('.rv').forEach(el=>io.observe(el));
 const opts=[...document.querySelectorAll('.opt')],tgo=document.getElementById('tgo');
-opts.forEach(o=>o.onclick=()=>{opts.forEach(x=>x.classList.toggle('on',x===o));const t=o.firstChild.textContent.trim();tgo.href=waLink('Olá, Dr. André! Vim pelo site. Minha situação: '+t+'. Podemos conversar?');tgo.target='_blank';tgo.classList.add('ok')});
+opts.forEach(o=>o.onclick=()=>{opts.forEach(x=>x.classList.toggle('on',x===o));const t=o.querySelector('div').firstChild.textContent.trim();tgo.href=waLink('Olá, Dr. André! Vim pelo site. Minha situação: '+t+'. Podemos conversar?');tgo.target='_blank';tgo.classList.add('ok')});
 </script>
 </body>
 </html>
