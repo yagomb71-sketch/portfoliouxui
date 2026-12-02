@@ -1,6 +1,6 @@
 # YE Studios
 
-> Estúdio de criação de sites e landing pages em São Paulo (SP), dos irmãos Yago e Eduarda Moreira. Faz páginas para advogados, contadores, dentistas e clínicas de estética, com contato direto pelo WhatsApp.
+> Estúdio de criação de sites e landing pages em São Paulo (SP), dos irmãos Yago e Eduarda Moreira. Faz páginas para advogados, contadores, dentistas, psicólogos e clínicas de estética, com contato direto pelo WhatsApp.
 
 - Site: https://ye-studios.com.br/
 - WhatsApp: +55 11 96115-8837
@@ -11,6 +11,7 @@
 - [Site para advogados e escritórios de advocacia em São Paulo](https://ye-studios.com.br/servicos/site-para-advogados.html)
 - [Site para contadores e escritórios de contabilidade em São Paulo](https://ye-studios.com.br/servicos/site-para-contadores.html)
 - [Site para dentistas e clínicas odontológicas em São Paulo](https://ye-studios.com.br/servicos/site-para-dentistas.html)
+- [Site para psicólogos em São Paulo](https://ye-studios.com.br/servicos/site-para-psicologos.html)
 - [Site para clínicas de estética e harmonização em São Paulo](https://ye-studios.com.br/servicos/site-para-clinicas-de-estetica.html)
 - [Criação de landing page em São Paulo](https://ye-studios.com.br/servicos/criacao-de-landing-page.html)
 
