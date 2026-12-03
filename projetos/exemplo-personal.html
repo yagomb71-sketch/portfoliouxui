@@ -3,233 +3,247 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Studio Forja · Personal Trainer em São Paulo — Exemplo YE Studios</title>
-<meta name="description" content="Treino personalizado com acompanhamento de perto. Turma de janeiro com vagas limitadas. Exemplo de landing page feito pela YE Studios.">
+<title>Studio Forja · Personal Trainer no Tatuapé — Exemplo YE Studios</title>
+<meta name="description" content="Treino personalizado com acompanhamento de perto. Turma de janeiro com vagas limitadas. Exemplo de site feito pela YE Studios.">
 <meta name="robots" content="noindex">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter+Tight:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{
-  --bg:#0B0C0B;--bg-2:#141614;--card:#181A18;--line:rgba(255,255,255,.09);
-  --txt:#F2F3EE;--muted:#9EA39A;--lime:#D4FF3A;--lime-d:#A9D11A;
-  --display:'Anton',Impact,sans-serif;--sans:'Inter Tight',system-ui,sans-serif;--mono:'JetBrains Mono',monospace;
-}
+:root{--bg:#0A0A0A;--bg-2:#111214;--card:#16171A;--line:rgba(255,255,255,.08);--txt:#F5F5F2;--muted:#A3A39E;--y:#F5C518;
+--cond:'Oswald',Impact,sans-serif;--sans:'Inter',system-ui,sans-serif}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;overflow-x:clip}
-body{background:var(--bg);color:var(--txt);font:400 16px/1.6 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body{background:var(--bg);color:var(--txt);font:400 16px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
 img{display:block;max-width:100%}
-a{color:inherit}
-.wrap{width:min(100% - 40px,1180px);margin-inline:auto}
-section{padding:clamp(80px,11vw,140px) 0;position:relative}
-.tag{display:inline-flex;align-items:center;gap:10px;font:500 12px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--lime)}
-.tag::before{content:'';width:8px;height:8px;background:var(--lime);border-radius:2px;animation:blink 1.6s infinite}
-@keyframes blink{50%{opacity:.25}}
-h1,h2,h3{font-family:var(--display);font-weight:400;text-transform:uppercase;line-height:.92;letter-spacing:.005em}
-h2{font-size:clamp(44px,7vw,92px);margin-top:18px}
-h2 .o{-webkit-text-stroke:1.5px var(--txt);color:transparent}
-h2 .l{color:var(--lime)}
-.lead{color:var(--muted);font-size:18px;max-width:560px;margin-top:20px}
-.btn{display:inline-flex;align-items:center;gap:12px;padding:18px 28px;border-radius:999px;font:700 15px var(--sans);text-decoration:none;transition:transform .25s,background .25s,color .25s;cursor:pointer;border:0}
-.btn-l{background:var(--lime);color:#0B0C0B}
-.btn-l:hover{transform:translateY(-3px);background:#E6FF7A}
-.btn-g{border:1px solid var(--line);color:var(--txt);background:rgba(255,255,255,.03)}
-.btn-g:hover{border-color:var(--lime);color:var(--lime)}
-.btn svg{width:18px;height:18px}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(100% - 40px,1200px);margin-inline:auto}
+section{padding:clamp(80px,10vw,120px) 0;position:relative}
+.eyebrow{font:600 13px var(--cond);letter-spacing:.14em;text-transform:uppercase;color:var(--y)}
+h1,h2,h3,h4{font-family:var(--cond);text-transform:uppercase;font-weight:700;line-height:1;letter-spacing:.01em}
+h2{font-size:clamp(34px,4.6vw,56px);margin-top:12px}
+h2 em{font-style:normal;color:var(--y)}
+.lead{color:var(--muted);font-size:17px;max-width:560px;margin-top:16px}
+.center{text-align:center}.center .lead{margin-inline:auto}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 24px;border-radius:4px;font:600 15px var(--cond);letter-spacing:.08em;text-transform:uppercase;transition:transform .25s,background .25s,color .25s,box-shadow .25s,border-color .25s;cursor:pointer;border:0}
+.btn svg{width:17px;height:17px;transition:transform .25s}
+.btn:hover svg{transform:translateX(4px)}
+.btn-y{background:var(--y);color:#0A0A0A}
+.btn-y:hover{background:#FFD43B;transform:translateY(-2px);box-shadow:0 14px 30px -12px rgba(245,197,24,.6)}
+.btn-play{color:var(--txt);padding-left:0;padding-right:0}
+.btn-play i{width:42px;height:42px;border-radius:50%;border:2px solid var(--txt);display:grid;place-items:center;transition:border-color .25s,color .25s}
+.btn-play:hover i{border-color:var(--y);color:var(--y)}
+.btn-play i svg{width:14px;height:14px;transform:none!important}
+.btn-o{border:1px solid rgba(255,255,255,.2);color:var(--txt)}
+.btn-o:hover{border-color:var(--y);color:var(--y)}
+.link{display:inline-flex;align-items:center;gap:8px;font:600 14px var(--cond);letter-spacing:.08em;text-transform:uppercase;color:var(--y)}
+.link::after{content:'→';transition:transform .25s}
+.link:hover::after{transform:translateX(5px)}
 
-/* loader */
-#ld{position:fixed;inset:0;z-index:100;background:var(--bg);display:grid;place-items:center;transition:clip-path .9s cubic-bezier(.8,0,.2,1);clip-path:inset(0 0 0 0)}
-#ld.out{clip-path:inset(0 0 100% 0)}
-.ld-in{text-align:center}
-.ld-word{font:400 clamp(64px,13vw,150px)/.9 var(--display);text-transform:uppercase;display:flex;gap:.04em;justify-content:center;overflow:hidden}
-.ld-word span{display:inline-block;transform:translateY(105%);animation:up .7s cubic-bezier(.2,.8,.2,1) forwards}
-.ld-word span:nth-child(2){animation-delay:.06s}.ld-word span:nth-child(3){animation-delay:.12s}.ld-word span:nth-child(4){animation-delay:.18s}.ld-word span:nth-child(5){animation-delay:.24s}
-@keyframes up{to{transform:none}}
-.ld-bar{width:220px;height:6px;margin:26px auto 0;background:var(--bg-2);border-radius:9px;overflow:hidden;position:relative}
-.ld-bar i{position:absolute;inset:0;background:var(--lime);transform-origin:left;transform:scaleX(0);animation:fill 1.5s .3s cubic-bezier(.6,0,.2,1) forwards}
-@keyframes fill{to{transform:scaleX(1)}}
-.ld-pc{font:500 12px var(--mono);color:var(--muted);margin-top:12px;letter-spacing:.12em}
+#ld{position:fixed;inset:0;z-index:100;background:var(--bg);display:grid;place-items:center;transition:opacity .6s .1s,visibility .6s .1s}
+#ld.out{opacity:0;visibility:hidden}
+.ld-in{display:flex;flex-direction:column;align-items:center;gap:18px}
+.ld-db{display:flex;align-items:center;animation:lift 1s cubic-bezier(.5,0,.5,1) infinite}
+.ld-db b{display:block;background:var(--y);border-radius:3px}
+.ld-db b:nth-child(1),.ld-db b:nth-child(5){width:10px;height:34px}
+.ld-db b:nth-child(2),.ld-db b:nth-child(4){width:12px;height:52px;margin:0 3px}
+.ld-db b:nth-child(3){width:70px;height:8px;background:var(--txt)}
+@keyframes lift{0%,100%{transform:translateY(8px)}50%{transform:translateY(-10px)}}
+.ld-t{font:700 30px var(--cond);letter-spacing:.06em}
+.ld-t span{color:var(--y)}
+.ld-bar{width:200px;height:3px;background:var(--card);overflow:hidden}
+.ld-bar i{display:block;height:100%;width:0;background:var(--y);transition:width .2s}
+.ld-pc{font:500 12px var(--cond);letter-spacing:.2em;color:var(--muted)}
 
-/* nav */
-.nav{position:fixed;top:0;left:0;right:0;z-index:50;transition:background .3s,backdrop-filter .3s}
-.nav.sc{background:rgba(11,12,11,.8);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
-.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:76px}
-.logo{font:400 28px var(--display);text-transform:uppercase;text-decoration:none;display:flex;align-items:center;gap:10px}
-.logo b{width:30px;height:30px;border-radius:8px;background:var(--lime);color:#0B0C0B;display:grid;place-items:center;font:400 18px var(--display)}
-.nav ul{display:flex;gap:30px;list-style:none;font-size:14px;color:var(--muted)}
-.nav ul a{text-decoration:none}.nav ul a:hover{color:var(--txt)}
-.nav .btn{padding:12px 20px;font-size:13px}
-@media(max-width:860px){.nav ul{display:none}}
+.nav{position:fixed;top:0;left:0;right:0;z-index:50;background:rgba(10,10,10,.6);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);transition:background .3s}
+.nav.sc{background:rgba(10,10,10,.92)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:78px;gap:20px}
+.logo{display:flex;align-items:center;gap:10px}
+.logo svg{width:34px;height:34px}
+.logo b{display:block;font:700 26px/1 var(--cond);letter-spacing:.02em}
+.logo b span{color:var(--y)}
+.logo small{display:block;font:500 9px var(--cond);letter-spacing:.28em;color:var(--muted);margin-top:3px}
+.nav ul{display:flex;gap:28px;list-style:none;font:600 14px var(--cond);letter-spacing:.08em;text-transform:uppercase}
+.nav ul a{position:relative;padding:6px 0;color:#D8D8D3;transition:color .2s}
+.nav ul a::after{content:'';position:absolute;left:0;right:0;bottom:-2px;height:2px;background:var(--y);transform:scaleX(0);transition:transform .3s}
+.nav ul a:hover,.nav ul a.on{color:var(--y)}.nav ul a:hover::after,.nav ul a.on::after{transform:scaleX(1)}
+.nav .btn{padding:12px 20px;font-size:14px}
+@media(max-width:980px){.nav ul{display:none}}
 
-/* hero */
-.hero{min-height:100svh;padding:120px 0 0;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden}
-.hero-bg{position:absolute;inset:0;z-index:-2}
-.hero-bg img{width:100%;height:100%;object-fit:cover;object-position:center 30%;filter:grayscale(1) contrast(1.1) brightness(.55);transform:scale(1.12);transition:transform 2.2s cubic-bezier(.2,.7,.2,1)}
-.loaded .hero-bg img{transform:scale(1)}
-.hero-bg::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,12,11,.35) 0%,rgba(11,12,11,.2) 40%,var(--bg) 100%),radial-gradient(70% 60% at 85% 20%,rgba(212,255,58,.18),transparent 60%)}
-.hero h1{font-size:clamp(50px,9.6vw,148px);line-height:1.04;margin-top:18px}
-.hero h1 .row{display:block;overflow:hidden;padding-top:.06em}
-.hero h1 .row>span{display:block;transform:translateY(105%);transition:transform 1s cubic-bezier(.2,.8,.2,1)}
-.loaded .hero h1 .row>span{transform:none}
-.loaded .hero h1 .row:nth-child(2)>span{transition-delay:.1s}
-.loaded .hero h1 .row:nth-child(3)>span{transition-delay:.2s}
-.hero h1 .l{color:var(--lime)}
-.hero-foot{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:end;margin-top:34px;padding-bottom:40px}
-.hero-foot p{color:#C9CCC4;font-size:19px;max-width:520px}
-.hero-ctas{display:flex;gap:12px;flex-wrap:wrap;justify-content:flex-end}
-@media(max-width:860px){.hero-foot{grid-template-columns:1fr}.hero-ctas{justify-content:flex-start}}
-.badge-jan{position:absolute;right:max(20px,calc((100vw - 1180px)/2));top:130px;width:150px;height:150px;border-radius:50%;display:grid;place-items:center;animation:spin 16s linear infinite}
-.badge-jan svg{position:absolute;inset:0}
-.badge-jan b{font:400 34px var(--display);color:var(--lime);animation:spin 16s linear infinite reverse;text-align:center;line-height:.9}
-.badge-jan b small{display:block;font:500 10px var(--mono);letter-spacing:.14em;color:var(--txt);margin-top:4px}
+.hero{min-height:100svh;padding:78px 0 0;display:flex;align-items:center;overflow:hidden;background:radial-gradient(60% 70% at 75% 40%,#1d1d20,var(--bg) 70%)}
+.hero-photo{position:absolute;right:0;top:0;bottom:0;width:62%;z-index:0}
+.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:center 25%;transform:scale(1.1);transition:transform 2s cubic-bezier(.2,.7,.2,1)}
+.loaded .hero-photo img{transform:scale(1)}
+.hero-photo::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,var(--bg) 0%,rgba(10,10,10,.75) 30%,rgba(10,10,10,.1) 65%,rgba(10,10,10,.35)),linear-gradient(0deg,var(--bg) 0%,transparent 30%)}
+.hero .wrap{position:relative;z-index:1;padding:60px 0 170px}
+.hero-pre{font:600 clamp(20px,2.2vw,28px)/1.15 var(--cond);text-transform:uppercase;letter-spacing:.02em}
+.hero h1{font-size:clamp(56px,8.2vw,110px);margin-top:16px;line-height:.98}
+.hero h1 .r{display:block;overflow:hidden;padding-top:.06em}
+.hero h1 .r>span{display:block;transform:translateY(110%);transition:transform 1s cubic-bezier(.2,.8,.2,1)}
+.hero h1 .y{color:var(--y)}
+.loaded .hero h1 .r>span{transform:none}
+.loaded .hero h1 .r:nth-child(2)>span{transition-delay:.12s}
+.hero .rule{width:56px;height:3px;background:var(--y);margin:26px 0;transform-origin:left;transform:scaleX(0);transition:transform .8s .5s}
+.loaded .hero .rule{transform:none}
+.hero p.sub{color:#CFCFCA;font-size:17px;max-width:420px}
+.hero-ctas{display:flex;gap:26px;align-items:center;margin-top:30px;flex-wrap:wrap}
+.fade{opacity:0;transform:translateY(16px);transition:opacity .8s,transform .8s}
+.loaded .fade{opacity:1;transform:none}
+.loaded .fade.f2{transition-delay:.35s}.loaded .fade.f3{transition-delay:.5s}
+.disk{position:absolute;right:max(20px,calc((100vw - 1200px)/2));top:120px;z-index:2;width:118px;height:118px;border-radius:50%;background:rgba(10,10,10,.6);backdrop-filter:blur(8px);border:1px solid rgba(245,197,24,.4);display:grid;place-items:center;text-align:center}
+.disk b{display:block;font:700 34px/1 var(--cond);color:var(--y)}
+.disk span{font:500 10px var(--cond);letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+.disk::before{content:'';position:absolute;inset:-7px;border-radius:50%;border:1px dashed rgba(245,197,24,.4);animation:spin 20s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
-@media(max-width:860px){.badge-jan{display:none}}
+@media(max-width:860px){
+  .hero{align-items:flex-end}
+  .hero-photo{width:100%;opacity:.55}
+  .hero-photo::after{background:linear-gradient(0deg,var(--bg) 20%,rgba(10,10,10,.4))}
+  .hero .wrap{padding:40px 0 60px}
+  .disk{display:none}
+}
 
-/* stats strip */
-.strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--bg-2)}
-.strip .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
-.st{padding:30px 24px;border-left:1px solid var(--line)}
-.st:first-child{border-left:0;padding-left:0}
-.st b{display:block;font:400 clamp(42px,5vw,64px)/1 var(--display);color:var(--txt)}
-.st b em{font-style:normal;color:var(--lime)}
-.st>span{color:var(--muted);font-size:14px}
-@media(max-width:760px){.strip .wrap{grid-template-columns:1fr 1fr}.st{border-left:0;padding-left:0;border-top:1px solid var(--line)}.st:nth-child(-n+2){border-top:0}}
+.feats{position:relative;z-index:3;margin-top:-110px}
+.feats .box{display:grid;grid-template-columns:repeat(4,1fr);background:rgba(22,23,26,.9);backdrop-filter:blur(14px);border:1px solid var(--line);border-radius:10px;padding:28px 10px}
+.ft{display:flex;gap:16px;padding:4px 22px;border-left:1px solid var(--line)}
+.ft:first-child{border-left:0}
+.ft svg{width:40px;height:40px;flex:none;color:var(--y);stroke:currentColor;fill:none;stroke-width:1.6}
+.ft h4{font-size:15px;letter-spacing:.04em}
+.ft p{color:var(--muted);font-size:13.5px;margin-top:5px;line-height:1.5}
+@media(max-width:980px){.feats .box{grid-template-columns:1fr 1fr;row-gap:24px}.ft:nth-child(3){border-left:0}}
+@media(max-width:860px){.feats{margin-top:0}}
+@media(max-width:560px){.feats .box{grid-template-columns:1fr}.ft{border-left:0}}
 
-/* marquee */
-.mq{overflow:hidden;padding:22px 0;background:var(--lime);color:#0B0C0B;transform:rotate(-1.5deg) scaleX(1.03);margin:60px 0 0}
-.mq-t{display:flex;gap:40px;width:max-content;animation:mq 26s linear infinite;font:400 34px var(--display);text-transform:uppercase;white-space:nowrap}
-.mq-t span{display:flex;align-items:center;gap:40px}
-.mq-t span::after{content:'✦';font-size:22px}
-@keyframes mq{to{transform:translateX(-50%)}}
-
-/* programas */
-.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap;margin-bottom:56px}
-.progs{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-.pg{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:3/4.2;background:var(--card);text-decoration:none;isolation:isolate}
-.pg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(1) brightness(.6);transition:transform .8s cubic-bezier(.2,.7,.2,1),filter .5s;z-index:-1}
-.pg:hover img{transform:scale(1.08);filter:grayscale(0) brightness(.6)}
-.pg::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,transparent 30%,rgba(11,12,11,.95));z-index:-1}
-.pg-in{position:absolute;inset:0;padding:24px;display:flex;flex-direction:column;justify-content:space-between}
-.pg-n{font:500 12px var(--mono);color:var(--lime);letter-spacing:.12em}
-.pg h3{font-size:36px}
-.pg p{color:#C9CCC4;font-size:14px;margin-top:8px;max-height:0;opacity:0;overflow:hidden;transition:max-height .5s,opacity .5s}
-.pg:hover p,.pg:focus-visible p{max-height:120px;opacity:1}
-.pg .go{margin-top:14px;display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:14px;color:var(--lime)}
+.progs-sec{background:var(--bg-2);margin-top:80px}
+.progs{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:46px;text-align:left}
+.pg{background:var(--card);border:1px solid var(--line);border-radius:8px;overflow:hidden;transition:transform .35s,border-color .35s}
+.pg:hover{transform:translateY(-6px);border-color:rgba(245,197,24,.45)}
+.pg-img{aspect-ratio:4/3.3;overflow:hidden;background:linear-gradient(135deg,#1e1f22,#121315)}
+.pg-img img{width:100%;height:100%;object-fit:cover;filter:grayscale(.35) contrast(1.05);transition:transform .8s cubic-bezier(.2,.7,.2,1),filter .5s}
+.pg:hover .pg-img img{transform:scale(1.07);filter:none}
+.pg-b{display:flex;gap:14px;padding:22px 20px 24px}
+.pg-b svg{width:30px;height:30px;flex:none;color:var(--y);stroke:currentColor;fill:none;stroke-width:1.7}
+.pg-b h3{font-size:18px;letter-spacing:.03em}
+.pg-b p{color:var(--muted);font-size:14px;margin:6px 0 14px;line-height:1.5}
 @media(max-width:980px){.progs{grid-template-columns:1fr 1fr}}
-@media(max-width:560px){.progs{grid-template-columns:1fr}.pg{aspect-ratio:4/3.6}.pg p{max-height:none;opacity:1}}
+@media(max-width:560px){.progs{grid-template-columns:1fr}}
 
-/* quiz */
-.quiz-sec{background:var(--bg-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden}
-.quiz-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:60px;align-items:center}
-@media(max-width:900px){.quiz-grid{grid-template-columns:1fr}}
-.quiz{background:var(--card);border:1px solid var(--line);border-radius:26px;padding:32px;position:relative}
-.quiz::before{content:'';position:absolute;inset:-1px;border-radius:27px;padding:1px;background:linear-gradient(140deg,var(--lime),transparent 40%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}
-.q-step{font:500 12px var(--mono);color:var(--muted);letter-spacing:.12em;display:flex;justify-content:space-between}
-.q-prog{height:4px;background:rgba(255,255,255,.08);border-radius:9px;margin:14px 0 26px;overflow:hidden}
-.q-prog i{display:block;height:100%;width:33%;background:var(--lime);transition:width .5s}
-.q-title{font:700 24px/1.2 var(--sans);margin-bottom:18px}
+.about{display:grid;grid-template-columns:1.05fr 1fr;gap:64px;align-items:center}
+@media(max-width:900px){.about{grid-template-columns:1fr}}
+.about-img{position:relative;border-radius:8px;overflow:hidden;aspect-ratio:16/10.5;border:1px solid var(--line);background:linear-gradient(135deg,#1e1f22,#121315)}
+.about-img img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s}
+.about-img:hover img{transform:scale(1.04)}
+.about-badge{position:absolute;left:18px;bottom:18px;background:var(--y);color:#0A0A0A;border-radius:6px;padding:14px 18px}
+.about-badge b{display:block;font:700 34px/1 var(--cond)}
+.about-badge span{font:600 12px var(--cond);letter-spacing:.1em;text-transform:uppercase}
+.about p.t{color:var(--muted);margin:18px 0 26px;max-width:520px}
+.checks{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:10px 20px;margin-bottom:30px}
+.checks li{display:flex;gap:10px;font-size:15px}
+.checks li::before{content:'';width:18px;height:18px;flex:none;margin-top:3px;border-radius:3px;background:var(--y) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230A0A0A' stroke-width='3.5'%3E%3Cpath d='M5 12l5 5 9-10'/%3E%3C/svg%3E") center/12px no-repeat}
+
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stat{padding:38px 0;text-align:center;border-left:1px solid var(--line)}
+.stat:first-child{border-left:0}
+.stat b{display:block;font:700 clamp(40px,5vw,60px)/1 var(--cond)}
+.stat b em{font-style:normal;color:var(--y)}
+.stat>span{color:var(--muted);font-size:14px}
+@media(max-width:700px){.stats{grid-template-columns:1fr 1fr}.stat:nth-child(3){border-left:0}.stat:nth-child(n+3){border-top:1px solid var(--line)}}
+
+.jan{background:linear-gradient(180deg,var(--bg),#15130a 50%,var(--bg));overflow:hidden}
+.jan-box{display:grid;grid-template-columns:1.1fr 1fr;gap:50px;align-items:center}
+@media(max-width:900px){.jan-box{grid-template-columns:1fr}}
+.cd{display:flex;gap:12px;margin:28px 0}
+.cd div{flex:1;max-width:100px;padding:16px 8px;text-align:center;background:var(--card);border:1px solid var(--line);border-top:3px solid var(--y);border-radius:6px}
+.cd b{display:block;font:700 44px/1 var(--cond)}
+.cd span{font:500 11px var(--cond);letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.vagas{max-width:420px;margin-bottom:28px}
+.vagas-top{display:flex;justify-content:space-between;font-size:14px;color:var(--muted);margin-bottom:8px}
+.vagas-top b{color:var(--y);font-family:var(--cond);font-size:16px;letter-spacing:.04em}
+.vagas-bar{height:8px;background:rgba(255,255,255,.08);border-radius:9px;overflow:hidden}
+.vagas-bar i{display:block;height:100%;width:0;background:var(--y);transition:width 1.6s cubic-bezier(.2,.7,.2,1)}
+
+.quiz{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:30px;position:relative}
+.quiz::before{content:'TESTE RÁPIDO';position:absolute;top:-12px;left:24px;background:var(--y);color:#0A0A0A;font:700 12px var(--cond);letter-spacing:.14em;padding:4px 10px;border-radius:3px}
+.q-step{font:500 12px var(--cond);color:var(--muted);letter-spacing:.14em;display:flex;justify-content:space-between}
+.q-prog{height:3px;background:rgba(255,255,255,.08);margin:12px 0 22px}
+.q-prog i{display:block;height:100%;width:33%;background:var(--y);transition:width .5s}
+.q-title{font:700 24px/1.15 var(--cond);text-transform:uppercase;margin-bottom:16px}
 .q-opts{display:grid;gap:10px}
-.q-opts button{all:unset;cursor:pointer;display:flex;align-items:center;justify-content:space-between;padding:16px 18px;border:1px solid var(--line);border-radius:14px;font-weight:500;transition:border-color .2s,background .2s,transform .2s}
-.q-opts button:hover{border-color:var(--lime);background:rgba(212,255,58,.06);transform:translateX(4px)}
-.q-opts button::after{content:'→';color:var(--lime)}
+.q-opts button{all:unset;cursor:pointer;display:flex;align-items:center;justify-content:space-between;padding:14px 16px;border:1px solid var(--line);border-radius:6px;font-weight:500;transition:border-color .2s,background .2s,transform .2s}
+.q-opts button:hover{border-color:var(--y);background:rgba(245,197,24,.06);transform:translateX(4px)}
+.q-opts button::after{content:'→';color:var(--y)}
 .q-res{display:none}
-.q-res.on{display:block;animation:fade .5s}
-@keyframes fade{from{opacity:0;transform:translateY(10px)}}
-.q-res h3{font-size:44px;color:var(--lime);margin:6px 0 10px}
-.q-res p{color:#C9CCC4}
-.q-res ul{list-style:none;margin:18px 0 24px;display:grid;gap:8px}
+.q-res.on{display:block;animation:fadein .5s}
+@keyframes fadein{from{opacity:0;transform:translateY(10px)}}
+.q-res h3{font-size:40px;color:var(--y);margin:6px 0 8px}
+.q-res p{color:#CFCFCA}
+.q-res ul{list-style:none;margin:16px 0 22px;display:grid;gap:8px}
 .q-res li{display:flex;gap:10px;font-size:15px}
-.q-res li::before{content:'✓';color:var(--lime);font-weight:700}
+.q-res li::before{content:'✓';color:var(--y);font-weight:700}
 .q-res .reset{all:unset;cursor:pointer;color:var(--muted);font-size:13px;margin-left:14px;text-decoration:underline}
 
-/* método */
-.met{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
-@media(max-width:900px){.met{grid-template-columns:1fr}}
-.met-img{position:relative;border-radius:26px;overflow:hidden;aspect-ratio:4/5}
-.met-img img{width:100%;height:100%;object-fit:cover;filter:grayscale(.3)}
-.met-chip{position:absolute;left:18px;bottom:18px;right:18px;background:rgba(11,12,11,.75);backdrop-filter:blur(12px);border:1px solid var(--line);border-radius:18px;padding:16px 18px;display:flex;align-items:center;gap:14px}
-.met-chip .pulse{width:12px;height:12px;border-radius:50%;background:var(--lime);box-shadow:0 0 0 0 rgba(212,255,58,.6);animation:pulse 1.8s infinite}
-@keyframes pulse{70%{box-shadow:0 0 0 14px rgba(212,255,58,0)}100%{box-shadow:0 0 0 0 rgba(212,255,58,0)}}
-.met-chip b{display:block;font-size:15px}.met-chip span{color:var(--muted);font-size:13px}
-.steps{margin-top:40px;display:grid;gap:4px}
-.step{display:grid;grid-template-columns:64px 1fr;gap:18px;padding:22px 0;border-top:1px solid var(--line)}
-.step b{font:400 40px/1 var(--display);color:var(--lime)}
-.step h4{font-size:19px;font-weight:700}
-.step p{color:var(--muted);font-size:15px;margin-top:4px}
-
-/* janeiro */
-.jan{text-align:center;overflow:hidden}
-.jan::before{content:'2027';position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font:400 clamp(180px,34vw,460px)/1 var(--display);color:transparent;-webkit-text-stroke:1px rgba(212,255,58,.12);z-index:-1;white-space:nowrap}
-.jan h2{max-width:900px;margin-inline:auto}
-.cd{display:flex;justify-content:center;gap:14px;margin:44px 0 40px;flex-wrap:wrap}
-.cd div{min-width:110px;padding:20px 14px;border:1px solid var(--line);border-radius:18px;background:var(--card)}
-.cd b{display:block;font:400 56px/1 var(--display)}
-.cd span{font:500 11px var(--mono);color:var(--muted);letter-spacing:.14em;text-transform:uppercase}
-.vagas{max-width:420px;margin:0 auto 34px}
-.vagas-top{display:flex;justify-content:space-between;font-size:14px;color:var(--muted);margin-bottom:10px}
-.vagas-top b{color:var(--lime)}
-.vagas-bar{height:10px;background:rgba(255,255,255,.08);border-radius:9px;overflow:hidden}
-.vagas-bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--lime-d),var(--lime));border-radius:9px;transition:width 1.6s cubic-bezier(.2,.7,.2,1)}
-
-/* planos */
-.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:46px;text-align:left}
 @media(max-width:900px){.plans{grid-template-columns:1fr}}
-.plan{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:32px 28px;display:flex;flex-direction:column;transition:transform .3s,border-color .3s}
-.plan:hover{transform:translateY(-6px);border-color:rgba(212,255,58,.4)}
-.plan.hot{background:var(--lime);color:#0B0C0B;border-color:var(--lime)}
-.plan .pn{font:500 12px var(--mono);letter-spacing:.14em;text-transform:uppercase;opacity:.7}
-.plan h3{font-size:44px;margin:12px 0 4px}
-.plan .pr{font:700 15px var(--sans);opacity:.75}
-.plan ul{list-style:none;margin:24px 0 28px;display:grid;gap:10px;font-size:15px}
+.plan{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:32px 28px;display:flex;flex-direction:column;transition:transform .3s,border-color .3s}
+.plan:hover{transform:translateY(-6px);border-color:rgba(245,197,24,.45)}
+.plan.hot{border:2px solid var(--y);position:relative}
+.plan.hot::before{content:'MAIS ESCOLHIDO';position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:var(--y);color:#0A0A0A;font:700 12px var(--cond);letter-spacing:.14em;padding:5px 12px;border-radius:3px}
+.plan .pn{font:600 13px var(--cond);letter-spacing:.14em;text-transform:uppercase;color:var(--y)}
+.plan h3{font-size:38px;margin:10px 0 4px}
+.plan .pr{color:var(--muted);font-size:14px}
+.plan ul{list-style:none;margin:22px 0 28px;display:grid;gap:10px;font-size:15px}
 .plan li{display:flex;gap:10px}
-.plan li::before{content:'✦';color:var(--lime)}
-.plan.hot li::before{color:#0B0C0B}
+.plan li::before{content:'✓';color:var(--y);font-weight:700}
 .plan .btn{margin-top:auto;justify-content:center}
-.plan.hot .btn{background:#0B0C0B;color:var(--lime)}
-.hot-tag{align-self:flex-start;background:#0B0C0B;color:var(--lime);font:500 11px var(--mono);letter-spacing:.12em;padding:6px 10px;border-radius:999px;margin-bottom:16px}
 
-/* depoimentos */
-.deps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.deps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:46px;text-align:left}
 @media(max-width:900px){.deps{grid-template-columns:1fr}}
-.dep{border:1px dashed rgba(255,255,255,.18);border-radius:22px;padding:28px;display:flex;flex-direction:column;gap:18px}
-.dep .stars{color:var(--lime);letter-spacing:3px}
-.dep p{font-size:17px;color:#D8DAD3}
+.dep{border:1px dashed rgba(255,255,255,.16);border-radius:8px;padding:26px;display:flex;flex-direction:column;gap:16px}
+.dep .st{color:var(--y);letter-spacing:3px}
+.dep p{color:#D8D8D3}
 .dep .who{margin-top:auto;display:flex;align-items:center;gap:12px;font-size:14px;color:var(--muted)}
-.dep .av{width:40px;height:40px;border-radius:50%;background:var(--bg-2);border:1px solid var(--line);display:grid;place-items:center;font:400 18px var(--display);color:var(--lime)}
-.note{margin-top:20px;font-size:13px;color:var(--muted)}
+.dep .av{width:40px;height:40px;border-radius:50%;background:var(--bg-2);border:1px solid var(--line);display:grid;place-items:center;font:700 16px var(--cond);color:var(--y)}
+.note{margin-top:18px;font-size:13px;color:var(--muted)}
 
-/* faq */
-.faq{max-width:860px}
+.faq{max-width:820px;margin:60px auto 0;text-align:left}
 .fq{border-top:1px solid var(--line)}
 .fq:last-child{border-bottom:1px solid var(--line)}
-.fq button{all:unset;cursor:pointer;width:100%;display:flex;justify-content:space-between;gap:20px;padding:24px 0;font:600 19px var(--sans)}
-.fq button i{font-style:normal;color:var(--lime);transition:transform .3s;font-size:24px;line-height:1}
+.fq button{all:unset;cursor:pointer;width:100%;display:flex;justify-content:space-between;gap:20px;padding:22px 0;font:600 18px var(--cond);letter-spacing:.03em;text-transform:uppercase}
+.fq button i{font-style:normal;color:var(--y);transition:transform .3s;font-size:24px;line-height:1}
 .fq.op button i{transform:rotate(45deg)}
 .fq .a{display:grid;grid-template-rows:0fr;transition:grid-template-rows .4s}
 .fq.op .a{grid-template-rows:1fr}
 .fq .a>div{overflow:hidden;color:var(--muted)}
-.fq .a p{padding-bottom:24px}
+.fq .a p{padding-bottom:22px}
 
-/* cta */
-.cta{position:relative;border-radius:32px;overflow:hidden;padding:clamp(48px,8vw,100px) clamp(28px,6vw,80px);isolation:isolate}
-.cta img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(1) brightness(.35);z-index:-2}
-.cta::after{content:'';position:absolute;inset:0;background:linear-gradient(100deg,rgba(11,12,11,.92) 30%,rgba(11,12,11,.3)),radial-gradient(60% 80% at 100% 100%,rgba(212,255,58,.25),transparent 60%);z-index:-1}
-.cta h2{max-width:760px}
-.cta .row{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}
+.cta{position:relative;border-radius:10px;overflow:hidden;padding:clamp(44px,7vw,86px) clamp(28px,5vw,70px);isolation:isolate;background:#151515}
+.cta img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;filter:grayscale(.5) brightness(.5)}
+.cta::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,10,10,.95) 35%,rgba(10,10,10,.35));z-index:-1}
+.cta h2{max-width:620px}
+.cta .row{display:flex;gap:26px;align-items:center;flex-wrap:wrap;margin-top:28px}
 
-footer{padding:60px 0 100px;border-top:1px solid var(--line);margin-top:clamp(80px,11vw,140px);color:var(--muted);font-size:14px}
-footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}
+.info{border-top:1px solid var(--line);background:var(--bg-2);margin-top:clamp(80px,10vw,120px)}
+.info .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.inf{display:flex;gap:14px;padding:30px 20px;border-left:1px solid var(--line)}
+.inf:first-child{border-left:0;padding-left:0}
+.inf svg{width:24px;height:24px;flex:none;color:var(--y);stroke:currentColor;fill:none;stroke-width:1.8}
+.inf h4{font-size:14px;letter-spacing:.08em}
+.inf p{color:var(--muted);font-size:14px;margin-top:4px;line-height:1.5}
+@media(max-width:900px){.info .wrap{grid-template-columns:1fr 1fr}.inf{border-left:0;padding-left:0}}
+@media(max-width:520px){.info .wrap{grid-template-columns:1fr}.inf{padding:18px 0}}
+footer{padding:26px 0 96px;color:var(--muted);font-size:13px;border-top:1px solid var(--line)}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 footer b{color:var(--txt)}
 
-.wa-fab{position:fixed;right:18px;bottom:18px;z-index:60;width:60px;height:60px;border-radius:50%;background:var(--lime);display:grid;place-items:center;box-shadow:0 12px 30px -8px rgba(212,255,58,.5);transition:transform .25s}
+.wa-fab{position:fixed;right:18px;bottom:18px;z-index:60;width:58px;height:58px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 12px 28px -8px rgba(37,211,102,.55);transition:transform .25s}
 .wa-fab:hover{transform:scale(1.08)}
 .wa-fab svg{width:28px;height:28px}
-.demo{position:fixed;left:16px;bottom:16px;z-index:70;font:600 10.5px var(--sans);letter-spacing:.2em;text-transform:uppercase;padding:9px 13px;border-radius:999px;background:var(--txt);color:#0B0C0B}
+.demo{position:fixed;left:16px;bottom:16px;z-index:70;font:600 11px var(--cond);letter-spacing:.2em;text-transform:uppercase;padding:9px 13px;border-radius:999px;background:var(--y);color:#0A0A0A}
 
-.rv{opacity:0;transform:translateY(28px);transition:opacity .9s,transform .9s cubic-bezier(.2,.7,.2,1)}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .9s,transform .9s cubic-bezier(.2,.7,.2,1)}
 .rv.in{opacity:1;transform:none}
 .d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.hero h1 .row>span{transform:none}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv,.fade{opacity:1;transform:none}.hero h1 .r>span{transform:none}}
 img.err{opacity:0}
 </style>
 </head>
@@ -237,242 +251,216 @@ img.err{opacity:0}
 
 <div id="ld" aria-hidden="true">
   <div class="ld-in">
-    <div class="ld-word"><span>F</span><span>O</span><span>R</span><span>J</span><span>A</span></div>
-    <div class="ld-bar"><i></i></div>
-    <div class="ld-pc" id="ldpc">AQUECENDO · 0%</div>
+    <div class="ld-db"><b></b><b></b><b></b><b></b><b></b></div>
+    <div class="ld-t">STUDIO <span>FORJA</span></div>
+    <div class="ld-bar"><i id="ldb"></i></div>
+    <div class="ld-pc" id="ldpc">0%</div>
   </div>
 </div>
 
 <header class="nav" id="nav">
   <div class="wrap">
-    <a href="#" class="logo"><b>F</b>Studio Forja</a>
+    <a href="#" class="logo" aria-label="Studio Forja">
+      <svg viewBox="0 0 34 34"><rect x="2" y="10" width="5" height="14" rx="1.5" fill="#F5C518"/><rect x="8" y="6" width="5" height="22" rx="1.5" fill="#F5C518"/><rect x="13" y="15.5" width="8" height="3" fill="#F5F5F2"/><rect x="21" y="6" width="5" height="22" rx="1.5" fill="#F5C518"/><rect x="27" y="10" width="5" height="14" rx="1.5" fill="#F5C518"/></svg>
+      <span><b>STUDIO <span>FORJA</span></b><small>PERSONAL TRAINER</small></span>
+    </a>
     <ul>
+      <li><a href="#" class="on">Início</a></li>
       <li><a href="#programas">Programas</a></li>
-      <li><a href="#metodo">Método</a></li>
-      <li><a href="#janeiro">Turma de janeiro</a></li>
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#janeiro">Janeiro</a></li>
       <li><a href="#planos">Planos</a></li>
+      <li><a href="#contato">Contato</a></li>
     </ul>
-    <a class="btn btn-l js-wa" data-msg="Oi! Vim pelo site e quero agendar uma aula experimental.">Aula grátis</a>
+    <a class="btn btn-y js-wa" data-msg="Oi! Vim pelo site e quero agendar uma aula experimental.">Aula grátis</a>
   </div>
 </header>
 
 <section class="hero">
-  <div class="hero-bg"><img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=2000&q=70" alt="" onerror="this.classList.add('err')"></div>
-  <div class="badge-jan" aria-hidden="true">
-    <svg viewBox="0 0 150 150"><defs><path id="c" d="M75,75 m-60,0 a60,60 0 1,1 120,0 a60,60 0 1,1 -120,0"/></defs><text font-family="JetBrains Mono" font-size="10.5" letter-spacing="3.2" fill="#F2F3EE"><textPath href="#c">TURMA DE JANEIRO · VAGAS LIMITADAS · </textPath></text></svg>
-    <b>JAN<small>2027</small></b>
-  </div>
+  <div class="hero-photo"><img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=1800&q=75" alt="Personal trainer treinando com halteres" onerror="this.classList.add('err')"></div>
+  <div class="disk"><div><b>JAN</b><span>turma nova</span></div></div>
   <div class="wrap">
-    <span class="tag">Personal trainer · Tatuapé, SP</span>
-    <h1><span class="row"><span>Treino feito</span></span><span class="row"><span>pra <span class="l">você</span>,</span></span><span class="row"><span>não pra todos.</span></span></h1>
-    <div class="hero-foot">
-      <p>Acompanhamento individual do aquecimento ao último exercício, com treino montado pro seu objetivo, sua rotina e o seu corpo.</p>
-      <div class="hero-ctas">
-        <a class="btn btn-l js-wa" data-msg="Oi! Quero agendar minha aula experimental gratuita.">Agendar aula experimental <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-        <a class="btn btn-g" href="#quiz">Descobrir meu plano</a>
-      </div>
-    </div>
-  </div>
-  <div class="strip">
-    <div class="wrap">
-      <div class="st"><b><span class="cnt" data-to="8">0</span><em>+</em></b><span>anos treinando alunos</span></div>
-      <div class="st"><b><span class="cnt" data-to="300">0</span><em>+</em></b><span>alunos acompanhados</span></div>
-      <div class="st"><b>1<em>:</em>1</b><span>atendimento individual</span></div>
-      <div class="st"><b>5<em>,</em>0</b><span>nota no Google</span></div>
+    <div class="hero-pre fade">Construa força.<br>Construa confiança.</div>
+    <h1><span class="r"><span>Seja sua</span></span><span class="r"><span class="y">melhor versão</span></span></h1>
+    <div class="rule"></div>
+    <p class="sub fade f2">Treino individual com quem acompanha cada repetição, monta o plano pro seu objetivo e te cobra pra você não desistir.</p>
+    <div class="hero-ctas fade f3">
+      <a class="btn btn-y js-wa" data-msg="Oi! Quero agendar minha aula experimental gratuita.">Agendar aula grátis <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a class="btn btn-play" href="#quiz"><i><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></i>Descobrir meu treino</a>
     </div>
   </div>
 </section>
 
-<div class="mq" aria-hidden="true"><div class="mq-t">
-  <span>Emagrecimento</span><span>Hipertrofia</span><span>Condicionamento</span><span>Sem dor</span><span>Terceira idade</span><span>Pós-parto</span>
-  <span>Emagrecimento</span><span>Hipertrofia</span><span>Condicionamento</span><span>Sem dor</span><span>Terceira idade</span><span>Pós-parto</span>
-</div></div>
-
-<section id="programas">
+<div class="feats">
   <div class="wrap">
-    <div class="sec-head">
-      <div>
-        <span class="tag rv">Programas</span>
-        <h2 class="rv">Escolha o seu <span class="l">objetivo</span></h2>
-      </div>
-      <p class="lead rv">Toque em um programa pra conversar direto no WhatsApp sobre ele.</p>
+    <div class="box rv">
+      <div class="ft"><svg viewBox="0 0 48 48"><rect x="4" y="16" width="6" height="16" rx="2"/><rect x="10" y="12" width="6" height="24" rx="2"/><path d="M16 24h16"/><rect x="32" y="12" width="6" height="24" rx="2"/><rect x="38" y="16" width="6" height="16" rx="2"/></svg><div><h4>Equipamento completo</h4><p>Aparelhos e pesos livres pra todo tipo de treino.</p></div></div>
+      <div class="ft"><svg viewBox="0 0 48 48"><circle cx="24" cy="14" r="7"/><path d="M10 42c0-8 6-14 14-14s14 6 14 14"/><path d="M20 34l4 4 6-7"/></svg><div><h4>Profissional formado</h4><p>CREF ativo e anos de experiência com alunos.</p></div></div>
+      <div class="ft"><svg viewBox="0 0 48 48"><rect x="10" y="6" width="28" height="36" rx="3"/><path d="M17 16h14M17 24h14M17 32h8"/></svg><div><h4>Plano sob medida</h4><p>Treino montado pro seu objetivo e sua rotina.</p></div></div>
+      <div class="ft"><svg viewBox="0 0 48 48"><circle cx="15" cy="16" r="5"/><circle cx="33" cy="16" r="5"/><circle cx="24" cy="13" r="6"/><path d="M6 36c0-6 4-10 9-10M42 36c0-6-4-10-9-10M13 40c0-7 5-12 11-12s11 5 11 12"/></svg><div><h4>Acompanhamento real</h4><p>Correção na hora e suporte pelo WhatsApp.</p></div></div>
     </div>
+  </div>
+</div>
+
+<section class="progs-sec" id="programas">
+  <div class="wrap center">
+    <span class="eyebrow rv">Nossos programas</span>
+    <h2 class="rv">Treine. Foque. <em>Conquiste.</em></h2>
     <div class="progs">
-      <a class="pg rv js-wa" data-msg="Oi! Tenho interesse no programa de Emagrecimento."><img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?auto=format&fit=crop&w=900&q=70" alt="" onerror="this.classList.add('err')"><div class="pg-in"><span class="pg-n">01</span><div><h3>Emagrecimento</h3><p>Treino de força + condicionamento, com metas por mês e reavaliação a cada 30 dias.</p><span class="go">Quero esse →</span></div></div></a>
-      <a class="pg rv d1 js-wa" data-msg="Oi! Tenho interesse no programa de Hipertrofia."><img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=900&q=70" alt="" onerror="this.classList.add('err')"><div class="pg-in"><span class="pg-n">02</span><div><h3>Hipertrofia</h3><p>Periodização de carga, técnica corrigida de perto e progressão registrada treino a treino.</p><span class="go">Quero esse →</span></div></div></a>
-      <a class="pg rv d2 js-wa" data-msg="Oi! Tenho dor/lesão e quero treinar com segurança."><img src="https://images.unsplash.com/photo-1599058917212-d750089bc07e?auto=format&fit=crop&w=900&q=70" alt="" onerror="this.classList.add('err')"><div class="pg-in"><span class="pg-n">03</span><div><h3>Treino sem dor</h3><p>Pra quem tem dor no joelho, lombar ou ombro e quer voltar a treinar com segurança.</p><span class="go">Quero esse →</span></div></div></a>
-      <a class="pg rv d3 js-wa" data-msg="Oi! Quero saber do treino para 50+."><img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?auto=format&fit=crop&w=900&q=70" alt="" onerror="this.classList.add('err')"><div class="pg-in"><span class="pg-n">04</span><div><h3>50+ ativo</h3><p>Força, equilíbrio e mobilidade pra ter autonomia no dia a dia, no seu ritmo.</p><span class="go">Quero esse →</span></div></div></a>
+      <article class="pg rv"><div class="pg-img"><img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=800&q=70" alt="Treino de força" loading="lazy" onerror="this.classList.add('err')"></div><div class="pg-b"><svg viewBox="0 0 32 32"><rect x="3" y="11" width="4" height="10" rx="1"/><rect x="7" y="8" width="4" height="16" rx="1"/><path d="M11 16h10"/><rect x="21" y="8" width="4" height="16" rx="1"/><rect x="25" y="11" width="4" height="10" rx="1"/></svg><div><h3>Hipertrofia</h3><p>Ganho de massa com carga progressiva e técnica corrigida de perto.</p><a class="link js-wa" data-msg="Oi! Quero saber do programa de Hipertrofia.">Saiba mais</a></div></div></article>
+      <article class="pg rv d1"><div class="pg-img"><img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?auto=format&fit=crop&w=800&q=70" alt="Treino de emagrecimento" loading="lazy" onerror="this.classList.add('err')"></div><div class="pg-b"><svg viewBox="0 0 32 32"><path d="M16 3c2 5 8 8 8 15a8 8 0 0 1-16 0c0-4 2-6 3-8 1 3 3 4 3 4 0-4 0-8 2-11z"/></svg><div><h3>Emagrecimento</h3><p>Força + condicionamento, com meta por mês e reavaliação.</p><a class="link js-wa" data-msg="Oi! Quero saber do programa de Emagrecimento.">Saiba mais</a></div></div></article>
+      <article class="pg rv d2"><div class="pg-img"><img src="https://images.unsplash.com/photo-1599058917212-d750089bc07e?auto=format&fit=crop&w=800&q=70" alt="Treino funcional" loading="lazy" onerror="this.classList.add('err')"></div><div class="pg-b"><svg viewBox="0 0 32 32"><circle cx="19" cy="5" r="2.5"/><path d="M12 30l4-9 4 4v5M8 14l5-3 6 1 3 5 4 1M16 21l-2-8"/></svg><div><h3>Funcional</h3><p>Mobilidade, resistência e disposição pro dia a dia.</p><a class="link js-wa" data-msg="Oi! Quero saber do treino Funcional.">Saiba mais</a></div></div></article>
+      <article class="pg rv d3"><div class="pg-img"><img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=800&q=70" alt="Mobilidade e treino sem dor" loading="lazy" onerror="this.classList.add('err')"></div><div class="pg-b"><svg viewBox="0 0 32 32"><path d="M16 28C9 24 4 19 4 12a6 6 0 0 1 12-2 6 6 0 0 1 12 2c0 7-5 12-12 16z"/></svg><div><h3>Treino sem dor</h3><p>Pra quem tem dor no joelho, lombar ou ombro e quer voltar com segurança.</p><a class="link js-wa" data-msg="Oi! Tenho dor/lesão e quero treinar com segurança.">Saiba mais</a></div></div></article>
     </div>
   </div>
 </section>
 
-<section class="quiz-sec" id="quiz">
-  <div class="wrap quiz-grid">
-    <div>
-      <span class="tag rv">Teste rápido · 20 segundos</span>
-      <h2 class="rv">Qual treino <span class="o">combina</span> com você?</h2>
-      <p class="lead rv">Responda 3 perguntas e veja o plano indicado. No fim, é só mandar o resultado pelo WhatsApp.</p>
+<section id="sobre">
+  <div class="wrap about">
+    <div class="about-img rv">
+      <img src="https://images.unsplash.com/photo-1540497077202-7c8a3999166f?auto=format&fit=crop&w=1400&q=70" alt="Espaço do studio" loading="lazy" onerror="this.classList.add('err')">
+      <div class="about-badge"><b class="cnt" data-to="8">0</b><span>anos de studio</span></div>
     </div>
-    <div class="quiz rv d1" id="qz">
-      <div class="q-body">
-        <div class="q-step"><span id="qn">PERGUNTA 1 DE 3</span><span>⏱ 20s</span></div>
-        <div class="q-prog"><i id="qp"></i></div>
-        <div class="q-title" id="qt"></div>
-        <div class="q-opts" id="qo"></div>
-      </div>
-      <div class="q-res" id="qr">
-        <span class="tag">Seu plano indicado</span>
-        <h3 id="rt"></h3>
-        <p id="rd"></p>
-        <ul id="rl"></ul>
-        <a class="btn btn-l" id="rb" target="_blank" rel="noopener">Mandar resultado no WhatsApp</a><button class="reset" id="rr">refazer</button>
-      </div>
+    <div>
+      <span class="eyebrow rv">Sobre o studio</span>
+      <h2 class="rv">Mais que uma academia,<br><em>um treino só seu.</em></h2>
+      <p class="t rv">No Studio Forja, você não é mais um na fila do aparelho. Cada aluno tem horário marcado, treino próprio e alguém do lado do começo ao fim, seja pra emagrecer, ganhar massa ou voltar a treinar sem dor.</p>
+      <ul class="checks rv">
+        <li>Hora marcada, sem fila</li><li>Avaliação física inicial</li><li>Reavaliação todo mês</li><li>Suporte pelo WhatsApp</li>
+      </ul>
+      <a class="btn btn-y rv js-wa" data-msg="Oi! Quero conhecer o studio.">Conhecer o studio <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
     </div>
   </div>
-</section>
-
-<section id="metodo">
-  <div class="wrap met">
-    <div class="met-img rv">
-      <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=1100&q=70" alt="Personal trainer acompanhando aluno" onerror="this.classList.add('err')">
-      <div class="met-chip"><i class="pulse"></i><div><b>Treino de hoje registrado</b><span>Carga +2,5 kg no agachamento</span></div></div>
-    </div>
-    <div>
-      <span class="tag rv">O método</span>
-      <h2 class="rv">Do primeiro dia <span class="l">ao resultado</span></h2>
-      <div class="steps">
-        <div class="step rv"><b>01</b><div><h4>Avaliação completa</h4><p>Postura, mobilidade, histórico de dores e o que você quer conquistar.</p></div></div>
-        <div class="step rv d1"><b>02</b><div><h4>Plano sob medida</h4><p>Treino montado pra sua rotina: 2, 3 ou 5 vezes por semana.</p></div></div>
-        <div class="step rv d2"><b>03</b><div><h4>Acompanhamento 1:1</h4><p>Correção de cada movimento e carga ajustada na hora.</p></div></div>
-        <div class="step rv d3"><b>04</b><div><h4>Reavaliação mensal</h4><p>Medidas, fotos e cargas comparadas pra ver a evolução de verdade.</p></div></div>
-      </div>
+  <div class="wrap" style="margin-top:80px">
+    <div class="stats rv">
+      <div class="stat"><b><span class="cnt" data-to="300">0</span><em>+</em></b><span>alunos acompanhados</span></div>
+      <div class="stat"><b>1<em>:</em>1</b><span>treino individual</span></div>
+      <div class="stat"><b><span class="cnt" data-to="94">0</span></b><span>avaliações no Google</span></div>
+      <div class="stat"><b>5<em>,</em>0</b><span>nota no Google</span></div>
     </div>
   </div>
 </section>
 
 <section class="jan" id="janeiro">
-  <div class="wrap">
-    <span class="tag rv">Turma de janeiro</span>
-    <h2 class="rv">Comece 2027 <span class="l">já treinando</span>, não só prometendo.</h2>
-    <div class="cd rv" id="cd">
-      <div><b id="cdd">00</b><span>dias</span></div>
-      <div><b id="cdh">00</b><span>horas</span></div>
-      <div><b id="cdm">00</b><span>min</span></div>
-      <div><b id="cds">00</b><span>seg</span></div>
+  <div class="wrap jan-box">
+    <div>
+      <span class="eyebrow rv">Turma de janeiro</span>
+      <h2 class="rv">Comece 2027 <em>já treinando,</em> não só prometendo.</h2>
+      <p class="lead rv">Os horários de janeiro lotam primeiro. Garanta o seu agora e comece o ano com avaliação, plano e treino marcado.</p>
+      <div class="cd rv">
+        <div><b id="cdd">00</b><span>dias</span></div>
+        <div><b id="cdh">00</b><span>horas</span></div>
+        <div><b id="cdm">00</b><span>min</span></div>
+        <div><b id="cds">00</b><span>seg</span></div>
+      </div>
+      <div class="vagas rv" id="vagas">
+        <div class="vagas-top"><span>Horários de janeiro preenchidos</span><b>9 DE 12</b></div>
+        <div class="vagas-bar"><i id="vb"></i></div>
+      </div>
+      <a class="btn btn-y rv js-wa" data-msg="Oi! Quero garantir meu horário na turma de janeiro.">Garantir meu horário <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
     </div>
-    <div class="vagas rv">
-      <div class="vagas-top"><span>Horários de janeiro preenchidos</span><b>9 de 12</b></div>
-      <div class="vagas-bar"><i id="vb"></i></div>
+    <div class="quiz rv d1" id="quiz">
+      <div class="q-body">
+        <div class="q-step"><span id="qn">PERGUNTA 1 DE 3</span><span>20 SEGUNDOS</span></div>
+        <div class="q-prog"><i id="qp"></i></div>
+        <div class="q-title" id="qt"></div>
+        <div class="q-opts" id="qo"></div>
+      </div>
+      <div class="q-res" id="qr">
+        <span class="eyebrow">Seu treino indicado</span>
+        <h3 id="rt"></h3>
+        <p id="rd"></p>
+        <ul id="rl"></ul>
+        <a class="btn btn-y" id="rb" target="_blank" rel="noopener">Mandar no WhatsApp</a><button class="reset" id="rr">refazer</button>
+      </div>
     </div>
-    <a class="btn btn-l rv js-wa" data-msg="Oi! Quero garantir meu horário na turma de janeiro.">Garantir meu horário</a>
   </div>
 </section>
 
-<section id="planos">
-  <div class="wrap">
-    <div class="sec-head">
-      <div>
-        <span class="tag rv">Planos</span>
-        <h2 class="rv">Escolha sua <span class="o">frequência</span></h2>
-      </div>
-      <p class="lead rv">Valores ilustrativos de exemplo. No site real entram os preços do studio.</p>
-    </div>
+<section id="planos" style="padding-top:40px">
+  <div class="wrap center">
+    <span class="eyebrow rv">Planos</span>
+    <h2 class="rv">Escolha sua <em>frequência</em></h2>
+    <p class="lead rv">Valores de exemplo. No site real entram os preços do studio.</p>
     <div class="plans">
-      <div class="plan rv"><span class="pn">Start</span><h3>2x semana</h3><span class="pr">a partir de R$ 000/mês</span><ul><li>Avaliação inicial</li><li>Treino 1:1 de 60 min</li><li>Reavaliação mensal</li></ul><a class="btn btn-g js-wa" data-msg="Oi! Quero saber do plano 2x por semana.">Quero esse</a></div>
-      <div class="plan hot rv d1"><span class="hot-tag">MAIS ESCOLHIDO</span><span class="pn">Evolução</span><h3>3x semana</h3><span class="pr">a partir de R$ 000/mês</span><ul><li>Tudo do Start</li><li>Treino extra pra casa</li><li>Suporte no WhatsApp</li><li>Relatório de evolução</li></ul><a class="btn js-wa" data-msg="Oi! Quero saber do plano 3x por semana.">Quero esse</a></div>
-      <div class="plan rv d2"><span class="pn">Total</span><h3>5x semana</h3><span class="pr">a partir de R$ 000/mês</span><ul><li>Tudo do Evolução</li><li>Horário fixo garantido</li><li>Parceria com nutricionista</li></ul><a class="btn btn-g js-wa" data-msg="Oi! Quero saber do plano 5x por semana.">Quero esse</a></div>
+      <div class="plan rv"><span class="pn">Start</span><h3>2x por semana</h3><span class="pr">a partir de R$ 000/mês</span><ul><li>Avaliação inicial</li><li>Treino individual de 60 min</li><li>Reavaliação mensal</li></ul><a class="btn btn-o js-wa" data-msg="Oi! Quero saber do plano 2x por semana.">Quero esse</a></div>
+      <div class="plan hot rv d1"><span class="pn">Evolução</span><h3>3x por semana</h3><span class="pr">a partir de R$ 000/mês</span><ul><li>Tudo do Start</li><li>Treino extra pra casa</li><li>Suporte no WhatsApp</li><li>Relatório de evolução</li></ul><a class="btn btn-y js-wa" data-msg="Oi! Quero saber do plano 3x por semana.">Quero esse</a></div>
+      <div class="plan rv d2"><span class="pn">Total</span><h3>5x por semana</h3><span class="pr">a partir de R$ 000/mês</span><ul><li>Tudo do Evolução</li><li>Horário fixo garantido</li><li>Parceria com nutricionista</li></ul><a class="btn btn-o js-wa" data-msg="Oi! Quero saber do plano 5x por semana.">Quero esse</a></div>
     </div>
   </div>
 </section>
 
 <section style="padding-top:0">
-  <div class="wrap">
-    <div class="sec-head">
-      <div>
-        <span class="tag rv">Alunos</span>
-        <h2 class="rv">Quem treina <span class="l">aqui</span></h2>
-      </div>
-    </div>
+  <div class="wrap center">
+    <span class="eyebrow rv">Alunos</span>
+    <h2 class="rv">Quem treina <em>aqui</em></h2>
     <div class="deps">
-      <div class="dep rv"><span class="stars">★★★★★</span><p>Aqui entra uma avaliação real do Google do studio, com o nome do aluno.</p><div class="who"><span class="av">A</span>Nome do aluno · Google</div></div>
-      <div class="dep rv d1"><span class="stars">★★★★★</span><p>Aqui entra uma avaliação real do Google do studio, com o nome do aluno.</p><div class="who"><span class="av">B</span>Nome do aluno · Google</div></div>
-      <div class="dep rv d2"><span class="stars">★★★★★</span><p>Aqui entra uma avaliação real do Google do studio, com o nome do aluno.</p><div class="who"><span class="av">C</span>Nome do aluno · Google</div></div>
+      <div class="dep rv"><span class="st">★★★★★</span><p>Aqui entra uma avaliação real do Google do studio, com o nome do aluno.</p><div class="who"><span class="av">A</span>Nome do aluno · Google</div></div>
+      <div class="dep rv d1"><span class="st">★★★★★</span><p>Aqui entra uma avaliação real do Google do studio, com o nome do aluno.</p><div class="who"><span class="av">B</span>Nome do aluno · Google</div></div>
+      <div class="dep rv d2"><span class="st">★★★★★</span><p>Aqui entra uma avaliação real do Google do studio, com o nome do aluno.</p><div class="who"><span class="av">C</span>Nome do aluno · Google</div></div>
     </div>
     <p class="note">No site real, essas avaliações vêm do perfil do Google do studio.</p>
-  </div>
-</section>
-
-<section style="padding-top:0">
-  <div class="wrap faq">
-    <span class="tag rv">Dúvidas</span>
-    <h2 class="rv" style="margin-bottom:40px">Perguntas <span class="o">frequentes</span></h2>
-    <div class="fq"><button>Nunca treinei. Posso começar? <i>+</i></button><div class="a"><div><p>Pode, e é o melhor jeito de começar: com alguém corrigindo cada movimento desde o primeiro dia.</p></div></div></div>
-    <div class="fq"><button>Tenho dor no joelho/lombar. E aí? <i>+</i></button><div class="a"><div><p>A avaliação mapeia isso antes de qualquer carga. O treino é adaptado e, se precisar, a gente trabalha junto com seu fisioterapeuta ou médico.</p></div></div></div>
-    <div class="fq"><button>A aula experimental é grátis mesmo? <i>+</i></button><div class="a"><div><p>Sim. Você conhece o studio, faz uma avaliação rápida e treina com acompanhamento, sem compromisso.</p></div></div></div>
-    <div class="fq"><button>Quais horários vocês atendem? <i>+</i></button><div class="a"><div><p>De segunda a sexta, das 6h às 21h, e sábado de manhã. Os horários de janeiro costumam lotar primeiro.</p></div></div></div>
+    <div class="faq">
+      <div class="fq"><button>Nunca treinei. Posso começar? <i>+</i></button><div class="a"><div><p>Pode, e é o melhor jeito de começar: com alguém corrigindo cada movimento desde o primeiro dia.</p></div></div></div>
+      <div class="fq"><button>Tenho dor no joelho ou na lombar. E aí? <i>+</i></button><div class="a"><div><p>A avaliação mapeia isso antes de qualquer carga. O treino é adaptado e, se precisar, a gente conversa com seu fisioterapeuta ou médico.</p></div></div></div>
+      <div class="fq"><button>A aula experimental é grátis mesmo? <i>+</i></button><div class="a"><div><p>Sim. Você conhece o studio, faz uma avaliação rápida e treina com acompanhamento, sem compromisso.</p></div></div></div>
+      <div class="fq"><button>Quais horários vocês atendem? <i>+</i></button><div class="a"><div><p>De segunda a sexta, das 6h às 21h, e sábado de manhã. Os horários de janeiro costumam lotar primeiro.</p></div></div></div>
+    </div>
   </div>
 </section>
 
 <div class="wrap">
   <div class="cta rv">
-    <img src="https://images.unsplash.com/photo-1549060279-7e168fcee0c2?auto=format&fit=crop&w=1800&q=70" alt="" onerror="this.classList.add('err')">
-    <span class="tag">Aula experimental gratuita</span>
-    <h2>Seu primeiro treino <span class="l">é por nossa conta.</span></h2>
+    <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1800&q=70" alt="" loading="lazy" onerror="this.classList.add('err')">
+    <span class="eyebrow">Aula experimental gratuita</span>
+    <h2>Seu primeiro treino <em>é por nossa conta.</em></h2>
     <div class="row">
-      <a class="btn btn-l js-wa" data-msg="Oi! Quero agendar minha aula experimental gratuita.">Agendar pelo WhatsApp</a>
-      <a class="btn btn-g" href="#quiz">Fazer o teste</a>
+      <a class="btn btn-y js-wa" data-msg="Oi! Quero agendar minha aula experimental gratuita.">Agendar pelo WhatsApp <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a class="btn btn-play" href="#quiz"><i><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></i>Fazer o teste</a>
     </div>
   </div>
 </div>
 
-<footer>
+<div class="info" id="contato">
   <div class="wrap">
-    <div><b>Studio Forja</b> · Personal Trainer<br>Rua Exemplo, 000 · Tatuapé, São Paulo · CREF 000000-G/SP</div>
-    <div>Seg a sex 6h–21h · Sáb 8h–12h<br>Site feito pela <b>YE Studios</b></div>
+    <div class="inf"><svg viewBox="0 0 24 24"><path d="M12 22s7-6.5 7-12a7 7 0 0 0-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><div><h4>Endereço</h4><p>Rua Exemplo, 000<br>Tatuapé · São Paulo</p></div></div>
+    <div class="inf"><svg viewBox="0 0 24 24"><path d="M5 3h4l2 5-3 2a12 12 0 0 0 6 6l2-3 5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg><div><h4>WhatsApp</h4><p>(11) 90000-0000</p></div></div>
+    <div class="inf"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg><div><h4>Instagram</h4><p>@studioforja</p></div></div>
+    <div class="inf"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><h4>Horários</h4><p>Seg a sex: 6h às 21h<br>Sábado: 8h às 12h</p></div></div>
   </div>
-</footer>
+</div>
+<footer><div class="wrap"><span><b>Studio Forja</b> · Personal Trainer · CREF 000000-G/SP</span><span>Site feito pela <b>YE Studios</b></span></div></footer>
 
-<a class="wa-fab js-wa" data-msg="Oi! Vim pelo site do Studio Forja." aria-label="Falar no WhatsApp"><svg viewBox="0 0 24 24" fill="#0B0C0B"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 2.5 1 3 .8 3.6.8.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg></a>
+<a class="wa-fab js-wa" data-msg="Oi! Vim pelo site do Studio Forja." aria-label="Falar no WhatsApp"><svg viewBox="0 0 24 24" fill="#fff"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 2.5 1 3 .8 3.6.8.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg></a>
 <div class="demo">Exemplo · YE Studios</div>
 
 <script>
+const $=id=>document.getElementById(id);
 const waLink=m=>'https://wa.me/?text='+encodeURIComponent(m);
 document.querySelectorAll('.js-wa').forEach(a=>{a.href=waLink(a.dataset.msg);a.target='_blank';a.rel='noopener'});
 
-// loader
-(function(){const pc=document.getElementById('ldpc');let p=0;const t=setInterval(()=>{p=Math.min(100,p+Math.ceil(Math.random()*9));pc.textContent=(p<100?'AQUECENDO · ':'BORA · ')+p+'%';if(p>=100){clearInterval(t);setTimeout(()=>{document.getElementById('ld').classList.add('out');document.body.classList.add('loaded');counters()},250)}},55)})();
+(function(){let p=0;const t=setInterval(()=>{p=Math.min(100,p+Math.ceil(Math.random()*8));$('ldpc').textContent=p+'%';$('ldb').style.width=p+'%';if(p>=100){clearInterval(t);setTimeout(()=>{$('ld').classList.add('out');document.body.classList.add('loaded')},250)}},50)})();
 
-// nav
-const nav=document.getElementById('nav');addEventListener('scroll',()=>nav.classList.toggle('sc',scrollY>40),{passive:true});
+addEventListener('scroll',()=>$('nav').classList.toggle('sc',scrollY>40),{passive:true});
 
-// reveal
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.14});
+function count(el){const to=+el.dataset.to,s=performance.now();(function f(n){const k=Math.min(1,(n-s)/1600);el.textContent=Math.round(to*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(f)})(s)}
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');e.target.querySelectorAll('.cnt').forEach(count);if(e.target.id==='vagas')$('vb').style.width='75%';io.unobserve(e.target)}}),{threshold:.14});
 document.querySelectorAll('.rv').forEach(el=>io.observe(el));
 
-// counters
-function counters(){document.querySelectorAll('.cnt').forEach(el=>{const to=+el.dataset.to,s=performance.now();(function f(n){const k=Math.min(1,(n-s)/1600);el.textContent=Math.round(to*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(f)})(s)})}
+(function(){const end=new Date('2027-01-05T06:00:00-03:00');const pad=n=>String(n).padStart(2,'0');function tick(){const d=Math.max(0,end-Date.now())/1000;$('cdd').textContent=pad(Math.floor(d/86400));$('cdh').textContent=pad(Math.floor(d%86400/3600));$('cdm').textContent=pad(Math.floor(d%3600/60));$('cds').textContent=pad(Math.floor(d%60))}tick();setInterval(tick,1000)})();
 
-// vagas bar
-new IntersectionObserver((es,o)=>es.forEach(e=>{if(e.isIntersecting){document.getElementById('vb').style.width='75%';o.disconnect()}}),{threshold:.5}).observe(document.querySelector('.vagas'));
-
-// countdown to 5 Jan 2027
-(function(){const end=new Date('2027-01-05T06:00:00-03:00');const pad=n=>String(n).padStart(2,'0');function tick(){let d=Math.max(0,end-Date.now())/1000;document.getElementById('cdd').textContent=pad(Math.floor(d/86400));document.getElementById('cdh').textContent=pad(Math.floor(d%86400/3600));document.getElementById('cdm').textContent=pad(Math.floor(d%3600/60));document.getElementById('cds').textContent=pad(Math.floor(d%60))}tick();setInterval(tick,1000)})();
-
-// quiz
 const Q=[
- {t:'Qual é o seu principal objetivo?',o:[['Perder peso','em'],['Ganhar massa','hi'],['Treinar sem dor','sd'],['Mais disposição no dia a dia','50']]},
+ {t:'Qual é o seu principal objetivo?',o:[['Perder peso','em'],['Ganhar massa','hi'],['Treinar sem dor','sd'],['Mais disposição','fu']]},
  {t:'Quantas vezes por semana você consegue treinar?',o:[['2 vezes','2x'],['3 vezes','3x'],['5 vezes','5x']]},
  {t:'Como está sua rotina de treino hoje?',o:[['Parado(a) há um tempo','zero'],['Treino sozinho(a), sem resultado','solo'],['Já treino, quero evoluir','evo']]}
 ];
-const R={em:['Emagrecimento','Força + condicionamento, com meta por mês e reavaliação a cada 30 dias.'],hi:['Hipertrofia','Progressão de carga registrada e técnica corrigida de perto.'],sd:['Treino sem dor','Começa pela avaliação de postura e mobilidade, carga só quando for seguro.'],'50':['50+ ativo','Força, equilíbrio e mobilidade pra ter mais disposição e autonomia.']};
+const R={em:['Emagrecimento','Força + condicionamento, com meta por mês e reavaliação a cada 30 dias.'],hi:['Hipertrofia','Progressão de carga registrada e técnica corrigida de perto.'],sd:['Treino sem dor','Começa pela avaliação de postura e mobilidade; carga só quando for seguro.'],fu:['Funcional','Mobilidade, resistência e disposição pro dia a dia.']};
 let step=0,ans=[];
-const qt=document.getElementById('qt'),qo=document.getElementById('qo'),qn=document.getElementById('qn'),qp=document.getElementById('qp');
-function render(){qn.textContent='PERGUNTA '+(step+1)+' DE 3';qp.style.width=((step+1)/3*100)+'%';qt.textContent=Q[step].t;qo.innerHTML='';Q[step].o.forEach(([l,v])=>{const b=document.createElement('button');b.textContent=l;b.onclick=()=>{ans.push([l,v]);step++;step<3?render():result()};qo.appendChild(b)})}
-function result(){const g=R[ans[0][1]];document.querySelector('.q-body').style.display='none';const r=document.getElementById('qr');r.classList.add('on');document.getElementById('rt').textContent=g[0];document.getElementById('rd').textContent=g[1];const plano={'2x':'Plano Start (2x semana)','3x':'Plano Evolução (3x semana)','5x':'Plano Total (5x semana)'}[ans[1][1]];document.getElementById('rl').innerHTML='<li>'+plano+'</li><li>Começa com avaliação completa gratuita</li><li>'+(ans[2][1]==='zero'?'Adaptação nas primeiras 2 semanas':ans[2][1]==='solo'?'Correção de técnica desde o 1º treino':'Periodização pra sair do platô')+'</li>';document.getElementById('rb').href=waLink('Oi! Fiz o teste no site. Resultado: '+g[0]+', '+plano+'. Objetivo: '+ans[0][0]+'. Hoje: '+ans[2][0]+'. Quero agendar minha aula experimental!')}
-document.getElementById('rr').onclick=()=>{step=0;ans=[];document.getElementById('qr').classList.remove('on');document.querySelector('.q-body').style.display='';render()};
+function render(){$('qn').textContent='PERGUNTA '+(step+1)+' DE 3';$('qp').style.width=((step+1)/3*100)+'%';$('qt').textContent=Q[step].t;const qo=$('qo');qo.innerHTML='';Q[step].o.forEach(([l,v])=>{const b=document.createElement('button');b.textContent=l;b.onclick=()=>{ans.push([l,v]);step++;step<3?render():result()};qo.appendChild(b)})}
+function result(){const g=R[ans[0][1]];document.querySelector('.q-body').style.display='none';$('qr').classList.add('on');$('rt').textContent=g[0];$('rd').textContent=g[1];const plano={'2x':'Plano Start (2x por semana)','3x':'Plano Evolução (3x por semana)','5x':'Plano Total (5x por semana)'}[ans[1][1]];$('rl').innerHTML='<li>'+plano+'</li><li>Começa com avaliação gratuita</li><li>'+(ans[2][1]==='zero'?'Adaptação nas 2 primeiras semanas':ans[2][1]==='solo'?'Correção de técnica desde o 1º treino':'Periodização pra sair do platô')+'</li>';$('rb').href=waLink('Oi! Fiz o teste no site. Resultado: '+g[0]+', '+plano+'. Hoje: '+ans[2][0]+'. Quero agendar minha aula experimental!')}
+$('rr').onclick=()=>{step=0;ans=[];$('qr').classList.remove('on');document.querySelector('.q-body').style.display='';render()};
 render();
 
-// faq
 document.querySelectorAll('.fq button').forEach(b=>b.onclick=()=>b.parentElement.classList.toggle('op'));
 </script>
 </body>
