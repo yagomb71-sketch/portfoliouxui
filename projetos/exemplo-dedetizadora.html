@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Barreira Dedetização · Controle de Pragas na Zona Leste — Exemplo YE Studios</title>
+<title>Prado Dedetização · Vila Formosa e Zona Leste — Exemplo YE Studios</title>
 <meta name="description" content="Orçamento de dedetização em 3 cliques, direto no WhatsApp. Exemplo de site feito pela YE Studios.">
 <meta name="robots" content="noindex">
-<meta property="og:title" content="Barreira Dedetização — Exemplo YE Studios">
+<meta property="og:title" content="Prado Dedetização — Exemplo YE Studios">
 <meta property="og:description" content="Orçamento em 3 cliques direto no WhatsApp. Exemplo de site feito pela YE Studios.">
 <meta property="og:image" content="https://images.unsplash.com/photo-1628177142898-93e36e4e3a50?w=1200&h=630&fit=crop&q=60">
 <meta property="og:type" content="website">
@@ -77,7 +77,7 @@ h2 em{font-style:normal;background:linear-gradient(transparent 60%,var(--lime) 6
 @keyframes fade{from{opacity:0;transform:translateY(8px)}}
 .qs p{font:700 16px var(--head);margin-bottom:12px}
 .opts{display:grid;grid-template-columns:1fr 1fr;gap:9px}
-.opt{display:flex;align-items:center;gap:10px;border:1.5px solid var(--line);background:#fff;border-radius:12px;padding:12px;font:600 14.5px var(--sans);color:var(--ink);cursor:pointer;text-align:left;transition:border-color .15s,background .15s}
+.opt{display:flex;align-items:center;justify-content:center;gap:10px;border:1.5px solid var(--line);background:#fff;border-radius:12px;padding:12px;font:600 14.5px var(--sans);color:var(--ink);cursor:pointer;text-align:left;transition:border-color .15s,background .15s}
 .opt:hover{border-color:var(--lime2)}
 .opt.on{border-color:var(--g);background:#F2FAD9}
 .opt em{font-style:normal;font-size:20px}
@@ -115,7 +115,7 @@ h2 em{font-style:normal;background:linear-gradient(transparent 60%,var(--lime) 6
 /* business */
 .biz{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:40px}
 .biz div{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px}
-.biz b{display:block;font:800 18px var(--head);margin:10px 0 4px}
+.biz b{display:block;font:800 18px var(--head);margin:0 0 6px}
 .biz span{font-size:14px;color:var(--muted)}
 .biz i{font-size:26px;font-style:normal}
 /* steps */
@@ -124,6 +124,9 @@ h2 em{font-style:normal;background:linear-gradient(transparent 60%,var(--lime) 6
 .step::before{content:attr(data-n);position:absolute;top:0;left:0;width:42px;height:42px;border-radius:12px;background:var(--lime);display:grid;place-items:center;font:800 18px var(--head)}
 .step h3{font-size:19px;margin-bottom:6px}
 .step p{font-size:14.5px;color:var(--muted)}
+.about{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:center}
+.about img{border-radius:20px;aspect-ratio:4/3;object-fit:cover;width:100%}
+@media (max-width:980px){.about{grid-template-columns:1fr}}
 /* reviews */
 .revs{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
 .rev{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px}
@@ -171,12 +174,12 @@ footer b{color:#fff}
 </head>
 <body>
 
-<div class="top"><i></i>Atendendo hoje na Zona Leste · resposta no WhatsApp em até 15 min</div>
+<div class="top"><i></i>Ainda temos horários essa semana · atendemos sábado de manhã</div>
 <header class="nav">
   <div class="wrap">
     <a href="#" class="logo">
       <svg viewBox="0 0 40 40" fill="none"><path d="M20 3l14 5v10c0 9-6 16-14 19C12 34 6 27 6 18V8z" fill="#C4F03A"/><path d="M14 20l4 4 8-9" stroke="#0D2B20" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      <span><b>Barreira</b><small>DEDETIZAÇÃO</small></span>
+      <span><b>Prado</b><small>DEDETIZAÇÃO</small></span>
     </a>
     <ul>
       <li><a href="#pragas">Pragas</a></li>
@@ -191,43 +194,42 @@ footer b{color:#fff}
 <section class="hero" id="orcamento">
   <div class="wrap">
     <div>
-      <span class="tag">☀️ Verão chegou: baratas e escorpiões em alta</span>
-      <h1>Barata, rato ou cupim? <span>A gente resolve.</span></h1>
-      <p class="sub">Dedetização com garantia, produtos aprovados pela Anvisa e seguros pra crianças e pets. Orçamento em 3 cliques, direto no WhatsApp.</p>
+      <span class="tag">Desde 2009 na Zona Leste</span>
+      <h1>Dedetização na Zona Leste <span>com garantia por escrito</span>.</h1>
+      <p class="sub">Barata, rato, cupim, escorpião e caixa d'água. Empresa de família, com licença da Vigilância Sanitária e produtos registrados na Anvisa.</p>
       <div class="ctas">
         <a href="#" class="btn btn-lime js-wa" data-msg="Olá! Vim pelo site e preciso de uma dedetização.">Falar no WhatsApp
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-        <a href="#pragas" class="btn btn-line">Ver pragas que tratamos</a>
+        <a href="#pragas" class="btn btn-line">Ver serviços</a>
       </div>
       <div class="proof">
-        <div class="faces"><i style="background:#C4F03A">M</i><i style="background:#FFD7A8">R</i><i style="background:#BFE3FF">A</i><i style="background:#F8C4D6">L</i></div>
         <div><span class="stars">★★★★★</span><br><b>4,9 no Google</b> · 240 avaliações</div>
       </div>
     </div>
 
     <div class="quote rv" id="quote">
-      <div class="q-top"><h3>Orçamento rápido</h3><span id="qstep">Passo 1 de 3</span></div>
+      <div class="q-top"><h3>Pedir orçamento</h3><span id="qstep">Passo 1 de 3</span></div>
       <div class="prog"><u id="qprog"></u></div>
 
       <div class="qs on" data-s="0">
         <p>Qual é o problema?</p>
         <div class="opts" data-k="praga">
-          <button class="opt" data-v="Baratas"><em>🪳</em>Baratas</button>
-          <button class="opt" data-v="Ratos"><em>🐀</em>Ratos</button>
-          <button class="opt" data-v="Cupins"><em>🪵</em>Cupins</button>
-          <button class="opt" data-v="Escorpiões"><em>🦂</em>Escorpiões</button>
-          <button class="opt" data-v="Mosquitos / dengue"><em>🦟</em>Mosquitos</button>
-          <button class="opt" data-v="Formigas"><em>🐜</em>Formigas</button>
+          <button class="opt" data-v="Baratas">Baratas</button>
+          <button class="opt" data-v="Ratos">Ratos</button>
+          <button class="opt" data-v="Cupins">Cupins</button>
+          <button class="opt" data-v="Escorpiões">Escorpiões</button>
+          <button class="opt" data-v="Mosquitos / dengue">Mosquitos</button>
+          <button class="opt" data-v="Formigas">Formigas</button>
         </div>
       </div>
 
       <div class="qs" data-s="1">
         <p>Onde é o serviço?</p>
         <div class="opts" data-k="imovel">
-          <button class="opt" data-v="Casa"><em>🏠</em>Casa</button>
-          <button class="opt" data-v="Apartamento"><em>🏢</em>Apartamento</button>
-          <button class="opt" data-v="Comércio / restaurante"><em>🍽️</em>Comércio</button>
-          <button class="opt" data-v="Condomínio"><em>🏘️</em>Condomínio</button>
+          <button class="opt" data-v="Casa">Casa</button>
+          <button class="opt" data-v="Apartamento">Apartamento</button>
+          <button class="opt" data-v="Comércio / restaurante">Comércio</button>
+          <button class="opt" data-v="Condomínio">Condomínio</button>
         </div>
       </div>
 
@@ -235,16 +237,16 @@ footer b{color:#fff}
         <p>Bairro e urgência</p>
         <input class="field" id="bairro" placeholder="Seu bairro (ex.: Tatuapé)" autocomplete="off">
         <div class="opts" data-k="urg">
-          <button class="opt" data-v="Hoje / urgente"><em>⚡</em>Hoje</button>
-          <button class="opt" data-v="Esta semana"><em>📅</em>Esta semana</button>
+          <button class="opt" data-v="Hoje / urgente">Hoje</button>
+          <button class="opt" data-v="Esta semana">Esta semana</button>
         </div>
         <div class="q-sum" id="qsum" style="margin-top:14px"></div>
         <a href="#" class="btn btn-dark" id="qbtn">Receber orçamento no WhatsApp
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-        <p class="disc">Sem compromisso. Você recebe o valor antes da visita.</p>
+        <p class="disc">Sem compromisso. A gente passa o valor antes de ir.</p>
       </div>
 
-      <div class="q-nav"><button class="back" id="qback" style="visibility:hidden">← Voltar</button><span style="font-size:13px;color:var(--muted)">Leva 10 segundos</span></div>
+      <div class="q-nav"><button class="back" id="qback" style="visibility:hidden">← Voltar</button><span style="font-size:13px;color:var(--muted)">Respondemos pelo WhatsApp</span></div>
     </div>
   </div>
 </section>
@@ -260,14 +262,14 @@ footer b{color:#fff}
 
 <section id="pragas">
   <div class="wrap">
-    <div class="rv"><span class="eyebrow">O que tratamos</span><h2>Pra cada praga,<br>um <em>tratamento certo</em>.</h2></div>
+    <div class="rv"><span class="eyebrow">Serviços</span><h2>O que a gente <em>faz</em></h2></div>
     <div class="pests">
-      <div class="pest rv"><div class="em">🪳</div><h3>Baratas<span class="hot">Verão</span></h3><p>Gel e pulverização nos pontos de abrigo. Resultado em poucos dias, sem cheiro forte.</p><a href="#" class="js-wa" data-msg="Olá! Quero orçamento de dedetização contra baratas.">Pedir orçamento</a></div>
-      <div class="pest rv"><div class="em">🐀</div><h3>Ratos</h3><p>Desratização com iscas seguras em porta-iscas lacrados e vedação das entradas.</p><a href="#" class="js-wa" data-msg="Olá! Quero orçamento de desratização.">Pedir orçamento</a></div>
-      <div class="pest rv"><div class="em">🪵</div><h3>Cupins</h3><p>Inspeção gratuita e tratamento de madeira, móveis e estrutura antes que o estrago aumente.</p><a href="#" class="js-wa" data-msg="Olá! Quero uma inspeção de cupins.">Pedir inspeção</a></div>
-      <div class="pest rv"><div class="em">🦂</div><h3>Escorpiões<span class="hot">Verão</span></h3><p>Controle em ralos, caixas de esgoto e entulho. Atenção redobrada em casas com crianças.</p><a href="#" class="js-wa" data-msg="Olá! Encontrei escorpião e preciso de controle.">Pedir orçamento</a></div>
-      <div class="pest rv"><div class="em">🦟</div><h3>Mosquitos e dengue</h3><p>Tratamento de focos e barreira química no quintal pra temporada de chuvas.</p><a href="#" class="js-wa" data-msg="Olá! Quero orçamento de controle de mosquitos.">Pedir orçamento</a></div>
-      <div class="pest rv"><div class="em">💧</div><h3>Caixa d'água</h3><p>Limpeza e higienização com laudo, obrigatória a cada 6 meses em condomínios e comércios.</p><a href="#" class="js-wa" data-msg="Olá! Quero orçamento de limpeza de caixa d'água.">Pedir orçamento</a></div>
+      <div class="pest rv"><h3>Baratas<span class="hot">Mais procurado</span></h3><p>Gel nos cantos e pulverização onde precisa. Na maioria das casas nem precisa sair.</p><a href="#" class="js-wa" data-msg="Olá! Quero orçamento de dedetização contra baratas.">Pedir orçamento</a></div>
+      <div class="pest rv"><h3>Ratos</h3><p>Iscas em porta-iscas fechados, longe de criança e pet, e a gente mostra por onde eles estão entrando.</p><a href="#" class="js-wa" data-msg="Olá! Quero orçamento de desratização.">Pedir orçamento</a></div>
+      <div class="pest rv"><h3>Cupins</h3><p>A visita pra ver se é cupim mesmo não tem custo. Tratamos móveis, portas, rodapé e telhado.</p><a href="#" class="js-wa" data-msg="Olá! Quero uma inspeção de cupins.">Pedir inspeção</a></div>
+      <div class="pest rv"><h3>Escorpiões</h3><p>Tratamento em ralos, caixas de esgoto e quintal. No calor é o que mais chamam a gente.</p><a href="#" class="js-wa" data-msg="Olá! Encontrei escorpião e preciso de controle.">Pedir orçamento</a></div>
+      <div class="pest rv"><h3>Mosquitos e dengue</h3><p>Aplicação no quintal e nos focos de água parada, pra época de chuva.</p><a href="#" class="js-wa" data-msg="Olá! Quero orçamento de controle de mosquitos.">Pedir orçamento</a></div>
+      <div class="pest rv"><h3>Caixa d'água</h3><p>Limpeza com laudo. Condomínio e comércio precisam fazer a cada 6 meses.</p><a href="#" class="js-wa" data-msg="Olá! Quero orçamento de limpeza de caixa d'água.">Pedir orçamento</a></div>
     </div>
   </div>
 </section>
@@ -276,11 +278,11 @@ footer b{color:#fff}
   <div class="wrap">
     <div class="summer rv">
       <div class="txt">
-        <span class="eyebrow" style="color:var(--lime)">Temporada de verão</span>
-        <h2 style="color:#fff;margin-top:12px">Calor e chuva trazem as pragas pra dentro de casa.</h2>
-        <p class="lead">Dezembro e janeiro são os meses com mais chamados. Quem trata antes passa as festas tranquilo.</p>
-        <ul><li>Agenda de dezembro com horários aos sábados</li><li>Aplicação rápida: você volta pra casa em 2 a 4 horas</li><li>Retorno grátis se a praga voltar no prazo da garantia</li></ul>
-        <a href="#orcamento" class="btn btn-lime">Garantir meu horário</a>
+        <span class="eyebrow" style="color:var(--lime)">Dezembro</span>
+        <h2 style="color:#fff;margin-top:12px">No calor a procura aumenta bastante</h2>
+        <p class="lead">Dezembro e janeiro são os meses mais cheios pra gente. Se puder, agenda antes pra não ficar sem horário perto das festas.</p>
+        <ul><li>Atendemos sábado de manhã</li><li>Quando precisa sair de casa, são umas 3 horas</li><li>Se a praga voltar dentro da garantia, a gente volta sem cobrar</li></ul>
+        <a href="#orcamento" class="btn btn-lime">Ver horários</a>
       </div>
       <img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?w=1100&q=70" alt="Cozinha limpa e organizada" loading="lazy">
     </div>
@@ -289,12 +291,12 @@ footer b{color:#fff}
 
 <section id="empresas" style="padding-top:0">
   <div class="wrap">
-    <div class="rv"><span class="eyebrow">Para empresas</span><h2>Contrato mensal com<br><em>certificado e laudo</em>.</h2><p class="lead">Restaurante, condomínio e escola precisam de controle contínuo e documentação em dia pra fiscalização. A gente cuida disso.</p></div>
+    <div class="rv"><span class="eyebrow">Empresas e condomínios</span><h2>Contrato mensal com <em>certificado</em></h2><p class="lead">Atendemos restaurantes, condomínios e escolas com visita todo mês e o certificado que a Vigilância pede na fiscalização.</p></div>
     <div class="biz">
-      <div class="rv"><i>🍽️</i><b>Restaurantes</b><span>Certificado pra Vigilância Sanitária e visitas programadas.</span></div>
-      <div class="rv"><i>🏘️</i><b>Condomínios</b><span>Áreas comuns, garagens, caixas d'água e atendimento a moradores.</span></div>
-      <div class="rv"><i>🏫</i><b>Escolas</b><span>Aplicação fora do horário de aula, com produtos de baixa toxicidade.</span></div>
-      <div class="rv"><i>🏭</i><b>Galpões e lojas</b><span>Controle de roedores e laudo técnico pra auditorias.</span></div>
+      <div class="rv"><b>Restaurantes</b><span>Certificado pra Vigilância Sanitária e visitas programadas.</span></div>
+      <div class="rv"><b>Condomínios</b><span>Áreas comuns, garagens, caixas d'água e atendimento a moradores.</span></div>
+      <div class="rv"><b>Escolas</b><span>Aplicação fora do horário de aula, com produtos de baixa toxicidade.</span></div>
+      <div class="rv"><b>Galpões e lojas</b><span>Controle de roedores e laudo técnico pra auditorias.</span></div>
     </div>
     <a href="#" class="btn btn-dark js-wa rv" style="margin-top:28px" data-msg="Olá! Quero um orçamento de contrato mensal de controle de pragas para minha empresa.">Pedir proposta pra empresa</a>
   </div>
@@ -302,25 +304,39 @@ footer b{color:#fff}
 
 <section id="como" style="padding-top:0">
   <div class="wrap">
-    <div class="rv"><span class="eyebrow">Como funciona</span><h2>Simples, rápido<br>e <em>sem sujeira</em>.</h2></div>
+    <div class="rv"><span class="eyebrow">Como funciona</span><h2>Como <em>funciona</em></h2></div>
     <div class="steps">
-      <div class="step rv" data-n="1"><h3>Orçamento no WhatsApp</h3><p>Conta o problema em 3 cliques e recebe o valor na hora.</p></div>
-      <div class="step rv" data-n="2"><h3>Visita agendada</h3><p>Técnico uniformizado, no horário combinado, inclusive aos sábados.</p></div>
-      <div class="step rv" data-n="3"><h3>Aplicação segura</h3><p>Produto certo pra praga certa. Você recebe as orientações por escrito.</p></div>
-      <div class="step rv" data-n="4"><h3>Garantia e retorno</h3><p>Se a praga voltar dentro da garantia, a gente volta sem custo.</p></div>
+      <div class="step rv" data-n="1"><h3>Você chama no WhatsApp</h3><p>Conta o que está aparecendo e onde. Se puder, manda uma foto.</p></div>
+      <div class="step rv" data-n="2"><h3>A gente passa o valor</h3><p>Na maioria dos casos dá pra passar o preço ali mesmo, sem visita.</p></div>
+      <div class="step rv" data-n="3"><h3>Aplicação</h3><p>No dia marcado. Você recebe por escrito o que foi aplicado e os cuidados.</p></div>
+      <div class="step rv" data-n="4"><h3>Garantia</h3><p>De 3 a 6 meses, dependendo da praga. Voltou, a gente volta.</p></div>
     </div>
   </div>
 </section>
 
 <section style="padding-top:0">
   <div class="wrap">
-    <div class="rv"><span class="eyebrow">Avaliações</span><h2>Quem chamou,<br><em>recomenda</em>.</h2>
+    <div class="about rv">
+      <img src="https://images.unsplash.com/photo-1628177142898-93e36e4e3a50?w=900&q=70" alt="Técnico com luvas aplicando produto" loading="lazy">
+      <div>
+        <span class="eyebrow">Quem somos</span>
+        <h2 style="margin-top:10px">Empresa de família, <em>desde 2009</em></h2>
+        <p class="lead">A Prado começou com o Seu José Prado atendendo a vizinhança da Vila Formosa. Hoje são 5 técnicos, todos registrados, e ele ainda faz questão de ir nas visitas de cupim.</p>
+        <p class="lead">Temos licença da Vigilância Sanitária (CMVS) e responsável técnico, e usamos só produtos registrados na Anvisa.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="rv"><span class="eyebrow">Avaliações</span><h2>O que os clientes escrevem no <em>Google</em></h2>
       <div class="gbadge"><svg width="26" height="26" viewBox="0 0 48 48"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg><b>4,9</b><span class="stars">★★★★★</span><small style="color:var(--muted)">240 avaliações</small></div>
     </div>
     <div class="revs">
-      <div class="rev rv"><span class="stars">★★★★★</span><p>“Apareceu escorpião no quintal e vieram no mesmo dia. Explicaram tudo e não voltou mais nenhum.”</p><div class="who"><i>M</i><div><b>Márcia L.</b><small>Casa · Vila Formosa</small></div></div></div>
-      <div class="rev rv"><span class="stars">★★★★★</span><p>“Fazemos o contrato mensal do restaurante com eles. Certificado sempre em dia e equipe pontual.”</p><div class="who"><i>R</i><div><b>Rafael T.</b><small>Restaurante · Mooca</small></div></div></div>
-      <div class="rev rv"><span class="stars">★★★★★</span><p>“Tenho dois gatos e fiquei com medo, mas me orientaram certinho. Acabaram as baratas e os gatos nem sentiram.”</p><div class="who"><i>A</i><div><b>Aline P.</b><small>Apartamento · Tatuapé</small></div></div></div>
+      <div class="rev rv"><span class="stars">★★★★★</span><p>Achei um escorpião no quintal num sábado e eles vieram no mesmo dia. Já faz 3 meses e não apareceu mais nenhum.</p><div class="who"><i style="background:#DCEBFF">M</i><div><b>Márcia Lopes</b><small>há 1 mês</small></div></div></div>
+      <div class="rev rv"><span class="stars">★★★★★</span><p>Usamos no restaurante faz uns 2 anos, todo mês. Nunca tivemos problema com a vigilância. O Seu José é muito atencioso.</p><div class="who"><i style="background:#FFE7C2">R</i><div><b>Rafael Teixeira</b><small>há 2 meses</small></div></div></div>
+      <div class="rev rv"><span class="stars">★★★★★</span><p>Tenho 2 gatos e tava com medo, mas me explicaram o que fazer antes e depois. As baratas sumiram em uns 5 dias</p><div class="who"><i style="background:#DFF5E3">A</i><div><b>Aline Pereira</b><small>há 3 semanas</small></div></div></div>
     </div>
   </div>
 </section>
@@ -328,7 +344,7 @@ footer b{color:#fff}
 <section style="padding-top:0">
   <div class="wrap center rv">
     <span class="eyebrow">Onde atendemos</span>
-    <h2>Toda a <em>Zona Leste</em> e região</h2>
+    <h2>Bairros que a gente <em>atende</em></h2>
     <div class="areas"><span>Tatuapé</span><span>Mooca</span><span>Penha</span><span>Vila Carrão</span><span>Vila Formosa</span><span>Aricanduva</span><span>Itaquera</span><span>São Mateus</span><span>Vila Prudente</span><span>Guarulhos</span><span>Santo André</span><span>+ consulte</span></div>
   </div>
 </section>
@@ -349,8 +365,8 @@ footer b{color:#fff}
 <section style="padding-top:0">
   <div class="wrap">
     <div class="cta rv">
-      <h2>Livre das pragas <em>antes das festas</em>.</h2>
-      <a href="#" class="btn btn-dark js-wa" data-msg="Olá! Quero agendar uma dedetização ainda em dezembro.">Agendar no WhatsApp
+      <h2>Chama no WhatsApp que a gente te passa um orçamento.</h2>
+      <a href="#" class="btn btn-dark js-wa" data-msg="Olá! Quero agendar uma dedetização ainda em dezembro.">Chamar no WhatsApp
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
     </div>
   </div>
@@ -358,7 +374,7 @@ footer b{color:#fff}
 
 <footer>
   <div class="wrap">
-    <div><b>Barreira Dedetização</b><br>Rua Exemplo, 200 · Vila Formosa · São Paulo/SP<br>Seg a Sáb 7h–20h · emergências 24h</div>
+    <div><b>Prado Dedetização</b><br>Av. Dr. Eduardo Cotching, 1180 · Vila Formosa · São Paulo/SP<br>Seg a Sex 7h–19h · Sáb 8h–13h</div>
     <div>Site de exemplo criado pela <b>YE Studios</b><br>ye-studios.com.br</div>
   </div>
 </footer>
