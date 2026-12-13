@@ -4,112 +4,143 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Eletricista Modelo · Eletricista em Penha — Prévia YE Studios</title>
-<meta name="description" content="Eletricista Modelo: eletricista em Penha, São Paulo. Chuveiro, disjuntor, quadro de luz, tomadas e emergências. Chame no WhatsApp. Prévia YE Studios.">
+<meta name="description" content="Eletricista Modelo: eletricista em Penha, São Paulo. Manutenção e instalação elétrica residencial e comercial. Solicite pelo WhatsApp. Prévia YE Studios.">
 <meta name="robots" content="noindex">
+<meta name="theme-color" content="#1F305A">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#F5F4EF;--card:#fff;--ink:#121826;--ink2:#1C2536;--muted:#5D6575;--y:#FFC21A;--y2:#FFF1C2;--line:rgba(18,24,38,.1);
---head:'Archivo',system-ui,sans-serif;--sans:'Inter',system-ui,sans-serif}
+:root{--navy:#1F305A;--navy2:#16233F;--blue:#2E6BE6;--y:#F5B400;--bg:#F4F6FA;--ink:#0F1B33;--muted:#5B677D;--line:#E2E7F0;--sans:'Inter',system-ui,sans-serif}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;overflow-x:clip}
-body{background:var(--bg);color:var(--ink);font:400 16px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+body{background:#fff;color:var(--ink);font:400 16px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration:none}
-.wrap{width:min(100% - 40px,1120px);margin-inline:auto}
-section{padding:clamp(64px,8vw,100px) 0}
-.kick{font:700 12px var(--head);letter-spacing:.2em;text-transform:uppercase;color:#A87A00}
-h1,h2,h3{font-family:var(--head);line-height:1.04;letter-spacing:-.02em}
-h2{font-size:clamp(30px,4.2vw,46px);font-weight:800;margin-top:10px}
-.lead{color:var(--muted);font-size:17px;max-width:560px;margin-top:12px}
+.wrap{width:min(100% - 40px,1140px);margin-inline:auto}
+section{padding:clamp(60px,8vw,96px) 0}
+.eyebrow{font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--blue)}
+h1,h2,h3{line-height:1.12;letter-spacing:-.02em;font-weight:800}
+h2{font-size:clamp(28px,3.6vw,40px);margin-top:8px}
+.lead{color:var(--muted);font-size:17px;max-width:600px;margin-top:12px}
 .center{text-align:center}.center .lead{margin-inline:auto}
-.btn{display:inline-flex;align-items:center;gap:10px;padding:16px 26px;border-radius:12px;font:700 15px var(--head);cursor:pointer;border:0;transition:transform .2s,box-shadow .2s}
-.btn-y{background:var(--y);color:var(--ink)}
-.btn-y:hover{transform:translateY(-2px);box-shadow:0 14px 30px -12px rgba(255,194,26,.7)}
-.btn-o{border:1.5px solid rgba(255,255,255,.3);color:#fff}
-.btn-o:hover{border-color:var(--y);color:var(--y)}
-.nav{position:fixed;top:0;left:0;right:0;z-index:50;background:rgba(18,24,38,.92);backdrop-filter:blur(10px);color:#fff}
-.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 24px;border-radius:10px;font:700 15px var(--sans);cursor:pointer;border:0;transition:transform .2s,box-shadow .2s}
+.btn-p{background:var(--blue);color:#fff}
+.btn-p:hover{transform:translateY(-2px);box-shadow:0 14px 28px -12px rgba(46,107,230,.6)}
+.btn-w{background:#25D366;color:#fff}
+.btn-w:hover{transform:translateY(-2px);box-shadow:0 14px 28px -12px rgba(37,211,102,.6)}
+.btn-g{background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.25)}
+.btn svg{width:18px;height:18px}
+.nav{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:70px}
 .logo{display:flex;align-items:center;gap:10px}
-.logo .bolt{width:34px;height:34px;border-radius:9px;background:var(--y);display:grid;place-items:center}
-.logo b{font:800 18px var(--head);display:block;line-height:1.1}
-.logo small{font:500 11px var(--sans);color:#AEB6C6;letter-spacing:.04em}
-.nav ul{display:flex;gap:26px;list-style:none;font-size:14px;font-weight:500;color:#D5DAE3}
-.nav ul a:hover{color:var(--y)}
+.logo .mk{width:36px;height:36px;border-radius:9px;background:var(--navy);display:grid;place-items:center;flex:none}
+.logo b{font-weight:800;font-size:17px;display:block;line-height:1.1;color:var(--navy)}
+.logo small{font-size:12px;color:var(--muted)}
+.nav ul{display:flex;gap:26px;list-style:none;font-size:14.5px;font-weight:500;color:var(--muted)}
+.nav ul a:hover{color:var(--navy)}
 .nav .btn{padding:10px 16px;font-size:14px}
 @media(max-width:900px){.nav ul{display:none}}
-.hero{background:var(--ink);color:#fff;padding:130px 0 80px;position:relative;overflow:hidden}
-.hero::after{content:'';position:absolute;right:-120px;top:60px;width:520px;height:520px;background:radial-gradient(circle,rgba(255,194,26,.22),transparent 65%);pointer-events:none}
-.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center;position:relative;z-index:1}
+.hero{background:linear-gradient(135deg,var(--navy) 0%,var(--navy2) 100%);color:#fff;padding:72px 0 0;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);background-size:44px 44px;pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;position:relative}
 @media(max-width:900px){.hero-grid{grid-template-columns:1fr}}
-.pill{display:inline-flex;align-items:center;gap:8px;background:rgba(255,194,26,.12);color:var(--y);border:1px solid rgba(255,194,26,.35);padding:7px 14px;border-radius:999px;font:600 13px var(--sans)}
-.pill i{width:8px;height:8px;border-radius:50%;background:#3DDC84;box-shadow:0 0 0 4px rgba(61,220,132,.2)}
-.hero h1{font-size:clamp(42px,6vw,74px);font-weight:900;margin:20px 0 18px}
-.hero h1 em{font-style:normal;color:var(--y)}
-.hero p.sub{color:#C3CAD6;font-size:18px;max-width:500px}
-.hero .btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
-.stars{margin-top:26px;font-size:14px;color:#AEB6C6}
-.stars b{color:var(--y);letter-spacing:2px;font-size:16px;margin-right:6px}
-.panel{background:var(--ink2);border:1px solid rgba(255,255,255,.08);border-radius:22px;padding:26px}
-.panel h3{font-size:15px;font-weight:700;color:#AEB6C6;letter-spacing:.06em;text-transform:uppercase;margin-bottom:16px}
-.panel ul{list-style:none;display:grid;gap:12px}
-.panel li{display:flex;gap:12px;align-items:flex-start;font-size:15.5px;color:#E6EAF0}
-.panel li span{flex:none;width:26px;height:26px;border-radius:8px;background:rgba(255,194,26,.14);display:grid;place-items:center;color:var(--y);font-weight:800;font-size:13px}
-.panel .big{display:flex;gap:26px;margin-top:22px;padding-top:20px;border-top:1px solid rgba(255,255,255,.08)}
-.panel .big b{display:block;font:900 32px var(--head);color:var(--y)}
-.panel .big small{color:#AEB6C6;font-size:13px}
-.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
+.hero h1{font-size:clamp(36px,5vw,58px);margin:14px 0 16px}
+.hero h1 span{color:var(--y)}
+.hero p.sub{color:#C9D3E6;font-size:18px;max-width:520px}
+.hero .btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.hero .eyebrow{color:var(--y)}
+.rating{display:flex;align-items:center;gap:10px;margin-top:24px;font-size:14px;color:#C9D3E6}
+.rating b{color:var(--y);letter-spacing:2px}
+.hcard{background:#fff;color:var(--ink);border-radius:18px;padding:24px;box-shadow:0 30px 60px -30px rgba(0,0,0,.5)}
+.hcard h3{font-size:16px;margin-bottom:14px;color:var(--navy)}
+.hcard ul{list-style:none;display:grid;gap:10px}
+.hcard li{display:flex;gap:10px;font-size:15px;align-items:center}
+.hcard li i{flex:none;width:22px;height:22px;border-radius:6px;background:#E8F0FE;color:var(--blue);display:grid;place-items:center;font-style:normal;font-weight:800;font-size:12px}
+.hcard .tel{margin-top:18px;padding-top:16px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+.trust{position:relative;margin-top:56px;background:rgba(255,255,255,.06);border-top:1px solid rgba(255,255,255,.1)}
+.trust .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.trust div{padding:22px 16px;border-right:1px solid rgba(255,255,255,.1)}
+.trust div:last-child{border-right:0}
+.trust b{display:block;font-size:20px;font-weight:800;color:#fff}
+.trust span{font-size:13px;color:#AFBBD2}
+@media(max-width:700px){.trust .wrap{grid-template-columns:1fr 1fr}.trust div:nth-child(2){border-right:0}.trust div:nth-child(-n+2){border-bottom:1px solid rgba(255,255,255,.1)}}
+.wiz{background:var(--bg)}
+.wgrid{display:grid;grid-template-columns:1.25fr .75fr;gap:24px;margin-top:36px;align-items:start}
+@media(max-width:900px){.wgrid{grid-template-columns:1fr}}
+.wbox{background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px}
+.steps{display:flex;gap:8px;margin-bottom:22px}
+.steps span{flex:1;height:5px;border-radius:9px;background:var(--line);transition:background .3s}
+.steps span.on{background:var(--blue)}
+.q{display:none}.q.on{display:block}
+.q h3{font-size:20px;margin-bottom:4px}
+.q p{color:var(--muted);font-size:14px;margin-bottom:16px}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:480px){.opts{grid-template-columns:1fr}}
+.opts button{all:unset;cursor:pointer;border:1.5px solid var(--line);border-radius:12px;padding:14px 16px;font-size:15px;font-weight:500;display:flex;gap:10px;align-items:center;transition:all .2s}
+.opts button:hover{border-color:var(--blue)}
+.opts button.on{border-color:var(--blue);background:#EEF4FF;color:var(--navy);font-weight:700}
+.q input{width:100%;padding:14px 16px;border:1.5px solid var(--line);border-radius:12px;font:inherit}
+.q input:focus{outline:0;border-color:var(--blue)}
+.wnav{display:flex;justify-content:space-between;margin-top:20px}
+.wnav .back{all:unset;cursor:pointer;color:var(--muted);font-size:14px;font-weight:600;padding:10px 0}
+.sum{background:var(--navy);color:#fff;border-radius:18px;padding:24px;position:sticky;top:90px}
+.sum h3{font-size:16px;margin-bottom:14px}
+.sum dl{display:grid;gap:10px;font-size:14px}
+.sum dt{color:#AFBBD2;font-size:12px;text-transform:uppercase;letter-spacing:.08em}
+.sum dd{font-weight:600;min-height:20px}
+.sum .btn{width:100%;margin-top:20px}
+.sum small{display:block;margin-top:10px;color:#AFBBD2;font-size:12px;text-align:center}
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:36px}
 @media(max-width:900px){.svc{grid-template-columns:1fr 1fr}}
 @media(max-width:560px){.svc{grid-template-columns:1fr}}
-.sc{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px;transition:transform .25s,border-color .25s}
-.sc:hover{transform:translateY(-4px);border-color:var(--y)}
-.sc .ic{width:44px;height:44px;border-radius:12px;background:var(--y2);display:grid;place-items:center;font-size:22px;margin-bottom:14px}
-.sc h3{font-size:20px;font-weight:800;margin-bottom:6px}
+.sc{border:1px solid var(--line);border-radius:16px;padding:24px;transition:transform .25s,box-shadow .25s,border-color .25s;background:#fff}
+.sc:hover{transform:translateY(-4px);box-shadow:0 20px 40px -24px rgba(31,48,90,.35);border-color:#C9D6EE}
+.sc .ic{width:46px;height:46px;border-radius:12px;background:#EEF4FF;display:grid;place-items:center;margin-bottom:14px}
+.sc .ic svg{width:24px;height:24px;stroke:var(--blue);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.sc h3{font-size:18px;margin-bottom:6px;color:var(--navy)}
 .sc p{color:var(--muted);font-size:14.5px}
-.book{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start}
-@media(max-width:900px){.book{grid-template-columns:1fr}}
-.form{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:28px;position:relative;box-shadow:0 30px 60px -40px rgba(18,24,38,.45)}
-.form::before{content:'ORÇAMENTO RÁPIDO';position:absolute;top:-12px;left:24px;background:var(--y);color:var(--ink);font:800 11px var(--head);letter-spacing:.14em;padding:5px 12px;border-radius:999px}
-.form label{display:block;font-size:13px;font-weight:600;margin:16px 0 8px}
-.chips{display:flex;flex-wrap:wrap;gap:8px}
-.chips button{all:unset;cursor:pointer;padding:9px 14px;border:1px solid var(--line);border-radius:10px;font-size:14px;transition:all .2s}
-.chips button:hover{border-color:var(--ink)}
-.chips button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
-.form input{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:10px;font:inherit;background:var(--bg)}
-.prev{margin-top:18px;background:var(--bg);border-radius:12px;padding:14px 16px;font-size:14px;color:var(--muted);border:1px dashed #E3C25A}
-.prev b{color:var(--ink)}
-.form .btn{width:100%;justify-content:center;margin-top:16px}
-.rules{list-style:none;display:grid;gap:12px;margin-top:24px}
-.rules li{display:flex;gap:12px;font-size:15px}
-.rules li::before{content:'✓';flex:none;width:22px;height:22px;border-radius:6px;background:var(--y);display:grid;place-items:center;font-weight:800;font-size:12px;margin-top:2px}
-.deps{background:#ECEAE2}
-.dgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px;text-align:left}
+.how{background:var(--bg)}
+.hgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:36px}
+@media(max-width:900px){.hgrid{grid-template-columns:1fr}}
+.hs{background:#fff;border:1px solid var(--line);border-radius:16px;padding:26px}
+.hs .n{width:38px;height:38px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font-weight:800;margin-bottom:14px}
+.hs h3{font-size:18px;margin-bottom:6px}
+.hs p{color:var(--muted);font-size:14.5px}
+.aud{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:30px}
+@media(max-width:700px){.aud{grid-template-columns:1fr 1fr}}
+.aud div{border:1px solid var(--line);border-radius:12px;padding:16px;font-weight:600;color:var(--navy);display:flex;align-items:center;gap:10px;text-align:left}
+.aud div::before{content:'';width:8px;height:8px;border-radius:50%;background:var(--y);flex:none}
+.deps{background:var(--bg)}
+.dgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:36px;text-align:left}
 @media(max-width:900px){.dgrid{grid-template-columns:1fr}}
-.dep{background:var(--card);border-radius:18px;padding:24px;display:flex;flex-direction:column;gap:12px}
-.dep .st{color:#E0A800;letter-spacing:3px}
-.dep p{font-size:16px;line-height:1.55}
+.dep{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:12px}
+.dep .st{color:var(--y);letter-spacing:3px}
+.dep p{font-size:15.5px}
 .dep .who{font-size:14px;color:var(--muted);font-weight:600;margin-top:auto}
-.faq{max-width:780px;margin:52px auto 0;text-align:left}
+.gbtn{display:inline-flex;margin-top:22px;border:1px solid var(--line);background:#fff;color:var(--navy)}
+.faq{max-width:780px;margin:40px auto 0;text-align:left}
 .fq{border-top:1px solid var(--line)}
 .fq:last-child{border-bottom:1px solid var(--line)}
-.fq button{all:unset;cursor:pointer;width:100%;display:flex;justify-content:space-between;gap:20px;padding:19px 0;font:600 17px var(--sans)}
-.fq button i{font-style:normal;transition:transform .3s;font-size:22px;line-height:1}
+.fq button{all:unset;cursor:pointer;width:100%;display:flex;justify-content:space-between;gap:20px;padding:19px 0;font-weight:600;font-size:17px}
+.fq button i{font-style:normal;color:var(--blue);transition:transform .3s;font-size:22px;line-height:1}
 .fq.op button i{transform:rotate(45deg)}
 .fq .a{display:grid;grid-template-rows:0fr;transition:grid-template-rows .35s}
 .fq.op .a{grid-template-rows:1fr}
 .fq .a>div{overflow:hidden;color:var(--muted)}
 .fq .a p{padding-bottom:18px}
-.contact{background:var(--ink);color:#E6EAF0}
-.contact .kick{color:var(--y)}
-.cgrid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:40px;margin-top:34px}
-@media(max-width:900px){.cgrid{grid-template-columns:1fr}}
-.contact h4{font:700 12px var(--head);letter-spacing:.18em;text-transform:uppercase;color:var(--y);margin-bottom:8px}
-.contact p{color:#AEB6C6}
-.foot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:56px;padding:22px 0 70px;border-top:1px solid rgba(255,255,255,.1);font-size:13px;color:#7F889A}
+.cta{background:linear-gradient(135deg,var(--navy),var(--navy2));color:#fff;text-align:center}
+.cta h2{font-size:clamp(28px,4vw,42px)}
+.cta p{color:#C9D3E6;margin-top:10px}
+.cta .btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:26px}
+footer{background:#0E1730;color:#AFBBD2;padding:44px 0 80px;font-size:14px}
+.fgrid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:32px}
+@media(max-width:800px){.fgrid{grid-template-columns:1fr}}
+footer h4{color:#fff;font-size:13px;text-transform:uppercase;letter-spacing:.1em;margin-bottom:10px}
+.fbot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;margin-top:34px;padding-top:20px;border-top:1px solid rgba(255,255,255,.08);font-size:13px}
 .wa-fab{position:fixed;right:18px;bottom:18px;z-index:60;width:58px;height:58px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 12px 28px -8px rgba(37,211,102,.55)}
 .wa-fab svg{width:28px;height:28px}
-.demo{position:fixed;left:16px;bottom:16px;z-index:70;font:700 11px var(--head);letter-spacing:.14em;text-transform:uppercase;padding:8px 13px;border-radius:999px;background:var(--y);color:var(--ink)}
-.rv{opacity:0;transform:translateY(22px);transition:opacity .8s,transform .8s cubic-bezier(.2,.7,.2,1)}
+.demo{position:fixed;left:16px;bottom:16px;z-index:70;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:8px 13px;border-radius:999px;background:var(--y);color:var(--ink)}
+.rv{opacity:0;transform:translateY(20px);transition:opacity .7s,transform .7s cubic-bezier(.2,.7,.2,1)}
 .rv.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}.rv{opacity:1;transform:none}}
 </style>
@@ -118,120 +149,176 @@ h2{font-size:clamp(30px,4.2vw,46px);font-weight:800;margin-top:10px}
 
 <header class="nav">
   <div class="wrap">
-    <a href="#" class="logo"><span class="bolt"><svg width="18" height="18" viewBox="0 0 24 24" fill="#121826"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg></span><span><b>Eletricista Modelo</b><small>Eletricista · Penha</small></span></a>
+    <a href="#" class="logo"><span class="mk"><svg width="18" height="18" viewBox="0 0 24 24" fill="#F5B400"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg></span><span><b>Eletricista Modelo</b><small>Eletricista · Penha</small></span></a>
     <ul>
+      <li><a href="#solicitar">Solicitar</a></li>
       <li><a href="#servicos">Serviços</a></li>
-      <li><a href="#orcamento">Orçamento</a></li>
+      <li><a href="#como">Como funciona</a></li>
       <li><a href="#avaliacoes">Avaliações</a></li>
-      <li><a href="#contato">Contato</a></li>
+      <li><a href="#duvidas">Dúvidas</a></li>
     </ul>
-    <a class="btn btn-y js-wa" data-msg="Olá! Vim pelo site e preciso de um eletricista.">WhatsApp</a>
+    <a class="btn btn-w js-wa" data-msg="Olá! Vim pelo site e preciso de um eletricista.">WhatsApp</a>
   </div>
 </header>
 
 <section class="hero">
   <div class="wrap hero-grid">
     <div>
-      <span class="pill"><i></i>Atendimento rápido em Penha</span>
-      <h1>Eletricista em Penha, <em>sem enrolação.</em></h1>
-      <p class="sub">Chuveiro, disjuntor, tomadas e quadro de luz. Manda o problema no WhatsApp e recebe o orçamento sem enrolação.</p>
+      <span class="eyebrow">Eletricista em Penha</span>
+      <h1>Energia segura, <span>serviço bem feito.</span></h1>
+      <p class="sub">Manutenção e instalação elétrica para casas, apartamentos e comércios. Orçamento rápido pelo WhatsApp.</p>
       <div class="btns">
-        <a class="btn btn-y js-wa" data-msg="Olá! Vim pelo site e preciso de um eletricista.">Chamar no WhatsApp →</a>
-        <a class="btn btn-o" href="#orcamento">Pedir orçamento</a>
+        <a class="btn btn-p" href="#solicitar">Solicitar atendimento →</a>
+        <a class="btn btn-w js-wa" data-msg="Olá! Vim pelo site e preciso de um eletricista.">Chamar no WhatsApp</a>
       </div>
-      <div class="stars"><b>★★★★★</b>5,0 no Google · 120 avaliações</div>
+      <div class="rating"><b>★★★★★</b>5,0 no Google · 120 avaliações</div>
     </div>
-    <div class="panel rv">
-      <h3>O que mais chamam a gente</h3>
+    <div class="hcard rv">
+      <h3>Atendimento residencial e comercial</h3>
       <ul>
-        <li><span>1</span>Chuveiro queimado ou trocar resistência</li>
-        <li><span>2</span>Disjuntor desarmando / sem luz</li>
-        <li><span>3</span>Tomada, interruptor e luminária</li>
-        <li><span>4</span>Quadro de luz e instalação nova</li>
+        <li><i>✓</i>Chuveiro e troca de resistência</li>
+        <li><i>✓</i>Disjuntor desarmando e falta de luz</li>
+        <li><i>✓</i>Tomadas, interruptores e iluminação</li>
+        <li><i>✓</i>Quadro de luz, DR e DPS</li>
+        <li><i>✓</i>Instalação elétrica completa</li>
       </ul>
-      <div class="big">
-        <div><b>5,0</b><small>nota no Google</small></div>
-        <div><b>120</b><small>avaliações</small></div>
+      <div class="tel">Segunda a sábado, das 7h às 19h</div>
+    </div>
+  </div>
+  <div class="trust">
+    <div class="wrap">
+      <div><b>5,0 ★</b><span>nota no Google</span></div>
+      <div><b>120</b><span>avaliações de clientes</span></div>
+      <div><b>Orçamento</b><span>pelo WhatsApp</span></div>
+      <div><b>Penha</b><span>e região</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="wiz" id="solicitar">
+  <div class="wrap">
+    <span class="eyebrow rv">Solicitação</span>
+    <h2 class="rv">Faça sua solicitação em menos de 1 minuto.</h2>
+    <p class="lead rv">Responda 4 perguntas rápidas e o pedido chega pronto no WhatsApp.</p>
+    <div class="wgrid">
+      <div class="wbox rv">
+        <div class="steps"><span class="on"></span><span></span><span></span><span></span></div>
+        <div class="q on" data-k="imovel">
+          <h3>1. Onde é o serviço?</h3><p>Escolha o tipo de imóvel.</p>
+          <div class="opts"><button>🏠 Casa</button><button>🏢 Apartamento</button><button>🏪 Comércio</button><button>🏬 Condomínio</button></div>
+        </div>
+        <div class="q" data-k="servico">
+          <h3>2. O que precisa?</h3><p>Escolha o serviço mais próximo.</p>
+          <div class="opts"><button>Chuveiro / resistência</button><button>Disjuntor / sem luz</button><button>Tomada / interruptor</button><button>Iluminação / ventilador</button><button>Quadro de luz</button><button>Instalação / reforma</button></div>
+        </div>
+        <div class="q" data-k="quando">
+          <h3>3. Pra quando?</h3><p>Assim fica mais fácil organizar a agenda.</p>
+          <div class="opts"><button>⚡ Urgente, hoje</button><button>Essa semana</button><button>Próximos dias</button><button>Só orçamento</button></div>
+        </div>
+        <div class="q" data-k="bairro">
+          <h3>4. Qual o seu bairro?</h3><p>Pra confirmar o atendimento na sua região.</p>
+          <input id="bairro" placeholder="Ex.: Penha">
+        </div>
+        <div class="wnav"><button class="back" id="back" style="visibility:hidden">← Voltar</button><button class="btn btn-p" id="next">Continuar →</button></div>
       </div>
+      <aside class="sum rv">
+        <h3>Resumo da solicitação</h3>
+        <dl>
+          <div><dt>Imóvel</dt><dd id="s-imovel">—</dd></div>
+          <div><dt>Serviço</dt><dd id="s-servico">—</dd></div>
+          <div><dt>Quando</dt><dd id="s-quando">—</dd></div>
+          <div><dt>Bairro</dt><dd id="s-bairro">—</dd></div>
+        </dl>
+        <a class="btn btn-w" id="send" target="_blank" rel="noopener">Enviar pelo WhatsApp</a>
+        <small>Dica: mande uma foto do problema junto.</small>
+      </aside>
     </div>
   </div>
 </section>
 
 <section id="servicos">
-  <div class="wrap center">
-    <span class="kick rv">Serviços</span>
-    <h2 class="rv">Do chuveiro ao quadro de luz.</h2>
-    <p class="lead rv">Residencial e comercial, com segurança e acabamento limpo.</p>
+  <div class="wrap">
+    <span class="eyebrow rv">Serviços</span>
+    <h2 class="rv">O que a gente resolve na sua instalação elétrica.</h2>
     <div class="svc">
-      <article class="sc rv"><div class="ic">🚿</div><h3>Chuveiro</h3><p>Troca de resistência, instalação de chuveiro novo e fiação adequada pra não queimar de novo.</p></article>
-      <article class="sc rv"><div class="ic">⚡</div><h3>Disjuntor e curto</h3><p>Disjuntor que desarma, queda de energia e curto-circuito: diagnóstico e solução.</p></article>
-      <article class="sc rv"><div class="ic">🔌</div><h3>Tomadas e interruptores</h3><p>Troca, mudança de lugar e tomada nova pra ar-condicionado, forno e micro-ondas.</p></article>
-      <article class="sc rv"><div class="ic">💡</div><h3>Iluminação</h3><p>Luminárias, lustres, spots, LED e ventilador de teto instalados do jeito certo.</p></article>
-      <article class="sc rv"><div class="ic">🧰</div><h3>Quadro de luz</h3><p>Troca e organização do quadro, DR e DPS pra proteger a casa e os aparelhos.</p></article>
-      <article class="sc rv"><div class="ic">🏠</div><h3>Instalação completa</h3><p>Reforma, casa nova ou comércio: fiação e instalação elétrica do zero.</p></article>
+      <article class="sc rv"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 4h16v4H4zM8 8v3m4-3v5m4-5v3M7 16l-1 3m6-3v4m5-4l1 3"/></svg></div><h3>Chuveiro</h3><p>Troca de resistência, chuveiro novo e fiação na bitola certa pra não queimar de novo.</p></article>
+      <article class="sc rv"><div class="ic"><svg viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg></div><h3>Disjuntor e curto</h3><p>Disjuntor desarmando, queda de energia e curto-circuito: diagnóstico e solução.</p></article>
+      <article class="sc rv"><div class="ic"><svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M10 9v2m4-2v2m-4 4h4"/></svg></div><h3>Tomadas e interruptores</h3><p>Troca, mudança de lugar e pontos novos pra ar-condicionado, forno e micro-ondas.</p></article>
+      <article class="sc rv"><div class="ic"><svg viewBox="0 0 24 24"><path d="M9 18h6m-5 3h4M12 3a6 6 0 0 0-4 10.5V16h8v-2.5A6 6 0 0 0 12 3z"/></svg></div><h3>Iluminação</h3><p>Luminárias, lustres, spots, fita de LED e ventilador de teto.</p></article>
+      <article class="sc rv"><div class="ic"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h2m4 0h2M8 11h2m4 0h2M8 15h8"/></svg></div><h3>Quadro de luz</h3><p>Troca e organização do quadro, DR e DPS pra proteger a casa e os aparelhos.</p></article>
+      <article class="sc rv"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></div><h3>Instalação completa</h3><p>Reforma, imóvel novo ou comércio: instalação elétrica do zero.</p></article>
     </div>
   </div>
 </section>
 
-<section id="orcamento" style="padding-top:0">
-  <div class="wrap book">
-    <div>
-      <span class="kick rv">Orçamento</span>
-      <h2 class="rv">Conta o problema e a gente já responde.</h2>
-      <p class="lead rv">Escolhe o serviço e quando precisa: o WhatsApp abre com a mensagem pronta.</p>
-      <ul class="rules rv">
-        <li>Segunda a sábado, das 7h às 19h</li>
-        <li>Orçamento pelo WhatsApp</li>
-        <li>Residencial e comercial</li>
-      </ul>
+<section class="how" id="como">
+  <div class="wrap">
+    <span class="eyebrow rv">Como funciona</span>
+    <h2 class="rv">Simples, do pedido ao serviço pronto.</h2>
+    <div class="hgrid">
+      <div class="hs rv"><div class="n">1</div><h3>Você manda o pedido</h3><p>Pelo formulário ou direto no WhatsApp, de preferência com foto do problema.</p></div>
+      <div class="hs rv"><div class="n">2</div><h3>Orçamento e horário</h3><p>A gente avalia, passa o valor e combina o melhor horário pra você.</p></div>
+      <div class="hs rv"><div class="n">3</div><h3>Serviço feito com segurança</h3><p>Execução limpa e organizada, testando tudo antes de ir embora.</p></div>
     </div>
-    <div class="form rv">
-      <label>Qual o serviço?</label>
-      <div class="chips" id="svc">
-        <button>Chuveiro</button><button>Disjuntor / sem luz</button><button>Tomada / interruptor</button><button>Iluminação</button><button>Quadro de luz</button><button>Outro</button>
-      </div>
-      <label>Pra quando?</label>
-      <div class="chips" id="qd">
-        <button class="on">Hoje</button><button>Essa semana</button><button>Só orçamento</button>
-      </div>
-      <label for="bairro">Seu bairro</label>
-      <input id="bairro" placeholder="Ex.: Penha">
-      <div class="prev">Sua mensagem vai assim: <b id="msg"></b></div>
-      <a class="btn btn-y" id="send" target="_blank" rel="noopener">Mandar no WhatsApp →</a>
+  </div>
+</section>
+
+<section>
+  <div class="wrap center">
+    <span class="eyebrow rv">Para quem</span>
+    <h2 class="rv">Casa, apartamento e comércio.</h2>
+    <div class="aud">
+      <div class="rv">Casas</div><div class="rv">Apartamentos</div><div class="rv">Lojas e comércio</div><div class="rv">Condomínios</div>
     </div>
   </div>
 </section>
 
 <section class="deps" id="avaliacoes">
   <div class="wrap center">
-    <span class="kick rv">Avaliações no Google</span>
+    <span class="eyebrow rv">Avaliações no Google</span>
     <h2 class="rv">Nota 5,0 com 120 avaliações</h2>
     <div class="dgrid">
       <div class="dep rv"><span class="st">★★★★★</span><p>“Aqui entra uma avaliação real do Google do cliente.”</p><span class="who">Cliente do Google</span></div>
       <div class="dep rv"><span class="st">★★★★★</span><p>“Aqui entra uma avaliação real do Google do cliente.”</p><span class="who">Cliente do Google</span></div>
       <div class="dep rv"><span class="st">★★★★★</span><p>“Aqui entra uma avaliação real do Google do cliente.”</p><span class="who">Cliente do Google</span></div>
     </div>
-    <p class="rv" style="margin-top:22px"><a class="btn" style="border:1.5px solid var(--line)" href="https://www.google.com/maps" target="_blank" rel="noopener">Ver todas no Google →</a></p>
+    <a class="btn gbtn rv" href="https://www.google.com/maps" target="_blank" rel="noopener">Ver todas no Google →</a>
+  </div>
+</section>
+
+<section id="duvidas">
+  <div class="wrap">
+    <div class="center"><span class="eyebrow rv">Dúvidas</span><h2 class="rv">Perguntas frequentes</h2></div>
     <div class="faq">
-      <div class="fq"><button>Vocês atendem hoje? <i>+</i></button><div class="a"><div><p>Manda mensagem no WhatsApp com o problema que a gente confirma o horário. Segunda a sábado, das 7h às 19h.</p></div></div></div>
+      <div class="fq"><button>Vocês atendem no mesmo dia? <i>+</i></button><div class="a"><div><p>Manda mensagem no WhatsApp com o problema que a gente confirma o horário. Segunda a sábado, das 7h às 19h.</p></div></div></div>
       <div class="fq"><button>Quais bairros vocês atendem? <i>+</i></button><div class="a"><div><p>Penha, Vila Esperança e região · Zona Leste de SP.</p></div></div></div>
-      <div class="fq"><button>Como peço um orçamento? <i>+</i></button><div class="a"><div><p>Pelo formulário acima ou direto no WhatsApp. Se puder, manda uma foto do problema que ajuda a passar o valor mais rápido.</p></div></div></div>
+      <div class="fq"><button>Como peço um orçamento? <i>+</i></button><div class="a"><div><p>Pelo formulário acima ou direto no WhatsApp. Uma foto do problema ajuda a passar o valor mais rápido.</p></div></div></div>
+      <div class="fq"><button>Atendem comércio e condomínio? <i>+</i></button><div class="a"><div><p>Sim. Atendemos residências, apartamentos, lojas e condomínios.</p></div></div></div>
     </div>
   </div>
 </section>
 
-<section class="contact" id="contato">
+<section class="cta">
   <div class="wrap">
-    <span class="kick">Contato</span>
-    <h2>Precisa de eletricista? <span style="color:var(--y)">Chama agora.</span></h2>
-    <div class="cgrid">
-      <div><p style="max-width:360px;margin-bottom:20px">Manda o problema no WhatsApp, com foto se puder, que a gente responde com o orçamento.</p><a class="btn btn-y js-wa" data-msg="Olá! Vim pelo site e preciso de um eletricista.">Falar no WhatsApp →</a></div>
+    <h2>Problema elétrico não pode esperar.</h2>
+    <p>Fale com quem resolve: manda o pedido e recebe o orçamento.</p>
+    <div class="btns">
+      <a class="btn btn-w js-wa" data-msg="Olá! Vim pelo site e preciso de um eletricista.">Chamar no WhatsApp</a>
+      <a class="btn btn-g" href="#solicitar">Fazer solicitação</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div><h4>Eletricista Modelo</h4><p>Eletricista residencial e comercial em Penha, São Paulo.</p></div>
       <div><h4>Atendimento</h4><p>Penha, Vila Esperança e região · Zona Leste de SP</p></div>
       <div><h4>Horários</h4><p>Segunda a sábado, das 7h às 19h</p></div>
     </div>
-    <div class="foot"><span>Eletricista Modelo</span><span>Site feito pela YE Studios</span></div>
+    <div class="fbot"><span>Eletricista Modelo</span><span>Site feito pela YE Studios</span></div>
   </div>
-</section>
+</footer>
 
 <a class="wa-fab js-wa" data-msg="Olá! Vim pelo site e preciso de um eletricista." aria-label="Falar no WhatsApp"><svg viewBox="0 0 24 24" fill="#fff"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 2.5 1 3 .8 3.6.8.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg></a>
 <div class="demo">Prévia · YE Studios</div>
@@ -240,19 +327,23 @@ h2{font-size:clamp(30px,4.2vw,46px);font-weight:800;margin-top:10px}
 const $=id=>document.getElementById(id);
 const waLink=m=>'https://wa.me/5511900000000?text='+encodeURIComponent(m);
 document.querySelectorAll('.js-wa').forEach(a=>{a.href=waLink(a.dataset.msg);a.target='_blank';a.rel='noopener'});
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1});
 document.querySelectorAll('.rv').forEach(el=>io.observe(el));
 document.querySelectorAll('.fq button').forEach(b=>b.onclick=()=>b.parentElement.classList.toggle('op'));
-let svc='',qd='Hoje';
-function pick(id,cb){document.querySelectorAll('#'+id+' button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#'+id+' button').forEach(x=>x.classList.remove('on'));b.classList.add('on');cb(b.textContent);upd()})}
-pick('svc',t=>svc=t);pick('qd',t=>qd=t);
-$('bairro').oninput=upd;
+const st={imovel:'',servico:'',quando:'',bairro:''};
+const qs=[...document.querySelectorAll('.q')];let cur=0;
+qs.forEach(q=>q.querySelectorAll('.opts button').forEach(b=>b.onclick=()=>{q.querySelectorAll('button').forEach(x=>x.classList.remove('on'));b.classList.add('on');st[q.dataset.k]=b.textContent.replace(/^[^A-Za-zÀ-ú]+/,'').trim();upd();setTimeout(()=>go(1),220)}));
+$('bairro').oninput=e=>{st.bairro=e.target.value.trim();upd()};
+function go(d){cur=Math.max(0,Math.min(qs.length-1,cur+d));qs.forEach((q,i)=>q.classList.toggle('on',i===cur));document.querySelectorAll('.steps span').forEach((s,i)=>s.classList.toggle('on',i<=cur));$('back').style.visibility=cur?'visible':'hidden';$('next').style.display=cur===qs.length-1?'none':''}
+$('next').onclick=()=>go(1);$('back').onclick=()=>go(-1);
 function upd(){
-  const S={'Chuveiro':'arrumar o chuveiro','Disjuntor / sem luz':'ver um disjuntor que está desarmando / falta de luz','Tomada / interruptor':'mexer em tomada ou interruptor','Iluminação':'instalar iluminação','Quadro de luz':'ver o quadro de luz','Outro':'um serviço elétrico'};
-  const Q={'Hoje':'Preciso pra hoje','Essa semana':'Pode ser essa semana','Só orçamento':'Por enquanto só quero um orçamento'};
-  let msg='Olá! Vim pelo site e preciso '+(svc?S[svc]:'de um eletricista')+'. '+Q[qd]+'.';
-  const b=$('bairro').value.trim(); if(b) msg+=' Sou do bairro '+b+'.';
-  $('msg').textContent=msg;$('send').href=waLink(msg);
+  for(const k in st)$('s-'+k).textContent=st[k]||'—';
+  let m='Olá! Vim pelo site e quero solicitar um atendimento.';
+  if(st.servico)m+='\nServiço: '+st.servico;
+  if(st.imovel)m+='\nImóvel: '+st.imovel;
+  if(st.quando)m+='\nQuando: '+st.quando;
+  if(st.bairro)m+='\nBairro: '+st.bairro;
+  $('send').href=waLink(m);
 }
 upd();
 </script>
