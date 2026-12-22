@@ -64,7 +64,7 @@ h2{font-size:clamp(36px,5vw,64px);margin-top:20px}
 /* hero */
 .hero{padding:clamp(150px,18vw,200px) 0 clamp(64px,8vw,100px)}
 .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(40px,6vw,90px);align-items:center}
-.hero h1{font-size:clamp(46px,6.6vw,96px);margin:22px 0 26px}
+.hero h1{font-size:clamp(42px,5vw,74px);margin:22px 0 26px}
 .line{display:block;overflow:hidden;padding-bottom:.08em}
 .line>span{display:block;transform:translateY(110%);transition:transform 1.2s var(--ease)}
 .ready .line>span{transform:none}
@@ -132,7 +132,7 @@ h2{font-size:clamp(36px,5vw,64px);margin-top:20px}
 .sim-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(40px,6vw,90px);align-items:center}
 .panel{background:var(--card);border:1px solid var(--line-2);border-radius:24px;padding:clamp(24px,3.4vw,40px);position:relative;overflow:hidden}
 .panel::before{content:'';position:absolute;inset:-1px;border-radius:24px;padding:1px;background:linear-gradient(140deg,rgba(243,221,166,.5),transparent 40%,transparent 60%,rgba(165,122,52,.4));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}
-.pl{font-family:var(--mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:12px;display:flex;justify-content:space-between}
+.plab{font-family:var(--mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:12px;display:flex;justify-content:space-between}
 .kar{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:30px}
 .kar button{height:56px;border-radius:14px;border:1px solid var(--line-2);background:transparent;color:var(--text);font:500 16px var(--mono);cursor:pointer;transition:all .3s}
 .kar button small{display:block;font-size:10px;color:var(--muted);font-weight:400}
@@ -350,20 +350,20 @@ document.readyState==='loading'?addEventListener('DOMContentLoaded',go):go();})(
       </ul>
     </div>
     <div class="panel rv">
-      <div class="pl"><span>Quilate</span><span id="cot"></span></div>
+      <div class="plab"><span>Quilate</span><span id="cot"></span></div>
       <div class="kar" id="kar" role="group" aria-label="Quilate">
         <button type="button" data-p=".417">10k<small>417</small></button>
         <button type="button" data-p=".585">14k<small>585</small></button>
         <button type="button" data-p=".75" class="on">18k<small>750</small></button>
         <button type="button" data-p=".999">24k<small>999</small></button>
       </div>
-      <div class="pl"><span>Peso</span><span>gramas</span></div>
+      <div class="plab"><span>Peso</span><span>gramas</span></div>
       <div class="wrow">
         <input type="range" id="wr" min="1" max="200" step="0.5" value="10" aria-label="Peso em gramas">
         <label class="wnum"><input type="number" id="wn" min="0.5" max="5000" step="0.5" value="10" inputmode="decimal" aria-label="Peso em gramas"><span>g</span></label>
       </div>
       <div class="result">
-        <div class="pl"><span>Faixa estimada</span><span id="pur">Teor 750</span></div>
+        <div class="plab"><span>Faixa estimada</span><span id="pur">Teor 750</span></div>
         <div class="big"><span class="gold" id="res">R$ 0</span></div>
         <p>Valor ilustrativo, calculado sobre a cotação de referência do dia. A proposta final é feita após a análise de peso e pureza da peça.</p>
         <a href="#" class="btn btn-gold" id="simwa"><svg><use href="#wa"/></svg>Quero uma proposta</a>
