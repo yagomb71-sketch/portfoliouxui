@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Andrade Infantis: catálogo de atacado (prévia YE Studios)</title>
+<meta name="description" content="Prévia feita pela YE Studios: catálogo com preço e numeração na foto e pedido pronto para o WhatsApp.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#D9101A">
+<meta property="og:title" content="Andrade Infantis: catálogo de atacado (prévia)">
+<meta property="og:description" content="Preço e numeração na foto, pedido pronto no WhatsApp. Prévia feita pela YE Studios.">
+<link rel="icon" href="/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--red:#D9101A;--deep:#A8070F;--yel:#FFDD1F;--navy:#1D1F6E;--ink:#211514;--mut:#6B5A58;--line:#EBDDDB;color-scheme:light}
+*{box-sizing:border-box;margin:0;min-width:0}
+body{background:#fff;color:var(--ink);font:400 16px/1.5 'Nunito Sans',system-ui,sans-serif;padding-bottom:120px;overflow-x:clip}
+h1,h2,.price,.brand{font-family:Fredoka,'Nunito Sans',sans-serif;font-weight:600;line-height:1.1}
+button,input{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
+.w{width:min(100% - 32px,1160px);margin-inline:auto}
+.note{background:var(--yel);font-size:14px;font-weight:600;padding:8px 0;text-align:center}
+header{background:var(--red);color:#fff;padding:28px 0 26px}
+.brand{font-size:20px}
+h1{font-size:clamp(30px,6vw,48px);margin:18px 0 10px;max-width:17ch;text-wrap:balance}
+header p{max-width:52ch}
+.tools{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line);padding:12px 0}
+.tools .w{display:flex;flex-wrap:wrap;gap:8px}
+.tools input{flex:1 1 220px;height:44px;border:1.5px solid var(--line);border-radius:22px;padding:0 18px;font-size:16px;background:#fff}
+.tabs{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none}
+.tabs button{flex:none;height:44px;padding:0 16px;border-radius:22px;border:1.5px solid var(--line);background:#fff;font-weight:700;font-size:15px}
+.tabs [aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}
+#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:32px 20px;padding:26px 0}
+.pic{background:#fff;border:1px solid var(--line);border-radius:16px;height:300px;display:grid;place-items:center;overflow:hidden;position:relative}
+.pic img{max-width:92%;height:92%;object-fit:contain}
+.price{position:absolute;left:0;bottom:0;background:var(--red);color:#fff;font-size:24px;padding:9px 16px 8px;border-radius:0 14px 0 0}
+article h2{font-size:19px;margin:12px 0 2px;font-weight:500}
+.ref{color:var(--mut);font-size:14px}
+.sz{display:grid;gap:6px;margin-top:10px}
+.sz div{display:flex;align-items:center;justify-content:space-between;height:44px;border-radius:12px;background:#FBF3F2;padding-left:14px;font-weight:700}
+.sz .on{background:var(--yel)}
+.sz span{display:flex;align-items:center}
+.sz button{width:44px;height:44px;border:0;background:none;font-size:22px;line-height:1;font-weight:700;border-radius:12px}
+.sz button:disabled{opacity:.25;cursor:default}
+.sz output{width:22px;text-align:center}
+.bar{position:fixed;inset:auto 0 0;background:var(--navy);color:#fff;z-index:9;padding:12px 0 max(12px,env(safe-area-inset-bottom))}
+.bar .w{display:flex;gap:16px;align-items:center}
+.bar .info{flex:1}.bar b{font-size:18px}
+.track{height:8px;border-radius:4px;background:#4A4CA0;overflow:hidden;margin:6px 0 4px}
+.track i{display:block;height:100%;width:0;background:var(--yel);transition:width .25s}
+.bar small{font-size:14px}
+.go{background:#fff;color:var(--navy);border:0;border-radius:24px;height:48px;padding:0 22px;font-weight:700;flex:none}
+.go:disabled{opacity:.45}
+dialog{border:0;border-radius:20px;padding:0;width:min(94vw,520px);max-height:88vh;margin:auto;color:var(--ink)}
+dialog::backdrop{background:#210b0bb3}
+.in{padding:22px}
+.in h2{font-size:24px}.in p{margin:6px 0 14px;color:var(--mut)}
+.li{display:flex;gap:12px;align-items:center;padding:8px 0;border-top:1px solid var(--line);font-size:15px}
+.li img{width:44px;height:54px;object-fit:contain}.li span{flex:1}
+pre{white-space:pre-wrap;font:inherit;font-size:15px;background:#DCF8C6;border-radius:14px 14px 2px 14px;padding:12px 14px;margin:14px 0}
+.act{display:flex;gap:8px;flex-wrap:wrap}
+.act button{flex:1 1 150px;height:48px;border-radius:24px;border:1.5px solid var(--navy);background:#fff;font-weight:700}
+.act .p{background:var(--navy);color:#fff}
+footer{background:var(--deep);color:#fff;padding:28px 0;font-size:15px}
+footer p{max-width:62ch}footer p+p{margin-top:8px}footer a{color:var(--yel);font-weight:700}
+@media(max-width:600px){#grid{grid-template-columns:1fr 1fr;gap:26px 12px}.pic{height:215px}.price{font-size:20px;padding:7px 11px 6px}article h2{font-size:16px}.ref{font-size:13px}.sz div{padding-left:10px}.sz button{width:38px}.sz output{width:18px}.go{padding:0 16px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="note"><div class="w">Prévia feita pela YE Studios. Não é o site oficial da loja.</div></div>
+<header><div class="w">
+<div class="brand">Andrade Infantis</div>
+<h1>Escolha a grade direto na foto</h1>
+<p>Toque no + de cada numeração. O pedido sai pronto, com referência, tamanho e total. Pedido mínimo de R$ 300 em peças variadas.</p>
+</div></header>
+<div class="tools"><div class="w">
+<div class="tabs" id="tabs"><button data-g="" aria-pressed="true">Tudo</button><button data-g="Meninas" aria-pressed="false">Meninas 1 a 3</button><button data-g="Meninos" aria-pressed="false">Meninos 4 a 10</button></div>
+<input id="q" type="search" placeholder="Buscar por peça, marca ou ref." aria-label="Buscar por peça, marca ou referência">
+</div></div>
+<main class="w"><div id="grid"></div><p id="none" hidden style="padding:0 0 40px">Nenhuma peça com essa busca.</p></main>
+<footer><div class="w">
+<p>Esta prévia usa 8 fotos do catálogo público da loja. Preços e numerações foram consultados em 22/12/2026 e podem ter mudado.</p>
+<p>A YE Studios monta o catálogo completo e atualiza por você. <a href="https://wa.me/5511970123381">Falar com o Yago no WhatsApp: (11) 97012-3381</a></p>
+</div></footer>
+<div class="bar"><div class="w"><div class="info"><b id="tot">R$ 0,00</b><div class="track"><i id="fill"></i></div><small id="msg" aria-live="polite"></small></div><button class="go" id="go" disabled>Ver pedido</button></div></div>
+<dialog id="dlg" aria-labelledby="dt"><div class="in">
+<h2 id="dt">Pedido pronto</h2><p>É assim que ele chega para a vendedora. Nesta prévia nada é enviado.</p>
+<div id="items"></div><pre id="txt"></pre>
+<div class="act"><button id="close">Voltar</button><button class="p" id="copy">Copiar pedido</button></div>
+</div></dialog>
+<script>
+{
+const a=['01','02','03'],b=['04','06','08','10'],P=[
+['37534','37534','Vestido suedine e tule','Angerô','Meninas',100,a],
+['8600','8600','Conjunto camiseta náutica e bermuda moletinho','By Gus','Meninos',60,b],
+['37567-rosa','37567','Conjunto blusa cotton e short, rosa','Angerô','Meninas',80,a],
+['04347-vermelha','04347','Regata malha, vermelha','Dila','Meninos',25,['04','06','08']],
+['37555','37555','Vestido malha Valência','Angerô','Meninas',60,a],
+['05320','05320','Conjunto camiseta e bermuda tecido','Dila','Meninos',80,b],
+['37567-lilas','37567','Conjunto blusa cotton e short, lilás','Angerô','Meninas',80,a],
+['04347-cinza','04347','Regata malha, cinza','Dila','Meninos',25,['04','06','08']]
+].map(([id,ref,n,m,g,v,s])=>({id,ref,n,m,g,v,s}));
+const $=i=>document.getElementById(i),R=v=>'R$ '+v.toFixed(2).replace('.',','),cart={},img=p=>`previa-andrade-infantis/${p.id}.webp`,norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+let g='';
+$('grid').innerHTML=P.map(p=>`<article data-id="${p.id}"><div class="pic"><img src="${img(p)}" alt="${p.n}, ${p.m}"><div class="price">${R(p.v)}</div></div><h2>${p.n}</h2><div class="ref">${p.m}, ref. ${p.ref}</div><div class="sz">${p.s.map(s=>`<div data-k="${p.id}|${s}">${s}<span><button data-d="-1" disabled aria-label="Tirar uma peça tamanho ${s}">−</button><output>0</output><button data-d="1" aria-label="Somar uma peça tamanho ${s}">+</button></span></div>`).join('')}</div></article>`).join('');
+const lines=()=>P.map(p=>({p,s:p.s.filter(s=>cart[p.id+'|'+s]).map(s=>[s,cart[p.id+'|'+s]])})).filter(l=>l.s.length).map(l=>({...l,q:l.s.reduce((t,x)=>t+x[1],0)}));
+const sum=()=>{const L=lines(),q=L.reduce((t,l)=>t+l.q,0),v=L.reduce((t,l)=>t+l.q*l.p.v,0);
+$('tot').textContent=R(v)+(q?` · ${q} ${q>1?'peças':'peça'}`:'');$('fill').style.width=Math.min(100,v/3)+'%';
+$('msg').textContent=v>=300?'Pedido mínimo atingido':`Faltam ${R(300-v)} para o mínimo`;$('go').disabled=!q;return{L,q,v}};
+const set=(k,n)=>{cart[k]=n;const e=document.querySelector(`[data-k="${k}"]`);e.classList.toggle('on',n>0);e.querySelector('output').textContent=n;e.querySelector('[data-d="-1"]').disabled=!n};
+$('grid').onclick=e=>{const x=e.target.closest('button');if(!x)return;const k=x.closest('[data-k]').dataset.k;set(k,Math.max(0,(cart[k]||0)+ +x.dataset.d));sum()};
+const filt=()=>{const t=norm($('q').value.trim());let n=0;for(const p of P){const ok=(!g||p.g===g)&&norm(`${p.n} ${p.m} ${p.ref} ${p.g}`).includes(t);document.querySelector(`article[data-id="${p.id}"]`).hidden=!ok;n+=ok}$('none').hidden=n>0};
+$('q').oninput=filt;
+$('tabs').onclick=e=>{const x=e.target.closest('button');if(!x)return;g=x.dataset.g;for(const c of $('tabs').children)c.setAttribute('aria-pressed',c===x);filt()};
+$('go').onclick=()=>{const{L,q,v}=sum();
+$('items').innerHTML=L.map(l=>`<div class="li"><img src="${img(l.p)}" alt=""><span>${l.p.n}<br>${l.s.map(([s,n])=>`tam. ${s}: ${n}`).join(', ')}</span><b>${R(l.q*l.p.v)}</b></div>`).join('');
+$('txt').textContent='Olá! Quero fazer este pedido:\n\n'+L.map(l=>`Ref. ${l.p.ref} (${l.p.n})\n${l.s.map(([s,n])=>`Tam. ${s}: ${n} un.`).join(' | ')}\n${l.q} x ${R(l.p.v)} = ${R(l.q*l.p.v)}`).join('\n\n')+`\n\nTotal: ${q} ${q>1?'peças':'peça'}, ${R(v)}`;
+$('copy').textContent='Copiar pedido';$('dlg').showModal()};
+$('close').onclick=()=>$('dlg').close();
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText($('txt').textContent);$('copy').textContent='Copiado'}catch{getSelection().selectAllChildren($('txt'));$('copy').textContent='Texto selecionado'}};
+sum();
+}
+</script>
+</body>
+</html>
