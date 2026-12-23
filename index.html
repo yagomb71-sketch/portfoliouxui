@@ -172,9 +172,9 @@ section{padding:clamp(80px,11vw,150px) 0}
 .team .person{text-align:left;font:inherit;color:inherit;background:none;cursor:pointer;display:flex;flex-direction:column;transition:border-color .25s,background .25s,opacity .25s;opacity:.55}
 .team .person:hover{opacity:.85}
 .team .person.is-on{opacity:1;border-color:var(--fg);background:#ffffff08}
-.slides{display:grid;touch-action:pan-y}
-.slide{grid-area:1/1;transition:opacity .45s ease,transform .45s cubic-bezier(.2,.7,.2,1),visibility .45s}
-.slide:not(.is-on){opacity:0;visibility:hidden;pointer-events:none;transform:translateX(var(--dx,24px))}
+.slides{position:relative;touch-action:pan-y;transition:height .45s cubic-bezier(.2,.7,.2,1)}
+.slide{transition:opacity .45s ease,transform .45s cubic-bezier(.2,.7,.2,1),visibility .45s}
+.slide:not(.is-on){position:absolute;left:0;right:0;top:0;opacity:0;visibility:hidden;pointer-events:none;transform:translateX(var(--dx,24px))}
 .slide-links{margin-top:36px;display:flex;gap:28px;flex-wrap:wrap}
 .swipe-hint{font-size:13px!important;color:var(--muted);margin-top:14px!important}
 @media(hover:hover) and (pointer:fine){.swipe-hint{display:none}}
@@ -837,10 +837,11 @@ if(location.hash.startsWith('#projeto-')) openProject(location.hash.slice(9));
   if(!wrap) return; let cur=0;
   function show(i){
     i=(i+tabs.length)%tabs.length; if(i===cur) return;
-    const dir=i>cur?1:-1;
+    const dir=i>cur?1:-1, h0=wrap.offsetHeight;
     tabs.forEach((t,k)=>{ const on=k===i; t.classList.toggle('is-on',on); t.setAttribute('aria-selected',on); t.tabIndex=on?0:-1;
       const p=document.getElementById(t.getAttribute('aria-controls')); p.style.setProperty('--dx',(on?dir*24:-dir*24)+'px'); p.classList.toggle('is-on',on); p.setAttribute('aria-hidden',!on); });
     cur=i;
+    const h1=wrap.offsetHeight; if(h0!==h1){ wrap.style.height=h0+'px'; wrap.offsetHeight; wrap.style.height=h1+'px'; setTimeout(()=>{wrap.style.height=''},480); }
     const key=tabs[i].dataset.p;
     document.querySelectorAll('#portrait .ph').forEach(im=>im.classList.toggle('is-on',im.dataset.p===key));
     document.querySelectorAll('#portrait [data-cap]').forEach(c=>c.hidden=c.dataset.cap!==key);
