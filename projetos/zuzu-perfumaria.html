@@ -210,7 +210,6 @@ html.pl-lock{overflow:hidden}
 .pl-bar i{display:block;height:100%;background:var(--gold);transform:scaleX(0);transform-origin:left}
 @media(prefers-reduced-motion:reduce){.pl{display:none}*{animation:none!important;transition:none!important}.rv,.line>span,.fade,.arch{opacity:1!important;transform:none!important}}
 </style>
-<link rel="stylesheet" href="../assets/css/cine.css">
 </head>
 <body>
 <div class="pl" id="pl" aria-hidden="true"><div class="pl-in"><img class="pl-logo" src="../assets/img/zuzu/logo.webp" alt=""><span class="pl-name">ZUZU PERFUMARIA</span><div class="pl-bar"><i id="plBar"></i></div></div></div>
@@ -246,7 +245,7 @@ document.readyState==='loading'?addEventListener('DOMContentLoaded',go):go();})(
 </header>
 
 <main>
-<section class="hero" data-cine-dust="230,196,128" data-cine-dust-n="55" data-cine-grain=".06">
+<section class="hero">
   <div class="wrap hero-grid">
     <div>
       <span class="kicker fade">Perfumes árabes · Galeria Pagé</span>
@@ -258,8 +257,8 @@ document.readyState==='loading'?addEventListener('DOMContentLoaded',go):go();})(
       </div>
       <div class="addr fade"><svg><use href="#pin"/></svg><span>R. Barão de Duprat, 315 · Galeria Pagé · Loja 26, térreo (primeira loja da entrada)</span></div>
     </div>
-    <div class="arch" id="arch" data-cine-tilt="8">
-      <div class="inner" data-cine-sweep>
+    <div class="arch" id="arch">
+      <div class="inner">
         <img class="arch-photo" src="https://images.unsplash.com/photo-1709100648536-8c2c36068eb2?auto=format&fit=crop&w=1000&q=80" alt="Frasco de perfume árabe azul com tampa dourada" onerror="this.remove()">
       </div>
       <svg class="frame" viewBox="0 0 300 400" preserveAspectRatio="none" aria-hidden="true">
@@ -428,7 +427,5 @@ requestAnimationFrame(loop);
   show();
 })();
 </script>
-<script src="../assets/vendor/lenis.min.js" defer></script>
-<script src="../assets/js/cine.js" defer></script>
 </body>
 </html>
