@@ -88,11 +88,11 @@ section{padding:clamp(80px,11vw,150px) 0}
 
 /* hero */
 .hero .wrap{width:100%}
-.hero{min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;padding:120px 0 40px}
-.hero h1{font-size:clamp(38px,10.4vw,176px)}
+.hero{min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;padding:110px 0 clamp(32px,4vw,56px)}
+.hero h1{font-size:clamp(38px,8.6vw,150px)}
 .hero h1 .dim{color:#5a5a58}
 #intro .dim{color:var(--muted)}
-.hero-foot{display:flex;justify-content:space-between;align-items:flex-start;gap:40px;margin-top:clamp(40px,6vw,80px);padding-top:32px;border-top:1px solid var(--line)}
+.hero-foot{display:flex;justify-content:space-between;align-items:flex-start;gap:40px;margin-top:clamp(28px,3.4vw,48px);padding-top:clamp(22px,2.4vw,32px);border-top:1px solid var(--line)}
 .hf-text{max-width:660px}.hf-text p{max-width:560px}
 .hero-foot p{color:#C9C9C6;font-size:clamp(17px,1.35vw,19px);line-height:1.55}
 .hero-foot ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:20px;font-size:14px;color:var(--muted)}
@@ -373,7 +373,7 @@ document.readyState==='loading'?addEventListener('DOMContentLoaded',go):go();})(
 </section>
 
 <!-- O PROBLEMA -->
-<section id="intro" style="padding-bottom:0">
+<section id="intro" style="padding-top:clamp(56px,7vw,104px);padding-bottom:0">
   <div class="wrap">
     <div class="label rv" style="margin-bottom:24px">O problema</div>
     <p class="rv" style="font-size:clamp(26px,3.4vw,48px);line-height:1.12;letter-spacing:-.03em;font-weight:500;max-width:1050px">Muita empresa investe em anúncio antes de ter uma página que converte. <span class="dim">O anúncio traz a visita. Quem decide se ela vira contato é a página.</span></p>
