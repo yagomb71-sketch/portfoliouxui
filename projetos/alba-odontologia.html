@@ -324,6 +324,7 @@ html.pl-lock{overflow:hidden}
 @keyframes plUp{to{transform:none}}
 @media(prefers-reduced-motion:reduce){.pl{display:none}}
 </style>
+<link rel="stylesheet" href="../assets/css/cine.css">
 </head>
 <body>
 <div class="pl" id="pl" aria-hidden="true"><div class="pl-in"><div class="pl-name" id="plName"><span class="w">Alba</span><span class="w acc">odontologia</span></div><div class="pl-bar"><i id="plBar"></i></div></div><span class="pl-num" id="plNum">000</span></div>
@@ -372,8 +373,8 @@ document.readyState==='loading'?addEventListener('DOMContentLoaded',go):go();})(
         </div>
       </div>
     </div>
-    <div class="hero-media">
-      <img data-speed=".12" src="https://images.unsplash.com/photo-1728342057953-94bfad8f0e7e?auto=format&fit=crop&w=2000&q=80" alt="Consultório odontológico claro, com cadeira branca ao lado da janela" onerror="this.remove()">
+    <div class="hero-media"><div class="kbw" data-cine-kb="50% 60%" style="position:absolute;inset:0">
+      <img data-speed=".12" src="https://images.unsplash.com/photo-1728342057953-94bfad8f0e7e?auto=format&fit=crop&w=2000&q=80" alt="Consultório odontológico claro, com cadeira branca ao lado da janela" onerror="this.remove()"></div>
     </div>
     <div class="hero-meta fade"><span><b>Santana</b> · São Paulo</span><span>Seg a sex 8h–20h · Sáb 8h–13h</span><span>Encaixe no mesmo dia para dor</span></div>
   </div>
@@ -680,5 +681,7 @@ if(!reduce){(function m(){const w=mq.scrollWidth/2;mqX-=0.5+vel*.25;vel*=.92;if(
   const go=()=>{if(done)return;done=true;const t=document.createElement('script');t.type='module';t.src='../assets/js/implante3d.js?v=7';document.body.appendChild(t);};
   new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){go();o.disconnect();}},{rootMargin:'150% 0px'}).observe(s);})();
 </script>
+<script src="../assets/vendor/lenis.min.js" defer></script>
+<script src="../assets/js/cine.js" defer></script>
 </body>
 </html>

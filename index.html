@@ -290,6 +290,21 @@ footer a:hover{opacity:.6}
 .hero h1 .ln:nth-child(2) > span{animation-delay:.08s}.hero h1 .ln:nth-child(3) > span{animation-delay:.16s}.hero h1 .ln:nth-child(4) > span{animation-delay:.24s}
 @keyframes rise{to{transform:none}}
 @media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.hero h1 .ln > span{animation:none;transform:none}html{scroll-behavior:auto}}
+
+/* reel do hero: os trabalhos passando como um comercial */
+.hero-top{position:relative}
+.reel{position:absolute;right:0;bottom:.35vw;width:clamp(280px,25vw,440px);aspect-ratio:16/10;display:block;color:#fff;overflow:hidden;background:#141414;opacity:0;clip-path:inset(50% 0 50% 0);transition:clip-path 1.3s cubic-bezier(.77,0,.18,1) .5s,opacity .01s .5s}
+.reel.on{opacity:1;clip-path:inset(0 0 0 0)}
+.reel img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.14);transition:opacity .9s ease,transform 4.2s cubic-bezier(.16,1,.3,1)}
+.reel img.cur{opacity:1;transform:scale(1.02)}
+.reel::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.7),transparent 42%);pointer-events:none}
+.reel-cap{position:absolute;left:16px;right:16px;bottom:14px;z-index:2;display:flex;justify-content:space-between;align-items:baseline;gap:12px;font-size:14px;font-weight:500}
+.reel-cap .n{font-size:12px;color:rgba(255,255,255,.7);font-variant-numeric:tabular-nums}
+.reel-bar{position:absolute;left:0;bottom:0;height:2px;width:100%;background:#fff;z-index:3;transform-origin:left;transform:scaleX(0)}
+.reel:hover img.cur{transform:scale(1.06)}
+.reel:focus-visible{outline:2px solid #fff;outline-offset:4px}
+@media(max-width:1000px){.reel{position:relative;width:100%;margin-top:28px;bottom:auto}}
+@media(prefers-reduced-motion:reduce){.reel{opacity:1;clip-path:none;transition:none}.reel img{transition:none;transform:none}}
 </style>
 <style id="pl-css">
 html.pl-lock{overflow:hidden}
@@ -349,12 +364,24 @@ document.readyState==='loading'?addEventListener('DOMContentLoaded',go):go();})(
 <section class="hero">
   <div class="wrap">
     <div class="label rv" style="margin-bottom:28px">YE Studios · Design e estratégia digital</div>
+    <div class="hero-top">
     <h1 class="display">
       <span class="ln"><span>Design que</span></span>
       <span class="ln"><span>passa confiança</span></span>
       <span class="ln"><span class="dim">e vira</span></span>
       <span class="ln"><span>cliente.</span></span>
     </h1>
+    <a class="reel" href="#portfolio" aria-label="Ver os trabalhos">
+      <img class="cur" src="assets/img/zuzu-cover.webp" alt="" data-t="Zuzu Perfumaria" width="1200" height="750">
+      <img src="assets/img/forja-cover.webp" alt="" data-t="Studio Forja" width="1200" height="750" loading="lazy">
+      <img src="assets/img/parma-cover.webp" alt="" data-t="PARMA" width="1200" height="750" loading="lazy">
+      <img src="assets/img/auren-cover.webp" alt="" data-t="Auren Compra de Ouro" width="1200" height="750" loading="lazy">
+      <img src="assets/img/barbearia-cover.webp" alt="" data-t="Barbearia Calasans" width="1200" height="750" loading="lazy">
+      <img src="assets/img/alba-cover.webp" alt="" data-t="Alba Odontologia" width="1200" height="750" loading="lazy">
+      <div class="reel-cap"><span class="t">Zuzu Perfumaria</span><span class="n">01 / 06</span></div>
+      <i class="reel-bar"></i>
+    </a>
+    </div>
     <div class="hero-foot rv">
       <p>Crio landing pages e sites com design limpo e estratégia por trás. Antes de desenhar qualquer tela, eu defino o que precisa acontecer quando o seu cliente chega na página: confiar, entender e chamar no WhatsApp.</p>
       <ul><li>— Escopo e prazo na mesa</li><li>— Preço fechado antes de começar</li><li>— Resposta em até 24h úteis</li></ul>
@@ -849,6 +876,21 @@ if(location.hash.startsWith('#projeto-')) openProject(location.hash.slice(9));
 })();
 const io = new IntersectionObserver(es => es.forEach(en => { if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); } }), {threshold:.1, rootMargin:'0px 0px -40px 0px'});
 document.querySelectorAll('.rv').forEach(el => io.observe(el));
+</script>
+<script>
+(function(){var r=document.querySelector('.reel');if(!r)return;
+var im=[].slice.call(r.querySelectorAll('img')),t=r.querySelector('.t'),n=r.querySelector('.n'),bar=r.querySelector('.reel-bar'),i=0,D=3200,
+rm=matchMedia('(prefers-reduced-motion: reduce)').matches,vis=true,timer;
+function pad(x){return(x<10?'0':'')+x}
+function show(k){im[i].classList.remove('cur');i=k;im[i].classList.add('cur');t.textContent=im[i].dataset.t;n.textContent=pad(i+1)+' / '+pad(im.length);
+ if(!rm){bar.style.transition='none';bar.style.transform='scaleX(0)';bar.offsetWidth;bar.style.transition='transform '+D+'ms linear';bar.style.transform='scaleX(1)'}}
+function loop(){clearTimeout(timer);if(rm||!vis||document.hidden)return;timer=setTimeout(function(){show((i+1)%im.length);loop()},D)}
+var st=0;function start(){if(st++)return;r.classList.add('on');setTimeout(function(){show(0);loop()},900)}
+new IntersectionObserver(function(e){vis=e[0].isIntersecting;vis?loop():clearTimeout(timer)}).observe(r);
+document.addEventListener('visibilitychange',loop);
+var b=document.body;if(b.classList.contains('ready')||!document.getElementById('pl'))start();
+else{var mo=new MutationObserver(function(){if(b.classList.contains('ready')){mo.disconnect();start()}});mo.observe(b,{attributes:true,attributeFilter:['class']});setTimeout(start,3500)}
+})();
 </script>
 </body>
 </html>
