@@ -206,9 +206,9 @@ h1 em,h2 em,.hero h1 em,.analise h2 em{font-style:normal;color:inherit}
 /* v3: foto no hero, preto e branco */
 .hero{min-height:min(100svh,920px);display:flex;flex-direction:column;justify-content:flex-end}
 .hero-photo{position:absolute;inset:0;z-index:0;overflow:hidden}
-.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:60% 40%;filter:grayscale(1) contrast(1.05) brightness(.8);transform:scale(1.12);animation:mrKb 2.8s cubic-bezier(.16,1,.3,1) .2s forwards}
+.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:60% 40%;filter:grayscale(1) contrast(1.12) brightness(1);transform:scale(1.12);animation:mrKb 2.8s cubic-bezier(.16,1,.3,1) .2s forwards}
 @keyframes mrKb{to{transform:scale(1.02)}}
-.hero-photo::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(21,22,25,.94) 0%,rgba(21,22,25,.78) 42%,rgba(21,22,25,.25) 100%),linear-gradient(0deg,rgba(21,22,25,.95) 0%,transparent 45%)}
+.hero-photo::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(21,22,25,.92) 0%,rgba(21,22,25,.7) 40%,rgba(21,22,25,.05) 100%),linear-gradient(0deg,rgba(21,22,25,.95) 0%,transparent 45%)}
 .hero-grid,.hero-bar{z-index:1}
 .hero-grid{padding:180px 0 64px;align-items:end}
 .hero h1{max-width:13ch}
