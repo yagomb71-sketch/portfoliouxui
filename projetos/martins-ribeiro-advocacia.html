@@ -191,6 +191,7 @@ html.pl-lock{overflow:hidden}
 @keyframes plUp{to{transform:none}}
 @media(prefers-reduced-motion:reduce){.pl{display:none}}
 </style>
+<link rel="stylesheet" href="../assets/css/cine.css">
 </head>
 <body>
 <div class="pl" id="pl" aria-hidden="true"><div class="pl-in"><div class="pl-name" id="plName"><span class="w">Martins Ribeiro</span><span class="w acc">advocacia</span></div><div class="pl-bar"><i id="plBar"></i></div></div><span class="pl-num" id="plNum">000</span></div>
@@ -231,7 +232,7 @@ document.readyState==='loading'?addEventListener('DOMContentLoaded',go):go();})(
 </header>
 
 <main>
-<section class="hero">
+<section class="hero" data-cine-dust="214,186,140" data-cine-dust-n="34" data-cine-grain=".06">
   <div class="wrap hero-grid">
     <div>
       <span class="eyebrow">Advocacia em São Paulo</span>
@@ -242,7 +243,7 @@ document.readyState==='loading'?addEventListener('DOMContentLoaded',go):go();})(
         <a href="#analise" class="btn btn-ghost">Fazer pré-análise do caso</a>
       </div>
     </div>
-    <aside class="hero-card" aria-label="Compromissos do escritório">
+    <aside class="hero-card" data-cine-sweep data-cine-tilt="5" aria-label="Compromissos do escritório">
       <p class="q">“Cada caso começa ouvindo a história de quem está do outro lado da mesa.”</p>
       <ul>
         <li><svg><use href="#check"/></svg>Análise individual da sua documentação</li>
@@ -472,5 +473,7 @@ document.querySelectorAll('.rv').forEach((el,i)=>{el.style.transitionDelay=(i%3)
   show();
 })();
 </script>
+<script src="../assets/vendor/lenis.min.js" defer></script>
+<script src="../assets/js/cine.js" defer></script>
 </body>
 </html>
