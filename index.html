@@ -172,7 +172,7 @@ section{padding:clamp(80px,11vw,150px) 0}
 .team .person{text-align:left;font:inherit;color:inherit;background:none;cursor:pointer;display:flex;flex-direction:column;transition:border-color .25s,background .25s,opacity .25s;opacity:.55}
 .team .person:hover{opacity:.85}
 .team .person.is-on{opacity:1;border-color:var(--fg);background:#ffffff08}
-.slides{position:relative;touch-action:pan-y;transition:height .45s cubic-bezier(.2,.7,.2,1)}
+.slides{position:relative;overflow-x:clip;touch-action:pan-y;transition:height .45s cubic-bezier(.2,.7,.2,1)}
 .slide{transition:opacity .45s ease,transform .45s cubic-bezier(.2,.7,.2,1),visibility .45s}
 .slide:not(.is-on){position:absolute;left:0;right:0;top:0;opacity:0;visibility:hidden;pointer-events:none;transform:translateX(var(--dx,24px))}
 .slide-links{margin-top:36px;display:flex;gap:28px;flex-wrap:wrap}
@@ -295,6 +295,16 @@ footer a:hover{opacity:.6}
 @keyframes rise{to{transform:none}}
 @media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.hero h1 .ln > span{animation:none;transform:none}html{scroll-behavior:auto}}
 
+
+.ucases{list-style:none;border-top:1px solid var(--line)}
+.ucases a{display:grid;grid-template-columns:200px 1fr auto;gap:clamp(18px,3vw,40px);align-items:center;padding:22px 0;border-bottom:1px solid var(--line);transition:opacity .25s}
+.ucases img{width:200px;aspect-ratio:16/10;object-fit:cover;border-radius:3px;filter:grayscale(1);transition:filter .4s}
+.ucases a:hover img{filter:none}
+.ucases b{display:block;font-size:clamp(24px,2.6vw,36px);font-weight:600;letter-spacing:-.03em;line-height:1.1;margin:6px 0 6px}
+.ucases p{color:var(--muted);font-size:16px;max-width:56ch}
+.ucases svg{transition:transform .3s}
+.ucases a:hover svg{transform:translate(3px,-3px)}
+@media(max-width:700px){.ucases a{grid-template-columns:96px 1fr}.ucases img{width:96px}.ucases svg{display:none}.ucases p{display:none}}
 </style>
 <style id="pl-css">
 html.pl-lock{overflow:hidden}
@@ -401,6 +411,7 @@ document.readyState==='loading'?addEventListener('DOMContentLoaded',go):go();})(
     <div class="more-wrap"><button class="btn-more" id="more" type="button" aria-expanded="false">Ver mais <span></span></button></div>
   </div>
 </section>
+
 
 <!-- METODOLOGIA -->
 <section id="metodologia">
@@ -672,6 +683,12 @@ const PROJECTS = [
     challenge:'Criar uma marca com identidade própria do zero, do desenho da estampa até a peça pronta, cuidando de cada etapa à mão.',
     solution:['Criação de todas as estampas, como a do drop Nine Mile','Identidade da marca: logo, lettering gótico e selo PARMA Classic','Estamparia feita por mim, peça por peça, em serigrafia','Fotos de campanha e divulgação no Instagram da marca'],
     gallery:['parma-g1','parma-g2'], links:[{t:'Ver Instagram',u:'https://www.instagram.com/parmafoundation/'}] },
+  { id:'crm', title:'CRM de prospecção', short:'Estudo de caso de UX · ferramenta interna', cat:['ux'], flag:'Estudo de caso',
+    img:'ux-crm-cover', shot:'ux-crm-cover', tags:['Produto interno','UX','Front-end','WhatsApp'],
+    sum:'O painel que eu e a Eduarda usamos para prospectar pequenos negócios pelo WhatsApp, com mensagem pronta, envio manual, divisão de leads e dados protegidos.',
+    challenge:'Duas pessoas trabalhando a mesma lista, status que ficava para trás do WhatsApp e uma automação de envio que restringiu a conta.',
+    solution:['Envio manual com a mensagem já escrita, sem automação','Problema verificado obrigatório em cada lead','Carteira dividida por responsável, com filtro','Dados criptografados, abertos só com senha'],
+    gallery:['ux/crm-lead'], links:[{t:'Ler o estudo de caso',u:'ux/crm-prospeccao.html'}] },
   { id:'auren', title:'Auren Compra de Ouro', short:'Landing page para compra de ouro e joias', cat:['landing','ux'], flag:'Conceitual',
     img:'auren-cover', shot:'auren-cover', tags:['Landing page','Simulador','Motion design','WhatsApp'],
     sum:'Landing page para uma empresa que compra ouro, joias, diamantes e relógios, com visual escuro e tecnológico pensado para passar confiança e modernidade a quem chega pelo Google Ads.',
@@ -720,14 +737,14 @@ const PROJECTS = [
     challenge:'Membros só descobriam a mensalidade vencida quando a catraca negava o acesso. Recepcionistas controlavam exceções em planilha, gerando fila no horário de pico.',
     solution:['Alerta 7 dias antes do vencimento, com renovação em 2 cliques','Painel de recepção que libera acesso em menos de 3 segundos','Website focado em conversão com 3 planos','SUS de 78/100 nos testes com usuários'],
     gallery:['gympro-site'],
-    links:[{t:'Estudo de caso completo',u:'ux/#gympro'},{t:'Ver website',u:'https://yagomb71-sketch.github.io/gympro-website/'},{t:'Ver app',u:'https://yagomb71-sketch.github.io/gym-pro-app/'},{t:'Ver painel',u:'https://yagomb71-sketch.github.io/painel-recepcionista-gympro/'}] },
+    links:[{t:'Estudo de caso completo',u:'ux/arquivo.html#gympro'},{t:'Ver website',u:'https://yagomb71-sketch.github.io/gympro-website/'},{t:'Ver app',u:'https://yagomb71-sketch.github.io/gym-pro-app/'},{t:'Ver painel',u:'https://yagomb71-sketch.github.io/painel-recepcionista-gympro/'}] },
   { id:'nutrinice', title:'Nutrinice', short:'Redesign de e-commerce de alimentação', cat:['ux'], flag:'Estudo de caso',
     img:'nutrinice', tags:['UX/UI','E-commerce','Redesign'],
     sum:'Redesign do site da Nutrinice, marca de alimentação saudável, com foco em navegação mais clara e uma experiência de compra moderna.',
     challenge:'O site original tinha hierarquia visual confusa, navegação limitada e pouca conexão com a identidade da marca.',
     solution:['Nova arquitetura de informação para os kits','Cadastro e login simplificados','Layout alinhado à identidade laranja da marca'],
     gallery:['nutrinice-kits'],
-    links:[{t:'Estudo de caso completo',u:'ux/#nutrinice'},{t:'Protótipo no Figma',u:'https://www.figma.com/proto/aEllA6cX0dizx1XCmRQOM8/SITE-NUTRINICE?node-id=509-2585&t=E3MPmheSmrLDgAbn-1'}] },
+    links:[{t:'Estudo de caso completo',u:'ux/arquivo.html#nutrinice'},{t:'Protótipo no Figma',u:'https://www.figma.com/proto/aEllA6cX0dizx1XCmRQOM8/SITE-NUTRINICE?node-id=509-2585&t=E3MPmheSmrLDgAbn-1'}] },
   { id:'bikcraft', title:'Bikcraft', short:'UI para marca de bicicletas premium', cat:['ux'], flag:'',
     img:'bikcraft', tags:['UI design','E-commerce','Figma'],
     sum:'Projeto de interface para a Bikcraft, marca de bicicletas premium, com foco em usabilidade, identidade visual e conversão.',

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CRM de prospecção | Estudo de caso · YE Studios</title>
+<meta name="description" content="Como desenhei o painel que eu e a Eduarda usamos para prospectar pelo WhatsApp: mensagem pronta, envio manual, divisão de leads e dados protegidos.">
+<link rel="canonical" href="https://ye-studios.com.br/ux/crm-prospeccao.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="CRM de prospecção | Estudo de caso de UX">
+<meta property="og:description" content="Como desenhei o painel que eu e a Eduarda usamos para prospectar pelo WhatsApp: mensagem pronta, envio manual, divisão de leads e dados protegidos.">
+<meta property="og:image" content="https://ye-studios.com.br/assets/img/ux-crm-cover.webp">
+<meta name="theme-color" content="#0A0A0A">
+<link rel="icon" href="/favicon.ico?v=2" sizes="48x48">
+<link rel="preload" href="../assets/fonts/inter-tight-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="case.css">
+</head>
+<body>
+<header class="top"><div class="wrap"><a href="../" aria-label="YE Studios, início"><img src="../assets/img/logo-white.png?v=2" width="444" height="262" alt="YE Studios"></a>
+<nav><a href="./">Estudos de caso</a><a href="../#portfolio" class="hide-m">Trabalhos</a><a href="../#contato" class="hide-m">Contato</a></nav></div></header>
+<main>
+<div class="wrap">
+<section class="c-head">
+  <span class="label">Estudo de caso · Ferramenta interna</span>
+  <h1>CRM de prospecção</h1>
+  <p class="lede">O painel que eu e a Eduarda usamos todo dia para prospectar pequenos negócios pelo WhatsApp, sem depender de planilha, de memória ou de automação que derruba a conta.</p>
+  <div class="meta"><div><span class="label">Papel</span><b>Produto, UX e front-end</b></div><div><span class="label">Usuários</span><b>Eu e a Eduarda, sócios da YE</b></div><div><span class="label">Quando</span><b>Dez/2026, em uso</b></div><div><span class="label">Escala</span><b>256 leads, 5 nichos</b></div></div>
+</section>
+<figure class="shot"><img src="../assets/img/ux/crm-lista.webp" alt="Tela de prospecção do CRM com indicadores e lista de leads" width="2400" height="1500" fetchpriority="high"><figcaption>Tela principal com dados fictícios. Os leads reais ficam criptografados e não aparecem aqui.</figcaption></figure>
+<section class="sec rv"><span class="label">Contexto</span><div><h2>Duas pessoas, uma lista e o WhatsApp no meio.</h2><p>A YE Studios vende landing pages e catálogos para negócios pequenos da Grande São Paulo. A venda começa numa conversa de WhatsApp: eu levanto os leads e escrevo as mensagens, a Eduarda conversa e fecha.</p><p>No começo a lista vivia no Notion. Funcionou enquanto era pouca coisa. Quando passou de cem leads em cinco nichos e a Eduarda entrou na prospecção, ficou claro que o problema não era guardar contatos, e sim <strong>saber o que fazer com cada um, e quem faz.</strong></p></div></section>
+<section class="sec rv"><span class="label">O problema</span><div><h2>Três coisas quebravam a rotina.</h2><ul><li><strong>A lista e o WhatsApp contavam histórias diferentes.</strong> O status dependia de alguém lembrar de atualizar à mão. Com duas pessoas mandando mensagem, ninguém sabia com certeza quem já tinha sido abordado.</li><li><strong>A automação custou caro.</strong> Testei mandar as mensagens em sequência, de forma automatizada, pelo WhatsApp Web. A conta foi restringida para novas conversas. Dali em diante, envio automático estava fora de questão.</li><li><strong>A mensagem dependia de quem escrevia.</strong> Cada lead precisa de uma mensagem que cite um problema real do negócio dele. A Eduarda usa o plano gratuito do Claude, então não dava para ela escrever cada uma do zero na hora.</li></ul></div></section>
+<section class="sec rv"><span class="label">Decisões</span><div><div class="decisions"><div class="dec"><h3>Envio manual, mas com tudo pronto</h3><div class="why"><div><span>O problema</span><p>Automatizar o envio derrubou a conta. Escrever tudo à mão tornava a prospecção lenta e desigual entre nós dois.</p></div><div><span>A decisão</span><p>O botão abre o WhatsApp Web com a mensagem já escrita, e quem envia é a pessoa. O painel deixa isso explícito na tela: “envio manual, controle total”. Rapidez de automação, sem o risco.</p></div></div><figure><img src="../assets/img/ux/crm-lead.webp" alt="Painel lateral de um lead com problema verificado e as duas mensagens" loading="lazy" width="2400" height="1500"><figcaption>Ficha do lead com dados fictícios: problema verificado, mensagem 1 e mensagem 2.</figcaption></figure></div><div class="dec"><h3>Nenhum lead entra sem um problema verificado</h3><div class="why"><div><span>O problema</span><p>Mensagem genérica (“quer um site?”) não recebia resposta. A que funcionava citava algo concreto do negócio da pessoa.</p></div><div><span>A decisão</span><p>No cadastro, “problema verificado” é obrigatório. A conversa segue duas mensagens: primeiro só um cumprimento pedindo a pessoa certa, depois o problema achado e “é você quem cuida dessa parte?”. A estrutura do texto ficou no produto, não na memória de quem envia.</p></div></div></div><div class="dec"><h3>Cada lead tem dono</h3><div class="why"><div><span>O problema</span><p>Com duas pessoas na mesma lista, o risco era o mesmo negócio receber duas abordagens, ou nenhuma.</p></div><div><span>A decisão</span><p>A carteira foi dividida meio a meio, 128 leads para cada um, com filtro por responsável no topo. Cada um abre o painel e vê só o seu dia.</p></div></div></div><div class="dec"><h3>Dado de lead não é público</h3><div class="why"><div><span>O problema</span><p>São telefones e nomes de pessoas reais, num site que é público.</p></div><div><span>A decisão</span><p>O painel fica fora do Google e os dados vão criptografados no próprio arquivo, abertos só com senha. Também existe uma tela para testar a mensagem no próprio número antes de mandar para alguém.</p></div></div></div></div></div></section>
+<section class="sec rv"><span class="label">Resultado</span><div><h2>Virou a rotina da prospecção.</h2><div class="facts"><div><b>256</b><span>leads ativos em cinco nichos</span></div><div><b>128/128</b><span>leads divididos entre os dois sócios</span></div><div><b>0</b><span>envios automáticos, depois da restrição</span></div></div><p style="margin-top:28px">Os status foram conferidos um a um contra as conversas reais do WhatsApp, e a lista voltou a dizer a verdade. Ainda é cedo para falar de taxa de resposta: esse é o próximo número que o painel precisa mostrar.</p></div></section>
+<section class="sec rv"><span class="label">O que eu faria diferente</span><div><p>Eu começaria pelas regras do WhatsApp, não pela tela. A restrição da conta foi a decisão de design mais importante do projeto, e ela veio de um erro meu.</p><p>O próximo passo é medir a resposta por versão de mensagem e por nicho, para a prospecção parar de ser feeling e virar teste.</p></div></section>
+<section class="next"><a class="big" href="arquivo.html#gympro"><span class="label">Outro estudo de caso</span><strong>GymPro</strong></a><a class="btn" href="../#contato">Falar com a YE Studios</a></section>
+</div>
+</main>
+<footer><div class="wrap"><span>YE Studios · Yago Moreira, UX/UI e Product Designer</span><a href="mailto:yago.mb71@gmail.com">yago.mb71@gmail.com</a></div></footer>
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -60px 0px'});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
